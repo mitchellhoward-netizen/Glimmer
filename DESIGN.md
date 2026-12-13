@@ -22,7 +22,12 @@ into the pieces a language model reads. Everything follows from that.
    text over each painting is the argument; keep it short and plain.
 6. **Excerpt, cut and re-set language** the way Corita Kent set scripture
    against advertising: the labs' own words, re-set in their own units.
-7. **Show the data plainly**, as Ryoji Ikeda does: ids, counts, percentages,
+7. **Numbers are real too.** The odds come from running a real open-weights
+   model (Qwen2.5-1.5B, base) on the page's prompts, and are labelled as such.
+   Never invent a chart.
+8. **One idea per screen, said once.** The omission is stated three times,
+   escalating: the labs' own words, the law, the promise.
+9. **Show the data plainly**, as Ryoji Ikeda does: ids, counts, percentages,
    in mono, small, unadorned.
 
 ## Regenerating the token map

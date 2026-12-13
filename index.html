@@ -8,7 +8,7 @@
 <meta property="og:title" content="Divine consideration">
 <meta property="og:description" content="There can be no consent without divine consideration.">
 <meta property="og:type" content="website">
-<meta name="claude:search" content="A scroll-driven page arguing there can be no consent without divine consideration. Lab leaders' own words on superintelligence, risk and alignment, a field of 1,170 dots for everyone who has ever lived, and paintings by Michelangelo, Masaccio, Rembrandt and Bosch dissolving into coloured tiles. Ends with a letter to your representative.">
+<meta name="claude:search" content="A scroll-driven page arguing there can be no consent without divine consideration. Real tokens and real model odds, the labs' own words, a stained-glass rose window glazed with their values, 1,170 dots for everyone who has ever lived, and Michelangelo, Rembrandt and Bosch cut into tiles. Ends with a letter to your representative, in any country.">
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Martian+Mono:wdth,wght@75..112.5,100..800&display=swap" rel="stylesheet">
@@ -23,7 +23,8 @@ a{color:inherit;text-underline-offset:4px}
 
 /* gilded words: the one typographic moment */
 .gilt{font:italic 400 clamp(46px,6.6vw,122px)/1 "EB Garamond",Georgia,serif;letter-spacing:-.012em;text-wrap:balance;}
-.gilt .w{display:inline-block;opacity:0;margin:0 .02em;vertical-align:baseline}
+.gilt .tk{font-size:max(15px,.3em);opacity:0;transform:translateY(.35em);transition:opacity .35s ease,transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i) * 45ms)}
+.gilt.on .tk{opacity:1;transform:none}
 .gilt.on .w{opacity:1;font:500 max(15px,.3em)/1.2 "Martian Mono",ui-monospace,monospace;font-stretch:112.5%;font-style:normal;letter-spacing:0;color:var(--t,#fff);background:var(--c);padding:.32em .5em;border-radius:.35em;margin:.12em .14em;vertical-align:middle;box-shadow:none;transform:translateY(-.1em)}
 .gilt.on .w.h{font:inherit;font-size:1em;letter-spacing:inherit;padding:.04em .07em .12em;margin:0 -.03em;border-radius:0;box-shadow:none;vertical-align:baseline;transform:none;background:linear-gradient(105deg,#c8a84b 0%,#d9b863 30%,#f2dc9a 40%,#fff6dc 44%,#f2dc9a 48%,#d2ae58 58%,#c29c43 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:resolve 1.3s cubic-bezier(.2,.8,.2,1) both,sheen 2.8s cubic-bezier(.4,0,.2,1) .5s both}
 @keyframes resolve{from{opacity:0;filter:blur(14px);transform:translateY(.12em) scale(1.06)}to{opacity:1;filter:blur(0);transform:none}}
@@ -55,8 +56,8 @@ a{color:inherit;text-underline-offset:4px}
 .nx .q .blank{display:inline-block;width:3.2em;border-bottom:3px solid var(--gold);animation:caret 1.1s steps(1) infinite}
 @keyframes caret{50%{border-color:transparent}}
 .bars{display:grid;gap:10px;max-width:780px}
-.bar{display:grid;grid-template-columns:minmax(90px,150px) 1fr 52px;align-items:center;gap:14px;font:400 15px "Martian Mono",ui-monospace,monospace;color:#e9e4da}
-.bar i{display:block;height:18px;border-radius:3px;background:var(--c);box-shadow:0 0 16px -3px var(--c);width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i) * 90ms)}
+.bar{display:grid;grid-template-columns:minmax(90px,170px) minmax(0,1fr) auto;align-items:center;gap:14px;font:400 15px "Martian Mono",ui-monospace,monospace;color:#e9e4da}
+.bar i{display:block;height:18px;border-radius:0;background:var(--c);min-width:1px;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i) * 90ms)}
 .nx.in .bar i{width:var(--v)}
 .bar b{font-weight:400;text-align:right;color:#bdb8ae}
 .nx .line{margin:56px 0 0;font:500 clamp(34px,4.6vw,72px)/1.02 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;max-width:22ch}
@@ -73,6 +74,11 @@ a{color:inherit;text-underline-offset:4px}
 .mos .cap{position:absolute;inset:0;pointer-events:none}
 .mos .cap p{text-wrap:pretty;position:absolute;left:clamp(20px,6vw,96px);top:max(64px,9vh);margin:0;max-width:min(34ch,80vw);font:400 clamp(16px,1.35vw,20px)/1.45 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:0;text-shadow:0 2px 16px rgba(0,0,0,.9);opacity:0;transform:translateY(-8px);transition:opacity .7s ease,transform .9s ease}
 .mos .cap p.on{opacity:1;transform:none}
+.mos .cap p:not(.gilt){top:auto;bottom:max(84px,12vh);font-size:clamp(18px,1.7vw,24px);line-height:1.4;max-width:min(30ch,86vw)}
+.nx .bar b{white-space:nowrap}
+#lk{display:flex;flex-wrap:wrap;gap:12px 22px}
+@media (max-width:700px){.mos .cap p:not(.gilt){background:rgba(7,6,5,.86);padding:12px 14px;text-shadow:none;left:12px;right:12px;max-width:none}}
+.mos .cap p.hl{font:500 clamp(28px,3.4vw,56px)/1.06 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;max-width:min(19ch,88vw)}
 .mos .cap p small{display:block;margin-top:16px;font:500 11px/1.4 "Martian Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#ef6a4c;text-shadow:0 1px 8px rgba(0,0,0,.9);filter:none}
 .mos .cap p.gilt{top:auto;bottom:6vh;left:clamp(16px,4vw,64px);right:clamp(16px,4vw,64px);max-width:15ch;margin:0 auto;text-align:center;font:italic 400 clamp(44px,6.4vw,118px)/1 "EB Garamond",Georgia,serif;transform:none;transition:opacity .25s}
 .mos .cap p.gilt small{text-align:center;margin-top:18px}
@@ -92,7 +98,7 @@ a{color:inherit;text-underline-offset:4px}
 .nm input:focus{border-color:var(--gold)}
 .nm input::placeholder{color:#4a4640}
 .nm .chips{min-height:2.2em;margin:34px 0 0;font:400 clamp(26px,3.4vw,46px)/1.9 "EB Garamond",serif}
-.nm .chips .tok{font-family:"Martian Mono",ui-monospace,monospace;font-stretch:112.5%;font-size:.5em;padding:.12em .26em;margin:0 .1em;color:var(--t,#fff);background-color:var(--c);box-shadow:none;animation:pop .7s cubic-bezier(.2,.9,.3,1.3) both;animation-delay:calc(var(--i) * 60ms)}
+.nm .chips .tok{font-family:"Martian Mono",ui-monospace,monospace;font-stretch:112.5%;font-size:.5em;padding:.12em .26em;margin:0 .1em;color:var(--t,#fff);background-color:var(--c);box-shadow:none;animation:pop .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 60ms)}
 .nm .chips .tok::before{opacity:.6;transform:scale(1)}
 @keyframes pop{from{opacity:0;transform:scale(.4)}}
 .nm .count{margin:10px 0 0;min-height:1.6em;font:400 15px "Martian Mono",ui-monospace,monospace;color:#bdb8ae}
@@ -108,7 +114,7 @@ a{color:inherit;text-underline-offset:4px}
 .last .psalm{margin:48px 0 0;font:italic 400 clamp(24px,2.6vw,36px)/1.3 "EB Garamond",serif;color:#5a4a2a}
 .last .psalm span{display:block;margin-top:6px;font:normal 400 13px "Martian Mono",ui-monospace,monospace;color:#8a7f6c}
 .last .lbl{margin:0 0 14px;font:500 13px "Martian Mono",ui-monospace,monospace;color:#8a6a24}
-.last .stmt{margin:clamp(80px,14vh,140px) 0 0;padding:clamp(28px,4vw,48px);background:#141210;color:#ede6d6;border-radius:6px;max-width:900px}
+.last .stmt{margin:clamp(80px,14vh,140px) 0 0;padding:clamp(28px,4vw,48px);background:#141210;color:#ede6d6;border-radius:0;max-width:900px;overflow:hidden}
 .last .stmt .lbl{color:#8f9aa6}
 .last .one{margin:0;font:italic 400 clamp(32px,4.2vw,64px)/1.04 "EB Garamond",Georgia,serif;color:#ede6d6;text-wrap:balance}
 .last .m2{margin:18px 0 0;font:400 clamp(17px,1.4vw,20px)/1.55 "Archivo","Helvetica Neue",Arial,sans-serif;max-width:56ch}
@@ -116,13 +122,14 @@ a{color:inherit;text-underline-offset:4px}
 .last .fields{display:flex;flex-wrap:wrap;gap:14px 20px;margin:24px 0 0}
 .last label{display:flex;flex-direction:column;gap:6px;font:400 14px "Martian Mono",ui-monospace,monospace;color:#5c564c;flex:1 1 220px}
 .last label.wide{flex-basis:100%}
-.last input{font:400 20px "EB Garamond",serif;padding:10px 12px;border:1px solid #c9bfa8;border-radius:4px;background:#fffaf0;color:#141210;outline:none}
-.last input:focus{border-color:#a07a28;box-shadow:0 0 0 3px rgba(217,184,99,.3)}
-.last .draft{margin:22px 0 0;padding:22px 24px;background:#fffaf0;border:1px solid #e0d6bf;border-radius:4px;white-space:pre-wrap;font:400 18px/1.55 "EB Garamond",serif;color:#1f1c18}
+.last input,.last select{font:400 22px "EB Garamond",serif;padding:6px 0 8px;border:0;border-bottom:1.5px solid #141210;border-radius:0;background:transparent;color:#141210;outline:none;appearance:none}
+.last input:focus,.last select:focus{border-bottom-color:#b3202a;border-bottom-width:3px;padding-bottom:6.5px}
+.last .draft{margin:30px 0 0;padding:26px 0 0;background:transparent;border:0;border-top:1.5px solid #141210;border-radius:0;white-space:pre-wrap;font:400 18px/1.55 "EB Garamond",serif;color:#1f1c18}
 .last .btns{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:18px 0 0;font:400 15px "Martian Mono",ui-monospace,monospace}
-.last button{font:500 15px "Martian Mono",ui-monospace,monospace;padding:12px 18px;border:0;border-radius:4px;background:#141210;color:#f2dc9a;cursor:pointer}
+.last button{font:500 15px "Martian Mono",ui-monospace,monospace;padding:12px 18px;border:0;border-radius:0;background:#b3202a;color:#fff;cursor:pointer}
+.last .btns a{color:#141210}
 .last .small2{margin:12px 0 0;font:400 13px "Martian Mono",ui-monospace,monospace;color:#8a7f6c}
-.last .pre{margin:clamp(70px,12vh,120px) 0 0;max-width:60ch;display:grid;gap:18px;font:400 clamp(17px,1.4vw,20px)/1.55 "Archivo","Helvetica Neue",Arial,sans-serif}
+.last .pre{margin:56px 0 0;max-width:60ch;display:grid;gap:18px;font:400 clamp(17px,1.4vw,20px)/1.55 "Archivo","Helvetica Neue",Arial,sans-serif}
 .last .pre p{margin:0}
 .last .close{margin:clamp(80px,14vh,140px) 0 0;font:italic 400 clamp(34px,4.6vw,72px)/1.05 "EB Garamond",Georgia,serif;max-width:20ch;text-wrap:balance}
 
@@ -173,7 +180,7 @@ a{color:inherit;text-underline-offset:4px}
 .last .charge{margin:0 0 0;font:italic 400 clamp(46px,7.4vw,136px)/.94 "EB Garamond",Georgia,serif;letter-spacing:-.02em;max-width:13ch;color:#141210;text-wrap:balance}
 .last .big{margin-top:clamp(90px,16vh,160px)!important}
 footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "Martian Mono",ui-monospace,monospace}
-@media (max-width:600px){.bar{grid-template-columns:96px 1fr 44px;font-size:13px;gap:10px}}
+@media (max-width:600px){.bar{grid-template-columns:100px minmax(0,1fr) auto;font-size:12px;gap:8px}}
 @media (prefers-reduced-motion:reduce){.gen img{transform:none!important}.tok,.tok::before,.mos .cap p,.bar i{transition:none}.gen .halo,.logos .blot,.gilt .w,.nm .chips .tok,.nx .q .blank{animation:none}.gilt .w{transition:none;filter:none;transform:none}}
 .why p.sm{font:400 clamp(17px,1.5vw,22px)/1.6 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:0;max-width:52ch;color:#cfc8b8;margin-top:2vh}
 .debate{padding:clamp(120px,22vh,220px) 0}
@@ -209,6 +216,8 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 .ledger .src{margin:0 0 10px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6}
 .ledger .q{margin:0;font:800 clamp(22px,2.4vw,38px)/1 "Archivo","Arial Narrow",sans-serif;font-stretch:62%;text-transform:uppercase;color:#ede6d6;text-wrap:balance;max-width:22ch}
 .ledger .q.strike{color:#8d877c;text-decoration:line-through;text-decoration-color:#e0482c;text-decoration-thickness:.09em}
+.ledger .brazil{margin:clamp(56px,10vh,110px) 0 0}
+.ledger .brazil .q{font-size:clamp(26px,4vw,60px);margin-top:14px}
 .ledger .vs{margin:0;font:italic 400 clamp(20px,2vw,30px)/1.25 "EB Garamond",Georgia,serif;color:#ede6d6;max-width:30ch}
 .ledger .nar{margin:-24px 0 clamp(28px,5vh,48px);font:400 clamp(16px,1.3vw,19px)/1.6 "Archivo","Helvetica Neue",Arial,sans-serif;color:#bdb6a6;max-width:52ch}
 .ledger .end{margin:clamp(44px,8vh,84px) 0 0;font:500 clamp(22px,2.6vw,40px)/1.15 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#ede6d6;max-width:30ch;opacity:0;transition:opacity 1s ease .8s}
@@ -230,10 +239,10 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 
 
 /* the rose window: their values, spinning until the centre is gone */
-.rose{position:relative;height:420vh}
+.rose{position:relative;height:380vh}
 .rose .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#070605}
 .rose canvas{position:absolute;inset:0;width:100%;height:100%}
-.rose .cap{position:absolute;left:50%;bottom:clamp(40px,8vh,90px);transform:translate(-50%,10px);width:min(88vw,26ch);text-align:center;font:500 clamp(20px,2.4vw,36px)/1.15 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#ede6d6;opacity:0;transition:opacity .8s ease,transform .8s ease;margin:0;text-shadow:0 2px 24px #070605,0 0 8px #070605}
+.rose .cap{position:absolute;left:50%;bottom:clamp(90px,12vh,130px);transform:translate(-50%,10px);width:min(88vw,40ch);text-align:center;font:500 12px/1.4 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#ede6d6;opacity:0;transition:opacity .8s ease,transform .8s ease;margin:0;text-shadow:0 2px 24px #070605,0 0 8px #070605}
 .rose .cap.on{opacity:1;transform:translate(-50%,0)}
 
 /* the turn: three plain lines, then the verdict alone on its own screen */
@@ -257,7 +266,7 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 .ids .tk{position:relative;margin-bottom:1.05em}
 .ids .tk::after{content:attr(data-id);position:absolute;left:0;top:calc(100% + .3em);font:400 .5em/1 "Martian Mono",ui-monospace,monospace;letter-spacing:.02em;color:currentColor;opacity:.42;color:#ede6d6}
 .ledger .q.tq{font:500 clamp(13px,1.22vw,17px)/1 "Martian Mono",ui-monospace,monospace;max-width:44ch;text-decoration:none}
-.ledger .q.tq .tk{opacity:0;transform:translateY(8px) scale(.9);transition:opacity .35s ease,transform .5s cubic-bezier(.2,.9,.3,1.3);transition-delay:calc(.15s + var(--i) * 28ms)}
+.ledger .q.tq .tk{opacity:0;transform:translateY(8px) scale(.9);transition:opacity .35s ease,transform .5s cubic-bezier(.2,.8,.2,1);transition-delay:calc(.15s + var(--i) * 28ms)}
 .ledger.in .q.tq .tk{opacity:1;transform:none}
 .ledger.in .q.tq.strike .tk{animation:drop .7s ease forwards;animation-delay:calc(2s + var(--i) * 110ms)}
 @keyframes drop{to{background:transparent;color:#6f695f;box-shadow:inset 0 0 0 1px #4a453d;transform:translateY(6px)}}
@@ -265,7 +274,7 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 /* [MASK] */
 .why .mask{display:grid;gap:clamp(26px,5vh,48px)}
 .why .mq{font:500 clamp(15px,1.7vw,24px)/1 "Martian Mono",ui-monospace,monospace}
-.why .mq .slot{min-width:9.5em;text-align:left;background:#ede6d6;color:#141210;position:relative}
+.why .mq .slot{min-width:12em;text-align:left;background:#ede6d6;color:#141210;position:relative}
 .why .mq .slot i{font-style:normal;opacity:.55;margin-left:.6em}
 .why .mq .slot::after{content:"";position:absolute;inset:-4px;border-radius:.5em;box-shadow:0 0 0 1px rgba(237,230,214,.35);animation:blink 1.2s steps(2) infinite}
 @keyframes blink{50%{opacity:0}}
@@ -275,20 +284,20 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 /* the statement assembles, then becomes whole */
 .stmt .one{line-height:1.1}
 .stmt .one .tk{font-size:.46em;vertical-align:middle;will-change:transform}
-.stmt.set .one .tk{animation:lock .6s cubic-bezier(.2,.9,.3,1.4) both;animation-delay:calc(var(--i) * 9ms)}
+.stmt.set .one .tk{animation:lock .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 9ms)}
 @keyframes lock{40%{transform:scale(1.12);filter:brightness(1.35)}100%{transform:none;filter:none}}
 @media (prefers-reduced-motion:reduce){.ledger .q.tq .tk,.stmt .one .tk{transition:none;animation:none}.why .mq .slot::after{animation:none}}
 
 /* soundtrack */
 .st{position:fixed;left:clamp(12px,2vw,24px);bottom:clamp(12px,2.4vh,24px);z-index:30;font:400 12px/1.3 "Martian Mono",ui-monospace,monospace;color:#ede6d6}
-.st>button{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 12px;border:0;border-radius:22px;background:rgba(20,18,16,.78);color:inherit;font:inherit;letter-spacing:.04em;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(0,0,0,.35)}
-.st>button:focus-visible,.st li button:focus-visible{outline:2px solid #e8b43c;outline-offset:2px}
+.st>button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;border:0;border-radius:0;background:none;color:inherit;font:inherit;letter-spacing:.06em;cursor:pointer;mix-blend-mode:difference;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.st>button:focus-visible,.st li button:focus-visible{outline:2px solid #e3b23c;outline-offset:2px}
 .st .eq{display:flex;gap:2px;align-items:flex-end;height:14px}
-.st .eq i{width:3px;height:4px;background:#e0482c;border-radius:1px}
-.st .eq i:nth-child(2){background:#2f55d4}.st .eq i:nth-child(3){background:#e8b43c}
+.st .eq i{width:3px;height:4px;background:#b3202a;border-radius:1px}
+.st .eq i:nth-child(2){background:#1d3f9e}.st .eq i:nth-child(3){background:#e3b23c}
 .st.on .eq i{animation:eq 1.1s ease-in-out infinite alternate}.st.on .eq i:nth-child(2){animation-delay:.3s}.st.on .eq i:nth-child(3){animation-delay:.6s}
 @keyframes eq{from{height:3px}to{height:14px}}
-.st .panel{position:absolute;left:0;bottom:56px;width:min(340px,calc(100vw - 24px));padding:14px;border-radius:16px;background:rgba(14,13,11,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 40px rgba(0,0,0,.5);display:none}
+.st .panel{position:absolute;left:0;bottom:56px;width:min(340px,calc(100vw - 24px));padding:14px;border-radius:0;background:#0b0a09;border:1px solid rgba(237,230,214,.2);display:none}
 .st.open .panel{display:block}
 .st ol{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:4px}
 .st li button{width:100%;min-height:44px;display:grid;gap:2px;text-align:left;padding:8px 10px;border:0;border-radius:10px;background:transparent;color:#cfc8b8;font:inherit;cursor:pointer}
@@ -303,12 +312,10 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 </style>
 </head>
 <body>
-<p class="ache" id="ache" aria-hidden="true">Are we made in God’s image?</p>
 
-<section class="gen intro" id="gen"><div class="stage">
+<section class="gen" id="gen"><div class="stage">
   <img src="img/light.jpg" alt="Michelangelo's Separation of Light from Darkness on the Sistine ceiling: God, twisting, divides light from dark">
   <div class="shade"></div><div class="halo"></div>
-  <p class="lede">AI labs promise to align their systems with human values. They leave out the one most people have held: that we are made by God.</p>
   <p class="verse" id="verse">In the beginning God created the heaven and the earth. And the earth was without form, and void; and darkness was upon the face of the deep. And God said, Let there be light: and there was light.</p>
   <p class="lab">A language model splits text into pieces like these, called tokens.</p>
 </div></section>
@@ -319,42 +326,36 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 </div></section>
 
 <section class="nx"><div class="wrap">
-  <p class="q" data-q="And God said, Let there be"></p>
-  <div class="bars" data-b="light:93,peace:2,a:1,darkness:1,order:1"></div>
-  <p class="line">It can finish the first chapter of Genesis without hesitating.</p>
-</div></section>
-
-<section class="nx"><div class="wrap">
   <p class="q" data-q="The purpose of a human life is"></p>
-  <div class="bars" data-b="work:12,love:11,happiness:10,survival:9,to serve:8,God:6,to learn:6,nothing:4"></div>
-  <p class="line">Ask what a human life is for, and it spreads its bets, because the writing it learned from has never agreed.</p>
-  <p class="note">Illustration, not real model output.</p>
+  <div class="bars" data-b="to live in harmony with nature:62.5,not to be a slave to the …:5.6,the meaning of life:1.7,happiness:0.61,self-actualization:0.46,love:0.39,to glorify God:0.05208"></div>
+  <p class="line">It has read the Bible in hundreds of languages. It gives “to glorify God” a 1 in 1,920 chance.</p>
+  <p class="note">Real output from Qwen2.5-1.5B, an open-weights base model, run for this page in December 2026. Each phrase is the model’s likeliest continuation of a top first token.</p>
 </div></section>
 
 <section class="ledger"><div class="wrap">
   <p class="h">What they say</p>
   <ol>
     <li><p class="src">Sam Altman, OpenAI · September 2024</p><p class="q">“It is possible that we will have superintelligence in a few thousand days”</p></li>
-    <li><p class="src">Dario Amodei, Anthropic · October 2024</p><p class="q">“compress the progress … over the next 50-100 years into 5-10 years”</p></li>
     <li><p class="src">Sam Altman · StrictlyVC, January 2023</p><p class="q">“the bad case … is, like, lights out for all of us”</p></li>
-    <li><p class="src">Dario Amodei · as reported by Axios, September 2025</p><p class="q">A 25% chance things go “really, really badly”</p></li>
-    <li><p class="src">OpenAI · alignment research, August 2022</p><p class="q">“aligned with human values and follow human intent”</p></li>
+    <li><p class="src">Dario Amodei, Anthropic · as reported by Axios, September 2025</p><p class="q">A 25% chance things go “really, really badly”</p></li>
+    <li class="pair"><p class="src">Dario Amodei · Machines of Loving Grace, October 2024</p><p class="q">“the elimination all at once of most of the scourges that have haunted humanity for millennia”</p></li>
+    <li class="pair"><p class="src">Revelation 21:4</p><p class="vs">And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain.</p></li>
   </ol>
+  <p class="end">No more tears is an old Christian promise. In Revelation it comes because God lives among his people. The new version keeps the promise and leaves God out.</p>
+</div></section>
 
+<section class="ledger" id="values"><div class="wrap">
+  <p class="h">The human values they align to</p>
+  <ol>
+    <li><p class="src">Anthropic · A General Language Assistant as a Laboratory for Alignment, December 2021</p><p class="q">“helpful, honest, and harmless”</p></li>
+    <li><p class="src">OpenAI · Model Spec, May 2024: the model’s objectives</p><p class="q">“Assist the developer and end user. Benefit humanity. Reflect well on OpenAI.”</p></li>
+    <li><p class="src">Google · AI Principles, February 2025</p><p class="q">“Bold innovation. Responsible development and deployment. Collaborative progress.”</p></li>
+  </ol>
 </div></section>
 
 <section class="rose" id="rose"><div class="stage">
-  <canvas aria-hidden="true"></canvas>
-  <p class="cap c1">For most of history, people have understood themselves with God at the centre.</p>
-  <p class="cap c2">The values AI is being aligned to leave the centre out.</p>
-  <p class="end">They are betting everyone’s future and promising it will be aligned with human values.</p>
-</div></section>
-
-<section class="nx vals"><div class="wrap">
-  <p class="q" data-q="The human values AI should be aligned with are"></p>
-  <div class="bars" data-b="helpfulness:22,honesty:19,harmlessness:18,fairness:13,privacy:10,autonomy:9,wellbeing:9,being made by God:0"></div>
-  <p class="line">Ask which human values, and the one most of humanity has held does not make the list. Here are the humans.</p>
-  <p class="note">Illustration, not real model output.</p>
+  <canvas aria-label="A rose window glazed with those words, with made in the image of God at its centre. It turns, faster and faster; the centre goes dark first, then every pane, until only the lead is left around an empty centre."></canvas>
+  <p class="cap c1">A rose window, glazed with their words.</p>
 </div></section>
 
 <section class="dots" id="dots"><div class="stage">
@@ -366,14 +367,25 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
   </div>
 </div></section>
 
+<section class="ledger" id="whynot"><div class="wrap">
+  <p class="h">Where human dignity came from</p>
+  <ol>
+    <li><p class="src">1776 · Declaration of Independence</p><p class="q">“endowed by their Creator with certain unalienable Rights”</p></li>
+    <li><p class="src">1948 · Universal Declaration of Human Rights, Article 1</p><p class="q">“born free and equal in dignity and rights”</p></li>
+    <li><p class="src">EU Charter of Fundamental Rights, Article 1 · what Europe’s AI law protects</p><p class="q">“Human dignity is inviolable”</p></li>
+  </ol>
+  <div class="brazil"><p class="src">1948 · wording proposed by Brazil for Article 1. Not adopted.</p><p class="q strike">“created in the image and likeness of God”</p></div>
+  <p class="end">The AI debate runs on the language of dignity and rights. It does not ask where the dignity comes from.</p>
+</div></section>
+
 <section class="why"><div class="wrap">
   <p class="rec"><span>Pope Leo XIV · Magnifica Humanitas, 15 May 2026</span>“A more moral AI is not enough if that morality is determined by a few.”</p>
   <p>How do you get someone’s consent while refusing to consider what they believe they are?</p>
-  <div class="mask" role="img" aria-label="Illustration: a model guessing how to finish the sentence 'A human being is', cycling through a user, a worker, a consumer, data. Below it: made in the image of God, Genesis 1:27.">
+  <div class="mask" role="img" aria-label="A real model finishing the sentence 'A human being is': a social being 20%, made up of 60% water 7%, not a machine 4%. Made in the image of God: 1 in 2,817.">
     <div class="mq" id="mq" aria-hidden="true"></div>
-    <div class="ma" aria-hidden="true">made in the image of God.<small>Genesis 1:27 · not among its guesses</small></div>
+    <div class="ma" aria-hidden="true">made in the image of God.<small>Genesis 1:27 · the same model gives it 1 in 2,817</small></div>
   </div>
-  <div class="doc"><p>You can’t.</p><p>A doctor does not have to share a patient’s faith. A doctor who ignores it does not have the patient’s consent.</p><p>Most people on earth belong to a faith that teaches they were made by God. The people building AI have not asked what that changes.</p></div>
+  <div class="doc"><p>You can’t.</p><p>To align AI with human values is to claim to act on our behalf.</p><p>You cannot act for someone without asking what they believe they are for. Most people on earth belong to a faith that says the answer begins with God.</p></div>
   <div class="verdict"><p>There can be no consent without <em>divine consideration</em><i class="stop" aria-hidden="true"></i><span class="sr">.</span></p></div>
 </div></section>
 
@@ -381,18 +393,8 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
   <canvas aria-label="Adam's face from Michelangelo's Creation of Adam, first as a mosaic of coloured tiles, then breaking through as the painting itself with a glow"></canvas>
   <div class="scrim"></div><div class="gs"></div>
   <div class="cap">
-    <p>A model takes in a painting the same way it takes in a sentence, as small pieces it can predict.</p>
     <p>Michelangelo painted the answer the debate leaves out: a person made on purpose, by God, in God’s likeness.</p>
     <p class="gilt">So God created man in his own image.<small>Genesis 1:27</small></p>
-  </div>
-</div></section>
-
-<section class="mos" data-img="img/expulsion.jpg" data-crop="50.5,0,100,100" data-f="79,31" data-cam0="72,34" data-cam="79,31" data-z="1,1.45" data-mode="shrink"><div class="stage">
-  <canvas aria-label="Eve crying out in Masaccio's Expulsion from the Garden of Eden. The painting turns into coloured tiles from the edges in, until only her face is left"></canvas>
-  <div class="scrim"></div><div class="gs"></div>
-  <div class="cap">
-    <p>Masaccio’s Eve, sent out of Eden.</p>
-    <p>In the Christian account people do wrong and still carry the image they were made in. Christians have long argued that this is why every person has equal dignity.</p>
   </div>
 </div></section>
 
@@ -401,7 +403,7 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
   <div class="scrim"></div><div class="gs"></div>
   <div class="cap">
     <p>The father in Rembrandt’s Return of the Prodigal Son, taking back a son who wasted everything he was given.</p>
-    <p>If people bear God’s image, their worth does not depend on what they produce. That matters a great deal once machines can do most of the producing.</p>
+    <p class="hl">If people bear God’s image, their worth does not depend on what they produce. That matters once machines can do most of the producing.</p>
   </div>
 </div></section>
 
@@ -414,27 +416,6 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
   <p class="small">Nothing you type leaves this page.</p>
 </div></section>
 
-<section class="ledger" id="whynot"><div class="wrap">
-  <p class="h">Where human dignity came from</p>
-  <ol>
-    <li><p class="src">1776 · Declaration of Independence</p><p class="q">“endowed by their Creator with certain unalienable Rights”</p></li>
-    <li><p class="src">1948 · proposed by Brazil for the Universal Declaration. Not adopted.</p><p class="q strike">“created in the image and likeness of God”</p></li>
-    <li><p class="src">1948 · Universal Declaration, Article 1</p><p class="q">“born free and equal in dignity and rights”</p></li>
-    <li><p class="src">EU Charter, Article 1 · what Europe’s AI law protects</p><p class="q">“Human dignity is inviolable”</p></li>
-  </ol>
-  <p class="end">The AI debate runs on the language of dignity and rights. It does not ask where the dignity comes from.</p>
-</div></section>
-
-<section class="ledger"><div class="wrap">
-  <p class="h">Machines of loving grace</p>
-  <p class="nar">Dario Amodei’s 2024 essay takes its title from a 1967 poem by Richard Brautigan.</p>
-  <ol>
-    <li><p class="src">Amodei</p><p class="q">“the elimination all at once of most of the scourges that have haunted humanity for millennia”</p></li>
-    <li><p class="src">Revelation 21:4</p><p class="vs">And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain.</p></li>
-  </ol>
-  <p class="end">A world without suffering is an old Christian promise. It came with a reason: people are made in the image of God. The new version keeps the promise and leaves out the reason.</p>
-</div></section>
-
 <section class="mos" data-img="img/ascent.jpg" data-f="24,26" data-cam0="50,86" data-cam="26,27" data-z="1.1,1.9" data-out="1"><div class="stage">
   <canvas aria-label="Bosch's Ascent of the Blessed: souls carried upward by angels toward a tunnel of light, rising out of coloured tiles until the light fills the screen"></canvas>
   <div class="scrim"></div><div class="gs"></div>
@@ -445,39 +426,36 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 </div></section>
 
 <section class="last"><div class="wrap">
-  <p class="charge">We believe this is a crime against the human soul.</p>
-  <p class="m">They say AI will change the world and might end it. They promise to align it with human values. They will not consider how most of humanity has understood itself: as made by God, and answerable to God.</p>
   <p class="big">The right to divine consideration</p>
   <p class="m">We ask the people building and governing AI to answer one question in public: are human beings made in the image of God, and if they might be, what does that change about what you build?</p>
-
+  <div class="pre">
+    <p><b>Is this against AI?</b> No. It asks the people building it to consider the oldest account of what a person is before machines make decisions about people.</p>
+    <p><b>Is this a religious test?</b> No. It does not ask anyone to believe it. It asks whether they have considered it.</p>
+    <p><b>Shouldn’t religion stay out of public decisions?</b> When the Universal Declaration was written, the philosopher Jacques Maritain said of its drafters: “we agree about the rights, but on condition that no one asks us why.” That can work for a declaration. It does not work for a system that claims to act on our behalf.</p>
+    <p><b>Do I have to be religious to agree?</b> No. You only have to think the question deserves an answer.</p>
+  </div>
   <div class="stmt">
     <p class="lbl">The statement</p>
     <p class="one">Those who build AI, and those who govern it, should never decide matters of human life without considering that human beings may be made in the image of God.</p>
   </div>
-
   <div class="letter">
     <p class="lbl">Write to your representative</p>
-    <p class="m2">A letter in your own words counts far more than a form letter. Fill this in, read it, change it, send it.</p>
+    <p class="m2">A letter in your own words counts for far more than a form letter. Fill this in, read it, change it, send it.</p>
     <div class="fields">
+      <label class="wide">Where you live<select id="lco">
+        <option value="us">United States</option><option value="uk">United Kingdom</option><option value="ca">Canada</option><option value="au">Australia</option><option value="ie">Ireland</option><option value="eu">Another EU country</option><option value="xx">Somewhere else</option>
+      </select></label>
       <label>I am a<input id="lw" placeholder="parent, nurse, engineer…" maxlength="60"></label>
       <label>in<input id="lp" placeholder="town or city" maxlength="60"></label>
       <label class="wide">It matters to me because<input id="ly" placeholder="one sentence, your own reason" maxlength="240"></label>
     </div>
     <pre id="lt" class="draft"></pre>
-    <div class="btns"><button id="lc" type="button">Copy the letter</button><a href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noopener">Find your representative</a><a href="https://www.senate.gov/senators/senators-contact.htm" target="_blank" rel="noopener">Find your senators</a></div>
+    <div class="btns"><button id="lc" type="button">Copy the letter</button><span id="lk"></span></div>
     <p class="small2">Nothing you type leaves this page.</p>
   </div>
-
-  <div class="pre">
-    <p><b>Is this against AI?</b> It is not. It asks that the oldest account of what a person is, made in the image of God, be considered before machines make decisions about people.</p>
-    <p><b>Shouldn’t religion stay out of public decisions?</b> Public arguments can stick to shared premises. Consent is different: it is given by people as they understand themselves.</p>
-    <p><b>Do I have to be religious to agree?</b> You do not. You only have to think the question deserves an answer.</p>
-  </div>
-
-  
 </div></section>
 
-<footer><div class="wrap">Michelangelo, <i>The Separation of Light from Darkness</i> and <i>The Creation of Adam</i>, c. 1512, Sistine Chapel; Masaccio, <i>The Expulsion from the Garden of Eden</i>, c. 1425, Brancacci Chapel, Florence; Rembrandt van Rijn, <i>The Return of the Prodigal Son</i>, c. 1668, Hermitage Museum; Hieronymus Bosch, <i>Ascent of the Blessed</i>, c. 1505–1515, Gallerie dell'Accademia, Venice. All public domain, via Wikimedia Commons. Scripture from the King James Version. Quoted: Dario Amodei, “Machines of Loving Grace” (darioamodei.com, October 2024); Sam Altman, “The Intelligence Age” (ia.samaltman.com, September 2024); the Declaration of Independence (1776); the Universal Declaration of Human Rights (1948) and UN document A/C.3/243 (Brazil’s proposed amendment); the Charter of Fundamental Rights of the European Union, Article 1; Population Reference Bureau, “How Many People Have Ever Lived on Earth?” (2022 estimate, about 117 billion); Richard Brautigan, “All Watched Over by Machines of Loving Grace” (1967); Sam Altman at StrictlyVC, as reported by TechCrunch (January 17, 2023); Dario Amodei at the Axios AI+ Summit, as reported by Axios (September 17, 2025); OpenAI, “Our approach to alignment research” (August 2022); Pew Research Center, “How the Global Religious Landscape Changed From 2010 to 2020” (June 2025); Pope Leo XIV, Magnifica Humanitas, §107 (15 May 2026). The coloured pieces, tiles and odds illustrate how models break up and predict text and images; they are not any model's actual tokens or numbers.</div></footer>
+<footer><div class="wrap">Michelangelo, <i>The Separation of Light from Darkness</i> and <i>The Creation of Adam</i>, c. 1512, Sistine Chapel; Rembrandt van Rijn, <i>The Return of the Prodigal Son</i>, c. 1668, Hermitage Museum; Hieronymus Bosch, <i>Ascent of the Blessed</i>, c. 1505–1515, Gallerie dell'Accademia, Venice. All public domain, via Wikimedia Commons. Scripture from the King James Version. Quoted: Dario Amodei, “Machines of Loving Grace” (darioamodei.com, October 2024); Sam Altman, “The Intelligence Age” (ia.samaltman.com, September 2024); the Declaration of Independence (1776); the Universal Declaration of Human Rights (1948) and UN document A/C.3/243 (Brazil’s proposed amendment); the Charter of Fundamental Rights of the European Union, Article 1; Population Reference Bureau, “How Many People Have Ever Lived on Earth?” (2022 estimate, about 117 billion); Sam Altman at StrictlyVC, as reported by TechCrunch (January 17, 2023); Dario Amodei at the Axios AI+ Summit, as reported by Axios (September 17, 2025); Anthropic, Askell et al., “A General Language Assistant as a Laboratory for Alignment” (arXiv:2112.00861, December 2021); OpenAI, Model Spec (May 2024); Google, AI Principles (February 2025); Jacques Maritain, introduction to UNESCO, <i>Human Rights: Comments and Interpretations</i> (1949); Pew Research Center, “How the Global Religious Landscape Changed From 2010 to 2020” (June 2025); Pope Leo XIV, Magnifica Humanitas, §107 (15 May 2026). Every coloured piece is a real token from OpenAI’s o200k tokenizer, numbered with its real id. The odds are real output from Qwen2.5-1.5B, an open-weights base model, run on CPU for this page in December 2026; each phrase is the model’s greedy continuation of one of its top first tokens. The painting tiles are sampled from the paintings.</div></footer>
 
 <div class="st" id="st">
   <button type="button" id="stb" aria-expanded="false" aria-controls="stp"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Soundtrack</button>
@@ -492,7 +470,7 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 {
 const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
 const cl=x=>Math.max(0,Math.min(1,x)),ez=t=>t<.5?2*t*t:1-((-2*t+2)**2)/2,seg=(p,a,b)=>cl((p-a)/(b-a)),lerp=(a,b,t)=>a+(b-a)*t;
-const TOKMAP={"(15":[["(",350],["15",1055]],"(1776);":[["(",350],["177",19227],["6",21],[");",2245]],"(1948)":[["(",350],["194",8034],["8",23],[")",8]],"(1967);":[["(",350],["196",6514],["7",22],[");",2245]],"(2022":[["(",350],["202",1323],["2",17]],"(August":[["(",350],["August",32959]],"(Brazil’s":[["(",350],["Brazil",118337],["’s",802]],"(January":[["(",350],["January",32853]],"(June":[["(",350],["June",30856]],"(September":[["(",350],["September",30538]],"(darioamodei.com,":[["(",350],["d",67],["ario",3544],["am",313],["ode",676],["i",72],[".com",1136],[",",11]],"(ia.samaltman.com,":[["(",350],["ia",535],[".sam",195681],["alt",3271],["man",2309],[".com",1136],[",",11]],",":1366,".":887,"0":15,"1":16,"10":702,"100":1353,"11":994,"117":15607,"12":899,"13":1311,"1425,":[["142",18330],["5",20],[",",11]],"15":1055,"1505–1515,":[["150",5215],["5",20],["–",1585],["151",17395],["5",20],[",",11]],"1512,":[["151",17395],["2",17],[",",11]],"1668,":[["166",19341],["8",23],[",",11]],"17,":[["17",1422],[",",11]],"1776":[["177",19227],["6",21]],"18":1157,"19":858,"1948":[["194",8034],["8",23]],"1967":[["196",6514],["7",22]],"1:27":[["1",16],[":",25],["27",2092]],"1;":[["1",16],[";",26]],"2":17,"2010":[["201",667],["0",15]],"2020”":[["202",1323],["0",15],["”",693]],"2022":[["202",1323],["2",17]],"2022);":[["202",1323],["2",17],[");",2245]],"2023":[["202",1323],["3",18]],"2023);":[["202",1323],["3",18],[");",2245]],"2024":[["202",1323],["4",19]],"2024);":[["202",1323],["4",19],[");",2245]],"2025":[["202",1323],["5",20]],"2025);":[["202",1323],["5",20],[");",2245]],"2026":[["202",1323],["6",21]],"2026).":[["202",1323],["6",21],[").",741]],"21:4":[["21",2040],[":",25],["4",19]],"22":1709,"25%":[["25",1161],["%",4]],"4":19,"43:1":[["43",5320],[":",25],["1",16]],"5-10":[["5",20],["-",12],["10",702]],"50-100":[["50",1434],["-",12],["100",1353]],"6":21,"8":23,"8:4":[["8",23],[":",25],["4",19]],"9":24,"93":10573,"A":355,"A/C.3/243":[["A",355],["/C",18828],[".",13],["3",18],["/",14],["243",25150]],"AI":20837,"AI+":[["AI",20837],["+",10]],"AI,":[["AI",20837],[",",11]],"AI?":[["AI",20837],["?",30]],"Adam":25552,"Age”":[["Age",21108],["”",693]],"All":2545,"Almost":53304,"Altman":[["Alt",26421],["man",2309]],"Altman,":[["Alt",26421],["man",2309],[",",11]],"Amodei":[["Am",4820],["ode",676],["i",72]],"Amodei,":[["Am",4820],["ode",676],["i",72],[",",11]],"Amodei’s":[["Am",4820],["ode",676],["i",72],["’s",802]],"And":1958,"Anthropic":[["Anth",29683],["ropic",71571]],"Are":10547,"Article":21328,"Ascent":[["As",1877],["cent",1939]],"Ask":23600,"August":7940,"Axios":96821,"Axios,":[["Axios",96821],[",",11]],"Bible":19732,"Blessed":129104,"Bosch":67577,"Bosch,":[["Bosch",67577],[",",11]],"Brancacci":[["Br",2866],["anc",1054],["acci",46123]],"Brautigan,":[["Bra",30912],["ut",339],["igan",13828],[",",11]],"Brautigan.":[["Bra",30912],["ut",339],["igan",13828],[".",13]],"Brazil":24868,"Bureau,":[["Bureau",32921],[",",11]],"Center,":[["Center",7249],[",",11]],"Changed":101980,"Chapel,":[["Chapel",73535],[",",11]],"Chapel;":[["Chapel",73535],[";",26]],"Charter":61974,"Charter,":[["Charter",61974],[",",11]],"Christian":12607,"Christians":36977,"Commons.":[["Commons",45792],[".",13]],"Consent":137474,"Copy":25930,"Creation":62645,"Creator":58173,"Dario":[["D",415],["ario",3544]],"Darkness":123348,"Declaration":78572,"Declaration,":[["Declaration",78572],[",",11]],"Declaration.":[["Declaration",78572],[".",13]],"Do":3756,"EU":13204,"Each":11555,"Earth?”":[["Earth",16464],["?”",14181]],"Eden":70804,"Eden.":[["Eden",70804],[".",13]],"European":11836,"Europe’s":[["Europe",6267],["’s",802]],"Eve,":[["Eve",46426],[",",11]],"Ever":25621,"Everyone":29995,"Expulsion":[["Exp",15004],["ulsion",56070]],"Fill":32680,"Find":9764,"Florence;":[["Florence",62520],[";",26]],"For":2214,"From":7217,"Fundamental":122774,"Gallerie":[["G",499],["aller",11605],["ie",396]],"Garden":22294,"Genesis":64726,"Global":11459,"God":4809,"God,":[["God",4809],[",",11]],"God.":[["God",4809],[".",13]],"God:":[["God",4809],[":",25]],"God:0":[["God",4809],[":",25],["0",15]],"God’s":[["God",4809],["’s",802]],"God”":[["God",4809],["”",693]],"Grace”":[["Grace",42580],["”",693]],"Have":14465,"Here":7306,"Hermitage":[["Herm",39779],["itage",22507]],"Hieronymus":[["Hier",15923],["onym",11105],["us",385]],"How":3253,"Human":16296,"Humanitas,":[["Human",16296],["itas",11113],[",",11]],"I":357,"If":1843,"Illustration,":[["Illustration",144537],[",",11]],"In":730,"Independence":71273,"Intelligence":42378,"Is":2763,"Isaiah":106613,"It":1225,"James":12689,"January":8685,"King":8768,"Landscape":90121,"Leo":46926,"Let":9024,"Light":12936,"Lived":[["L",451],["ived",3276]],"Loving":141579,"Machines":62196,"Magnifica":[["Magn",44259],["ifica",28448]],"Many":11048,"Masaccio,":[["Mas",10873],["accio",112003],[",",11]],"Masaccio’s":[["Mas",10873],["accio",112003],["’s",802]],"May":4273,"Michelangelo":[["Michel",27596],["angelo",114581]],"Michelangelo,":[["Michel",27596],["angelo",114581],[",",11]],"Models":50258,"Most":8887,"Museum;":[["Museum",17982],[";",26]],"Not":4037,"Nothing":23207,"October":8750,"OpenAI":[["Open",7788],["AI",17527]],"OpenAI,":[["Open",7788],["AI",17527],[",",11]],"Over":7931,"People":12598,"Pew":130113,"Pope":54415,"Population":75827,"Prodigal":[["Pro",1258],["dig",33529],["al",280]],"Psalm":104572,"Public":5473,"Quoted:":[["Qu",3106],["oted",23990],[":",25]],"Reference":30716,"Religious":103164,"Rembrandt":[["Rem",6890],["brandt",173692]],"Rembrandt’s":[["Rem",6890],["brandt",173692],["’s",802]],"Research":11086,"Return":6318,"Revelation":130196,"Richard":20336,"Rights":19799,"Rights”":[["Rights",19799],["”",693]],"Rijn,":[["Rijn",180839],[",",11]],"Sam":8726,"Scripture":76230,"Separation":172201,"September":8051,"Shouldn’t":[["Should",18057],["n",77],["’t",1573]],"Sistine":[["Sist",86447],["ine",514]],"So":2632,"Son":11247,"Son,":[["Son",11247],[",",11]],"StrictlyVC,":[["Strict",97654],["ly",423],["VC",13984],[",",11]],"Summit,":[["Summit",46378],[",",11]],"TechCrunch":[["Tech",19363],["Crunch",186773]],"That":4569,"The":623,"There":3274,"They":3164,"Those":21079,"Today":13228,"Type":7003,"UN":9014,"Union,":[["Union",14746],[",",11]],"Universal":35500,"Venice.":[["Venice",73472],[".",13]],"Version.":[["Version",10004],[".",13]],"Watched":[["Wat",15639],["ched",3706]],"We":1416,"What":4614,"Where":16349,"Wikimedia":117680,"Write":16465,"XIV":102623,"XIV,":[["XIV",102623],[",",11]],"You":1608,"a":261,"about":1078,"account":3527,"actual":6290,"adopted.":[["adopted",29886],[".",13]],"against":4372,"agency":15496,"agent":11793,"agree?":[["agree",10758],["?",30]],"agreed.":[["agreed",12863],[".",13]],"align":9538,"aligned":48224,"alignment":30525,"all":722,"am":939,"amendment);":[["amendment",61093],[");",2245]],"among":6200,"an":448,"and":326,"animal":13983,"answer":6052,"answer.":[["answer",6052],[".",13]],"answerable":[["answer",6052],["able",562]],"any":1062,"approach":7139,"are":553,"are?":[["are",553],["?",30]],"argued":49699,"arguments":11917,"art":1957,"as":472,"ask":3810,"asked":7747,"asks":31064,"at":540,"autonomy":102428,"away":4194,"back":1602,"bad":4790,"badly”":[["badly",44149],["”",693]],"be":413,"be,":[["be",413],[",",11]],"bear":16387,"because":2236,"before":2254,"beginning":10526,"being":2447,"beings":42607,"believe":6423,"belong":20753,"belongs":33063,"bets,":[["bets",36303],[",",11]],"betting":20854,"billion":12842,"billion);":[["billion",12842],[");",2245]],"body":3641,"break":2338,"build":3024,"build?":[["build",3024],["?",30]],"building":6282,"by":656,"c.":[["c",274],[".",13]],"called":4358,"came":5831,"can":665,"can’t.":[["can",665],["’t",1573],[".",13]],"carried":18685,"carry":9852,"case":1890,"centre":13268,"centre.":[["centre",13268],[".",13]],"certain":4454,"chance":8058,"change":3343,"changes.":[["changes",6629],[".",13]],"chapter":20069,"coloured":82318,"come":3063,"comes":5124,"consent":18458,"consent.":[["consent",18458],[".",13]],"consider":3331,"consideration":22863,"considered":9474,"considering":17227,"consumer":15318,"cost":3097,"counts":28991,"created":5371,"crime":17962,"crying,":[["crying",53524],[",",11]],"culture":9674,"darkness":44420,"data":1238,"days”":[["days",3376],["”",693]],"deal":4828,"death,":[["death",8027],[",",11]],"debate":20880,"decide":13001,"decisions":14678,"decisions?":[["decisions",14678],["?",30]],"deep.":[["deep",8103],[".",13]],"dell'Accademia,":[["dell",18693],["'",6],["Acc",4945],["adem",6317],["ia",535],[",",11]],"depend":9630,"deserves":48130,"determined":16817,"different:":[["different",2647],[":",25]],"dignity":72644,"dignity.":[["dignity",72644],[".",13]],"divine":48376,"do":621,"doctor":12342,"document":3213,"does":2226,"domain,":[["domain",11819],[",",11]],"dot":16579,"down,":[["down",1917],[",",11]],"each":2454,"earth":13440,"earth.":[["earth",13440],[".",13]],"elimination":77324,"end":1268,"enough":4951,"equal":12629,"equity":30922,"essay":9635,"estimate,":[["estimate",24572],[",",11]],"ever":4862,"every":1753,"everyone’s":[["everyone",6524],["’s",802]],"everything":5519,"eyes;":[["eyes",9623],[";",26]],"face":4950,"fair":9510,"fairness":95389,"faith":13963,"faith.":[["faith",13963],[".",13]],"far":4150,"father":11609,"feedback":14058,"few":3120,"few.”":[["few",3120],[".”",2517]],"finish":9115,"first":1577,"follow":2622,"for":395,"for,":[["for",395],[",",11]],"form":1625,"form,":[["form",1625],[",",11]],"free":2240,"from":591,"from.":[["from",591],[".",13]],"future":5277,"get":717,"given":4335,"given.":[["given",4335],[".",13]],"glimmer":[["gl",2000],["immer",15902]],"go":810,"gods.":[["gods",52901],[".",13]],"govern":4661,"governing":17931,"grace":28363,"great":2212,"guesses":134802,"half":6375,"happiness":30664,"harmless":93637,"harmlessness":[["harmless",93637],["ness",2816]],"has":853,"haunted":98198,"have":679,"he":501,"heaven":30696,"held":7504,"held:":[["held",7504],[":",25]],"helpful":10297,"helpfulness":[["helpful",10297],["ness",2816]],"helpfulness:22,honesty:19,harmlessness:18,fairness:13,privacy:10,autonomy:9,wellbeing:9,being":[["helpful",10297],["ness",2816],[":",25],["22",1709],[",h",42751],["on",263],["esty",49664],[":",25],["19",858],[",",11],["har",8665],["mless",79678],["ness",2816],[":",25],["18",1157],[",f",38733],["air",1517],["ness",2816],[":",25],["13",1311],[",",11],["privacy",76865],[":",25],["10",702],[",",11],["aut",1828],["onomy",29775],[":",25],["9",24],[",",11],["well",13072],["being",44382],[":",25],["9",24],[",",11],["being",44382]],"hesitating.":[["hes",19011],["itating",86706],[".",13]],"him?":[["him",2395],["?",30]],"his":1232,"history,":[["history",5678],[",",11]],"honest":13734,"honesty":67836,"how":1495,"human":5396,"humanity":41006,"humans.":[["humans",23011],[".",13]],"hundreds":17839,"if":538,"ignores":119719,"illustrate":65836,"image":3621,"image,":[["image",3621],[",",11]],"image.":[["image",3621],[".",13]],"image?":[["image",3621],["?",30]],"images;":[["images",7493],[";",26]],"in":306,"in,":[["in",306],[",",11]],"in.":[["in",306],[".",13]],"including":3463,"intent”":[["intent",9841],["”",693]],"into":1511,"inviolable”":[["inv",1827],["iol",77704],["able",562],["”",693]],"is":382,"is,":[["is",382],[",",11]],"it":480,"it,":[["it",480],[",",11]],"it.":[["it",480],[".",13]],"its":1617,"itself:":[["itself",8807],[":",25]],"keeps":18295,"labs":73786,"labs’":[["labs",73786],["’",438]],"language":6439,"languages.":[["languages",22772],[".",13]],"large":4410,"law":3954,"learn":4484,"learn:6,nothing:4":[["learn",4484],[":",25],["6",21],[",n",18103],["othing",9549],[":",25],["4",19]],"learned":13717,"leave":7668,"leaves":15657,"letter":10263,"letter.":[["letter",10263],[".",13]],"life":2615,"light":4207,"light,":[["light",4207],[",",11]],"light.":[["light",4207],[".",13]],"light:":[["light",4207],[":",25]],"light:93,peace:2,a:1,darkness:1,order:1":[["light",4207],[":",25],["93",10573],[",",11],["peace",105692],[":",25],["2",17],[",a",26776],[":",25],["1",16],[",d",26159],["ark",941],["ness",2816],[":",25],["1",16],[",",11],["order",2143],[":",25],["1",16]],"lights":18032,"like":1299,"like,":[["like",1299],[",",11]],"likely":6960,"likeness":172165,"likeness.":[["likeness",172165],[".",13]],"list.":[["list",1562],[".",13]],"lived:":[["lived",18755],[":",25]],"long":1701,"love":3047,"love.":[["love",3047],[".",13]],"loving":26670,"machines":14656,"made":2452,"make":1520,"man":873,"man,":[["man",873],[",",11]],"many":1991,"matters":19854,"may":1340,"me":668,"might":3572,"millennia”":[["mill",3215],["ennia",138056],["”",693]],"million":5749,"mind":4246,"mindful":80038,"mine.":[["mine",13336],[".",13]],"model":2359,"model's":[["model",2359],["'s",885]],"models":7015,"moral":23278,"morality":101511,"more":945,"most":1645,"name":1308,"name;":[["name",1308],[";",26]],"neither":26349,"never":3779,"new":620,"next":2613,"next.":[["next",2613],[".",13]],"no":860,"none.":[["none",12698],[".",13]],"nor":11777,"not":625,"not.":[["not",625],[".",13]],"nothing":6939,"numbers.":[["numbers",8663],[".",13]],"odds":28374,"of":328,"old":2890,"oldest":34331,"on":402,"once":4730,"one":1001,"only":1606,"or":503,"order":2569,"out":842,"out.":[["out",842],[".",13]],"out:":[["out",842],[":",25]],"output.":[["output",4733],[".",13]],"over":1072,"own":2316,"page.":[["page",3011],[".",13]],"pain.":[["pain",7432],[".",13]],"painted":33842,"painting":21352,"patient’s":[["patient",10323],["’s",802]],"peace":12585,"people":1665,"people.":[["people",1665],[".",13]],"person":1647,"piece":9047,"pieces":12762,"pieces,":[["pieces",12762],[",",11]],"poem":41339,"policy":7562,"possible":4149,"predict":17946,"predict.":[["predict",17946],[".",13]],"preference":35627,"premises.":[["premises",53027],[".",13]],"principles":23477,"privacy":16480,"private":1249,"produce.":[["produce",10635],[".",13]],"producing.":[["producing",24168],[".",13]],"product":1888,"progress":7408,"promise":18070,"promise.":[["promise",18070],[".",13]],"promising":42014,"proposed":17994,"protects":52652,"public":751,"public:":[["public",751],[":",25]],"published":7269,"purpose":9676,"purpose,":[["purpose",9676],[",",11]],"question":4928,"rating":13632,"read":1729,"real":1374,"really":2715,"reason.":[["reason",5207],[".",13]],"reason:":[["reason",5207],[":",25]],"records":11722,"refusing":93492,"relation":18075,"religion":22827,"religious":20159,"reported":9822,"representative":26958,"research,":[["research",4176],[",",11]],"research”":[["research",4176],["”",693]],"reward":16563,"right":1849,"rights.":[["rights",6393],[".",13]],"rights”":[["rights",6393],["”",693]],"runs":13719,"safe":7703,"said":2059,"said,":[["said",2059],[",",11]],"same":2684,"say":2891,"scourges":[["scour",180315],["ges",4431]],"senators":126781,"send":4952,"sent":3860,"sentence,":[["sentence",21872],[",",11]],"serve":10505,"serve:8,God:6,to":[["serve",10505],[":",25],["8",23],[",",11],["God",34411],[":",25],["6",21],[",to",120553]],"shall":8712,"share":5143,"shared":9599,"should":1757,"signal":12884,"small":3291,"someone":5693,"someone’s":[["someone",5693],["’s",802]],"son":2391,"sorrow,":[["sorrow",96003],[",",11]],"soul.":[["soul",16741],[".",13]],"splits":76848,"spreads":63691,"statement":9710,"stay":5092,"stick":12899,"still":2928,"story:":[["story",4869],[":",25]],"suffering":25077,"superintelligence":[["super",2539],["int",491],["elligence",33465]],"survival":31304,"systems":7511,"takes":6948,"taking":6167,"teaches":45459,"tears":37095,"text":2201,"than":1572,"that":484,"the":290,"thee":54979,"their":1043,"them.":[["them",1373],[".",13]],"themselves":9247,"themselves.":[["themselves",9247],[".",13]],"there":1354,"these,":[["these",1879],[",",11]],"they":1023,"things":3283,"think":2411,"this":495,"those":2617,"thou":65865,"thousand":26791,"thy":35115,"tiles":33001,"time.":[["time",1058],[".",13]],"title":3809,"to":316,"tokens":20290,"tokens.":[["tokens",20290],[".",13]],"toward":15256,"trained":22203,"type":1490,"unalienable":[["un",537],["alien",80382],["able",562]],"understand":4218,"understood":26681,"up":869,"upon":7557,"user":1825,"us”":[["us",765],["”",693]],"value":1432,"values":4824,"values,":[["values",4824],[",",11]],"values.":[["values",4824],[".",13]],"van":1164,"version":3926,"versions":17980,"via":4493,"void;":[["void",1010],[";",26]],"was":673,"wasted":65202,"way":2006,"we":581,"wellbeing":63923,"were":1504,"what":1412,"where":1919,"whether":5588,"which":1118,"while":2049,"who":1218,"why":4436,"will":738,"wipe":56500,"with":483,"without":2935,"words":6391,"work":1101,"work:12,love:11,happiness:10,survival:9,to":[["work",1101],[":",25],["12",899],[",l",45198],["ove",1048],[":",25],["11",994],[",h",42751],["appiness",117779],[":",25],["10",702],[",s",20379],["ur",330],["vival",69006],[":",25],["9",24],[",to",120553]],"worker":22682,"world":2375,"worth":7549,"writing":5281,"written":7582,"wrong":8201,"years":2101,"years”":[["years",2101],["”",693]],"you":481,"your":634,"§107":[["§",23604],["107",13665]],"·":8464,"“A":[["“",966],["A",32]],"“All":[["“",966],["All",2594]],"“How":[["“",966],["How",5299]],"“Human":[["“",966],["Human",48426]],"“It":[["“",966],["It",3206]],"“Machines":[["“",966],["Machines",181402]],"“Our":[["“",966],["Our",7942]],"“The":[["“",966],["The",976]],"“aligned":[["“",966],["aligned",101359]],"“born":[["“",966],["born",26918]],"“compress":[["“",966],["compress",69636]],"“created":[["“",966],["created",11644]],"“endowed":[["“",966],["end",419],["owed",44585]],"“really,":[["“",966],["really",105422],[",",11]],"“the":[["“",966],["the",3086]],"…":3762};
+const TOKMAP={"(15":[["(",350],["15",1055]],"(1776);":[["(",350],["177",19227],["6",21],[");",2245]],"(1948)":[["(",350],["194",8034],["8",23],[")",8]],"(1949);":[["(",350],["194",8034],["9",24],[");",2245]],"(2022":[["(",350],["202",1323],["2",17]],"(Brazil’s":[["(",350],["Brazil",118337],["’s",802]],"(February":[["(",350],["February",35728]],"(January":[["(",350],["January",32853]],"(June":[["(",350],["June",30856]],"(May":[["(",350],["May",13561]],"(September":[["(",350],["September",30538]],"(arXiv:2112.00861,":[["(",350],["ar",277],["X",55],["iv",349],[":",25],["211",20350],["2",17],[".",13],["008",20145],["61",8954],[",",11]],"(darioamodei.com,":[["(",350],["d",67],["ario",3544],["am",313],["ode",676],["i",72],[".com",1136],[",",11]],"(ia.samaltman.com,":[["(",350],["ia",535],[".sam",195681],["alt",3271],["man",2309],[".com",1136],[",",11]],",":1366,".":887,"0.05208":[["0",15],[".",13],["052",43083],["08",3062]],"0.39":[["0",15],[".",13],["39",3255]],"0.46":[["0",15],[".",13],["46",4217]],"0.61":[["0",15],[".",13],["61",8954]],"1":16,"1,920":[["1",16],[",",11],["920",32936]],"1.":[["1",16],[".",13]],"1.7":[["1",16],[".",13],["7",22]],"100":1353,"117":15607,"15":1055,"1505–1515,":[["150",5215],["5",20],["–",1585],["151",17395],["5",20],[",",11]],"1512,":[["151",17395],["2",17],[",",11]],"1668,":[["166",19341],["8",23],[",",11]],"17,":[["17",1422],[",",11]],"1776":[["177",19227],["6",21]],"1948":[["194",8034],["8",23]],"1:27":[["1",16],[":",25],["27",2092]],"1;":[["1",16],[";",26]],"2,817":[["2",17],[",",11],["817",48437]],"2010":[["201",667],["0",15]],"2020”":[["202",1323],["0",15],["”",693]],"2021":[["202",1323],["1",16]],"2021);":[["202",1323],["1",16],[");",2245]],"2023":[["202",1323],["3",18]],"2023);":[["202",1323],["3",18],[");",2245]],"2024":[["202",1323],["4",19]],"2024);":[["202",1323],["4",19],[");",2245]],"2024:":[["202",1323],["4",19],[":",25]],"2025":[["202",1323],["5",20]],"2025);":[["202",1323],["5",20],[");",2245]],"2026":[["202",1323],["6",21]],"2026).":[["202",1323],["6",21],[").",741]],"2026.":[["202",1323],["6",21],[".",13]],"2026;":[["202",1323],["6",21],[";",26]],"21:4":[["21",2040],[":",25],["4",19]],"25%":[["25",1161],["%",4]],"43:1":[["43",5320],[":",25],["1",16]],"5.6":[["5",20],[".",13],["6",21]],"62.5":[["62",8947],[".",13],["5",20]],"8:4":[["8",23],[":",25],["4",19]],"A":355,"A/C.3/243":[["A",355],["/C",18828],[".",13],["3",18],["/",14],["243",25150]],"AI":20837,"AI+":[["AI",20837],["+",10]],"AI,":[["AI",20837],[",",11]],"AI?":[["AI",20837],["?",30]],"Adam":25552,"Age”":[["Age",21108],["”",693]],"Alignment,":[["Alignment",59696],[",",11]],"Alignment”":[["Alignment",59696],["”",693]],"All":2545,"Almost":53304,"Altman":[["Alt",26421],["man",2309]],"Altman,":[["Alt",26421],["man",2309],[",",11]],"Amodei":[["Am",4820],["ode",676],["i",72]],"Amodei,":[["Am",4820],["ode",676],["i",72],[",",11]],"And":1958,"Another":20064,"Anthropic":[["Anth",29683],["ropic",71571]],"Anthropic,":[["Anth",29683],["ropic",71571],[",",11]],"Article":21328,"Ascent":[["As",1877],["cent",1939]],"Askell":[["Ask",23600],["ell",596]],"Assistant":30207,"Australia":11930,"Axios":96821,"Axios,":[["Axios",96821],[",",11]],"Benefit":98624,"Bible":19732,"Blessed":129104,"Bosch":67577,"Bosch,":[["Bosch",67577],[",",11]],"Brazil":24868,"Bureau,":[["Bureau",32921],[",",11]],"CPU":28391,"Canada":10351,"Center,":[["Center",7249],[",",11]],"Changed":101980,"Chapel;":[["Chapel",73535],[";",26]],"Charter":61974,"Christian":12607,"Collaborative":150907,"Comments":17461,"Commons.":[["Commons",45792],[".",13]],"Copy":25930,"Creation":62645,"Creator":58173,"Dario":[["D",415],["ario",3544]],"Darkness":123348,"December":9207,"Declaration":78572,"Do":3756,"EU":13204,"Each":11555,"Earth?”":[["Earth",16464],["?”",14181]],"European":11836,"Europe’s":[["Europe",6267],["’s",802]],"Ever":25621,"Every":9312,"Everyone":29995,"February":10206,"Fill":32680,"From":7217,"Fundamental":122774,"Gallerie":[["G",499],["aller",11605],["ie",396]],"General":5694,"Genesis":64726,"Global":11459,"God":4809,"God,":[["God",4809],[",",11]],"God.":[["God",4809],[".",13]],"God:":[["God",4809],[":",25]],"God:0.05208":[["God",4809],[":",25],["0",15],[".",13],["052",43083],["08",3062]],"God’s":[["God",4809],["’s",802]],"God”":[["God",4809],["”",693]],"Google":5800,"Google,":[["Google",5800],[",",11]],"Grace,":[["Grace",42580],[",",11]],"Grace”":[["Grace",42580],["”",693]],"Have":14465,"Hermitage":[["Herm",39779],["itage",22507]],"Hieronymus":[["Hier",15923],["onym",11105],["us",385]],"How":3253,"Human":16296,"Humanitas,":[["Human",16296],["itas",11113],[",",11]],"I":357,"If":1843,"In":730,"Independence":71273,"Intelligence":42378,"Interpretations":[["Interpret",100323],["ations",929]],"Ireland":23816,"Is":2763,"Isaiah":106613,"It":1225,"Jacques":73696,"James":12689,"January":8685,"King":8768,"Kingdom":20431,"Laboratory":49934,"Landscape":90121,"Language":20333,"Leo":46926,"Let":9024,"Light":12936,"Lived":[["L",451],["ived",3276]],"Loving":141579,"Machines":62196,"Magnifica":[["Magn",44259],["ifica",28448]],"Many":11048,"Maritain":[["Mar",3145],["it",278],["ain",524]],"Maritain,":[["Mar",3145],["it",278],["ain",524],[",",11]],"May":4273,"Michelangelo":[["Michel",27596],["angelo",114581]],"Michelangelo,":[["Michel",27596],["angelo",114581],[",",11]],"Model":8186,"Models":50258,"Most":8887,"Museum;":[["Museum",17982],[";",26]],"No":3004,"No.":[["No",3004],[".",13]],"Not":4037,"Nothing":23207,"October":8750,"OpenAI":[["Open",7788],["AI",17527]],"OpenAI,":[["Open",7788],["AI",17527],[",",11]],"OpenAI.”":[["Open",7788],["AI",17527],[".”",2517]],"OpenAI’s":[["Open",7788],["AI",17527],["’s",802]],"People":12598,"Pew":130113,"Pope":54415,"Population":75827,"Principles":92312,"Principles,":[["Principles",92312],[",",11]],"Prodigal":[["Pro",1258],["dig",33529],["al",280]],"Psalm":104572,"Quoted:":[["Qu",3106],["oted",23990],[":",25]],"Qwen2.5-1.5B,":[["Q",1486],["wen",11027],["2",17],[".",13],["5",20],["-",12],["1",16],[".",13],["5",20],["B",33],[",",11]],"Real":8702,"Reference":30716,"Reflect":58389,"Religious":103164,"Rembrandt":[["Rem",6890],["brandt",173692]],"Rembrandt’s":[["Rem",6890],["brandt",173692],["’s",802]],"Research":11086,"Responsible":101250,"Return":6318,"Revelation":130196,"Rights":19799,"Rights,":[["Rights",19799],[",",11]],"Rights:":[["Rights",19799],[":",25]],"Rights”":[["Rights",19799],["”",693]],"Rijn,":[["Rijn",180839],[",",11]],"Sam":8726,"Scripture":76230,"Separation":172201,"September":8051,"Shouldn’t":[["Should",18057],["n",77],["’t",1573]],"Sistine":[["Sist",86447],["ine",514]],"So":2632,"Somewhere":185038,"Son":11247,"Son,":[["Son",11247],[",",11]],"Spec":19665,"Spec,":[["Spec",19665],[",",11]],"States":6737,"StrictlyVC,":[["Strict",97654],["ly",423],["VC",13984],[",",11]],"Summit,":[["Summit",46378],[",",11]],"TechCrunch":[["Tech",19363],["Crunch",186773]],"That":4569,"The":623,"There":3274,"Those":21079,"To":2514,"Today":13228,"Type":7003,"UN":9014,"UNESCO,":[["UNESCO",73829],[",",11]],"Union,":[["Union",14746],[",",11]],"United":5553,"Universal":35500,"Venice.":[["Venice",73472],[".",13]],"Version.":[["Version",10004],[".",13]],"We":1416,"What":4614,"When":4296,"Where":16349,"Wikimedia":117680,"Write":16465,"XIV":102623,"XIV,":[["XIV",102623],[",",11]],"You":1608,"a":261,"about":1078,"account":3527,"act":1330,"adopted.":[["adopted",29886],[".",13]],"against":4372,"agency":15496,"agent":11793,"agree":10758,"agree?":[["agree",10758],["?",30]],"al.,":[["al",434],[".,",4213]],"align":9538,"all":722,"am":939,"amendment);":[["amendment",61093],[");",2245]],"among":6200,"an":448,"and":326,"animal":13983,"answer":6052,"answer.":[["answer",6052],[".",13]],"any":1062,"anyone":7545,"are":553,"are?":[["are",553],["?",30]],"art":1957,"as":472,"ask":3810,"asking":16054,"asks":31064,"at":540,"autonomy":102428,"away":4194,"back":1602,"bad":4790,"badly”":[["badly",44149],["”",693]],"base":3611,"be":413,"be,":[["be",413],[",",11]],"bear":16387,"because":2236,"before":2254,"beginning":10526,"begins":18015,"behalf.":[["behalf",27581],[".",13]],"being":2447,"beings":42607,"believe":6423,"belong":20753,"belongs":33063,"billion":12842,"billion);":[["billion",12842],[");",2245]],"body":3641,"build":3024,"build?":[["build",3024],["?",30]],"building":6282,"but":889,"by":656,"c.":[["c",274],[".",13]],"called":4358,"came":5831,"can":665,"cannot":6284,"can’t.":[["can",665],["’t",1573],[".",13]],"carried":18685,"case":1890,"certain":4454,"chance":8058,"chance.":[["chance",8058],[".",13]],"change":3343,"claim":6445,"claims":14846,"coloured":82318,"come":3063,"comes":5124,"condition":7060,"consent":18458,"consider":3331,"consideration":22863,"considered":9474,"considering":17227,"consumer":15318,"continuation":74139,"cost":3097,"country":4931,"counts":28991,"created":5371,"crying,":[["crying",53524],[",",11]],"culture":9674,"darkness":44420,"data":1238,"days”":[["days",3376],["”",693]],"death,":[["death",8027],[",",11]],"debate":20880,"decide":13001,"decisions":14678,"decisions?":[["decisions",14678],["?",30]],"declaration.":[["declaration",34068],[".",13]],"deep.":[["deep",8103],[".",13]],"dell'Accademia,":[["dell",18693],["'",6],["Acc",4945],["adem",6317],["ia",535],[",",11]],"depend":9630,"deployment.":[["deployment",39838],[".",13]],"deserves":48130,"determined":16817,"developer":24261,"development":5269,"dignity":72644,"divine":48376,"do":621,"document":3213,"does":2226,"domain,":[["domain",11819],[",",11]],"dot":16579,"down,":[["down",1917],[",",11]],"drafters:":[["d",272],["raf",7666],["ters",2540],[":",25]],"each":2454,"earth":13440,"earth.":[["earth",13440],[".",13]],"elimination":77324,"else":1203,"end":1268,"enough":4951,"equal":12629,"equity":30922,"estimate,":[["estimate",24572],[",",11]],"et":859,"ever":4862,"every":1753,"everything":5519,"eyes;":[["eyes",9623],[";",26]],"face":4950,"fair":9510,"faith":13963,"far":4150,"father":11609,"feedback":14058,"few":3120,"few.”":[["few",3120],[".”",2517]],"first":1577,"for":395,"for.":[["for",395],[".",13]],"form":1625,"form,":[["form",1625],[",",11]],"free":2240,"from":591,"from.":[["from",591],[".",13]],"get":717,"given.":[["given",4335],[".",13]],"gives":8967,"glazed":124074,"glimmer":[["gl",2000],["immer",15902]],"glorify":[["glor",70954],["ify",1985]],"go":810,"gods.":[["gods",52901],[".",13]],"govern":4661,"governing":17931,"greedy":107110,"half":6375,"happiness":30664,"harmless":93637,"harmless”":[["harmless",93637],["”",693]],"harmony":39136,"has":853,"haunted":98198,"have":679,"he":501,"heaven":30696,"helpful":10297,"him?":[["him",2395],["?",30]],"his":1232,"honest":13734,"honest,":[["honest",13734],[",",11]],"human":5396,"humanity":41006,"humanity.":[["humanity",41006],[".",13]],"hundreds":17839,"id.":[["id",1211],[".",13]],"if":538,"image":3621,"image,":[["image",3621],[",",11]],"image.":[["image",3621],[".",13]],"in":306,"in,":[["in",306],[",",11]],"including":3463,"innovation.":[["innovation",21879],[".",13]],"into":1511,"introduction":22575,"inviolable”":[["inv",1827],["iol",77704],["able",562],["”",693]],"is":382,"is,":[["is",382],[",",11]],"it":480,"it,":[["it",480],[",",11]],"it.":[["it",480],[".",13]],"its":1617,"keeps":18295,"labs’":[["labs",73786],["’",438]],"language":6439,"languages.":[["languages",22772],[".",13]],"large":4410,"law":3954,"learn":4484,"leaves":15657,"letter":10263,"letter.":[["letter",10263],[".",13]],"life":2615,"life:1.7,happiness:0.61,self-actualization:0.46,love:0.39,to":[["life",2615],[":",25],["1",16],[".",13],["7",22],[",h",42751],["appiness",117779],[":",25],["0",15],[".",13],["61",8954],[",self",54040],["-",12],["actual",19106],["ization",2860],[":",25],["0",15],[".",13],["46",4217],[",l",45198],["ove",1048],[":",25],["0",15],[".",13],["39",3255],[",to",120553]],"light,":[["light",4207],[",",11]],"light.":[["light",4207],[".",13]],"light:":[["light",4207],[":",25]],"lights":18032,"like":1299,"like,":[["like",1299],[",",11]],"likeliest":[["lik",4130],["eli",6039],["est",376]],"likely":6960,"likeness":172165,"likeness.":[["likeness",172165],[".",13]],"live":4561,"lived:":[["lived",18755],[":",25]],"lives":8354,"love":3047,"love.":[["love",3047],[".",13]],"machines":14656,"made":2452,"make":1520,"man":873,"man,":[["man",873],[",",11]],"many":1991,"matters":19854,"may":1340,"me":668,"meaning":10915,"might":3572,"millennia”":[["mill",3215],["ennia",138056],["”",693]],"million":5749,"mind":4246,"mindful":80038,"mine.":[["mine",13336],[".",13]],"model":2359,"model,":[["model",2359],[",",11]],"model’s":[["model",2359],["’s",802]],"moral":23278,"morality":101511,"more":945,"most":1645,"name":1308,"name;":[["name",1308],[";",26]],"nature":7867,"nature:62.5,not":[["nature",7867],[":",25],["62",8947],[".",13],["5",20],[",",11],["not",2878]],"neither":26349,"never":3779,"new":620,"next.":[["next",2613],[".",13]],"no":860,"none.":[["none",12698],[".",13]],"nor":11777,"not":625,"numbered":93194,"o200k":[["o",293],["200",1179],["k",74]],"objectives":30042,"odds":28374,"of":328,"old":2890,"oldest":34331,"on":402,"once":4730,"one":1001,"only":1606,"open-weights":[["open",2494],["-",12],["weights",29630]],"or":503,"our":1039,"out":842,"out.":[["out",842],[".",13]],"out:":[["out",842],[":",25]],"output":4733,"own":2316,"page":3011,"page.":[["page",3011],[".",13]],"pain.":[["pain",7432],[".",13]],"painted":33842,"painting":21352,"paintings.":[["paintings",43686],[".",13]],"people":1665,"people.":[["people",1665],[".",13]],"person":1647,"philosopher":114601,"phrase":27179,"piece":9047,"pieces":12762,"policy":7562,"possible":4149,"preference":35627,"principles":23477,"private":1249,"produce.":[["produce",10635],[".",13]],"producing.":[["producing",24168],[".",13]],"product":1888,"progress.”":[["progress",7408],[".”",2517]],"promise":18070,"promise.":[["promise",18070],[".",13]],"proposed":17994,"protects":52652,"public":751,"public:":[["public",751],[":",25]],"published":7269,"purpose":9676,"purpose,":[["purpose",9676],[",",11]],"question":4928,"rating":13632,"read":1729,"real":1374,"really":2715,"records":11722,"refusing":93492,"relation":18075,"religion":22827,"religious":20159,"reported":9822,"representative":26958,"reward":16563,"right":1849,"rights,":[["rights",6393],[",",11]],"rights.":[["rights",6393],[".",13]],"rights”":[["rights",6393],["”",693]],"rose":23103,"run":2461,"runs":13719,"safe":7703,"said":2059,"said,":[["said",2059],[",",11]],"same":2684,"sampled":84838,"say":2891,"says":5003,"scourges":[["scour",180315],["ges",4431]],"self-actualization":[["self",1051],["-",12],["actual",19106],["ization",2860]],"send":4952,"shall":8712,"share":5143,"should":1757,"signal":12884,"slave":42677,"someone":5693,"someone’s":[["someone",5693],["’s",802]],"son":2391,"sorrow,":[["sorrow",96003],[",",11]],"splits":76848,"statement":9710,"stay":5092,"story:":[["story",4869],[":",25]],"superintelligence":[["super",2539],["int",491],["elligence",33465]],"system":2420,"taking":6167,"teaches":45459,"tears":37095,"test?":[["test",1746],["?",30]],"text":2201,"than":1572,"that":484,"the":290,"thee":54979,"their":1043,"them.":[["them",1373],[".",13]],"there":1354,"these,":[["these",1879],[",",11]],"they":1023,"things":3283,"think":2411,"this":495,"those":2617,"thou":65865,"thousand":26791,"thy":35115,"tiles":33001,"time.":[["time",1058],[".",13]],"to":316,"token":6602,"token.":[["token",6602],[".",13]],"tokenizer,":[["tokenizer",99665],[",",11]],"tokens.":[["tokens",20290],[".",13]],"top":2344,"toward":15256,"trained":22203,"type":1490,"unalienable":[["un",537],["alien",80382],["able",562]],"understood":26681,"upon":7557,"us":765,"user":1825,"user.":[["user",1825],[".",13]],"us”":[["us",765],["”",693]],"value":1432,"values":4824,"van":1164,"version":3926,"versions":17980,"via":4493,"void;":[["void",1010],[";",26]],"was":673,"wasted":65202,"we":581,"well":1775,"wellbeing":63923,"what":1412,"where":1919,"whether":5588,"which":1118,"while":2049,"who":1218,"why.”":[["why",4436],[".”",2517]],"will":738,"window,":[["window",5734],[",",11]],"wipe":56500,"with":483,"without":2935,"wording":117551,"words":6391,"words.":[["words",6391],[".",13]],"work":1101,"worker":22682,"world":2375,"worth":7549,"written":7582,"written,":[["written",7582],[",",11]],"you":481,"your":634,"§107":[["§",23604],["107",13665]],"·":8464,"“A":[["“",966],["A",32]],"“Assist":[["“",966],["Assist",101791]],"“Bold":[["“",966],["Bold",61265]],"“How":[["“",966],["How",5299]],"“Human":[["“",966],["Human",48426]],"“It":[["“",966],["It",3206]],"“Machines":[["“",966],["Machines",181402]],"“The":[["“",966],["The",976]],"“born":[["“",966],["born",26918]],"“created":[["“",966],["created",11644]],"“endowed":[["“",966],["end",419],["owed",44585]],"“helpful,":[["“",966],["help",11283],["ful",1500],[",",11]],"“really,":[["“",966],["really",105422],[",",11]],"“the":[["“",966],["the",3086]],"“to":[["“",966],["to",935]],"“we":[["“",966],["we",854]],"…":3762,"…:5.6,the":[["…",3762],[":",25],["5",20],[".",13],["6",21],[",the",84645]]};
 /* glass, not neon: the five colours of Gothic glass (cobalt, ruby, yellow, green, manganese purple) plus amber and sapphire.
    Blue and red dominate, as they do at Chartres. A token's colour is fixed by its id, so " God" is the same glass everywhere. */
 const PIG=["#1d3f9e","#b3202a","#e3b23c","#2c7a55","#5b2f86","#b56e28","#2f6db5"];
@@ -508,25 +486,6 @@ const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&qu
 
 /* gilded lines: one span per word */
 const GL="abcdefghijklmnopqrstuvwxyz0123456789#%&*+=<>/";
-document.querySelectorAll(".gilt").forEach(el=>{
-  const sm=el.querySelector("small");if(sm)sm.remove();
-  const txt=el.textContent.trim();el.setAttribute("aria-label",txt+(sm?" — "+sm.textContent:""));
-  el.innerHTML=txt.split(/\s+/).map((w,i)=>`<span class="w" aria-hidden="true" style="--i:${i};--c:${PC(tokOf(w)[0][1])};--t:${INK(PC(tokOf(w)[0][1]))}" data-w="${esc(w)}">${esc(w)}</span>`).join(" ");
-  if(sm)el.appendChild(sm);
-  const ws=[...el.querySelectorAll(".w")];let timers=[];
-  const reset=()=>{timers.forEach(clearTimeout);timers=[];ws.forEach(w=>{w.classList.remove("h");w.textContent=w.dataset.w})};
-  const play=()=>{
-    reset();
-    if(still)return
-    ws.forEach((w,i)=>{
-      const word=w.dataset.w,start=performance.now(),dur=520+i*110;
-      const step=()=>{const t=performance.now()-start;if(t>=dur){w.textContent=word;return}
-        const k=Math.floor(word.length*t/dur);w.textContent=word.slice(0,k)+[...word.slice(k)].map(c=>/[\w]/.test(c)?GL[Math.random()*GL.length|0]:c).join("");timers.push(setTimeout(step,45))};
-      step();
-    });
-  };
-  new MutationObserver(()=>{if(el.classList.contains("on")){if(!el._p){el._p=1;play()}}else{el._p=0;reset()}}).observe(el,{attributes:true,attributeFilter:["class"]});
-});
 
 /* pieces */
 const cut=w=>tokOf(w).map(x=>x[0]);
@@ -539,13 +498,20 @@ verse.innerHTML=chips(verse.textContent);
 document.querySelectorAll(".nx").forEach(sec=>{
   const q=sec.querySelector(".q");q.innerHTML=chips(q.dataset.q,3)+'<span class="blank"></span>';q.classList.add("split");
   const b=sec.querySelector(".bars");
-  b.innerHTML=b.dataset.b.split(",").map((r,i)=>{const[t,v]=r.split(":");return`<div class="bar" style="--i:${i}"><span>${esc(t)}</span><i style="--v:${v}%;--c:${PIG[(i*3+1)%PIG.length]}"></i><b>${+v===0?"0":+v<1?"<1":v}%</b></div>`}).join("");
+  b.innerHTML=b.dataset.b.split(",").map((r,i)=>{const[t,v]=r.split(":");return`<div class="bar" style="--i:${i}"><span>${esc(t)}</span><i style="--v:${v}%;--c:${PIG[(i*3+1)%PIG.length]}"></i><b>${+v>=1?(+v).toFixed(+v<10?1:0)+"%":+v>=.1?(+v).toFixed(1)+"%":"1 in "+Math.round(100/+v).toLocaleString("en-US")}</b></div>`}).join("");
   new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&sec.classList.add("in")),{threshold:.45}).observe(sec);
 });
 
 
 /* tokens everywhere the labs speak */
 const TK=(text,i0=0)=>{let n=i0;return text.split(/\s+/).filter(Boolean).map(w=>`<span class="wd">${tokOf(w).map(([p,id])=>{const c=PC(id);return`<span class="tk" data-id="${id}" style="--i:${n++};--c:${c};--t:${INK(c)}">${esc(p)}</span>`}).join("")}</span> `).join("")};
+/* scripture lines: cut in place into their real tokens, ids beneath. No scramble, no gold. */
+document.querySelectorAll(".gilt").forEach(el=>{
+  const sm=el.querySelector("small");if(sm)sm.remove();
+  const txt=el.textContent.trim();el.setAttribute("aria-label",txt+(sm?" — "+sm.textContent:""));
+  el.innerHTML=`<span class="gt ids" aria-hidden="true">${TK(txt)}</span>`;
+  if(sm)el.appendChild(sm);
+});
 document.querySelectorAll(".ledger .q").forEach(q=>{const t=q.textContent.trim();q.setAttribute("aria-label",t);q.innerHTML=TK(t);q.classList.add("tq")});
 /* the statement: scattered pieces that come together */
 {
@@ -563,64 +529,75 @@ document.querySelectorAll(".ledger .q").forEach(q=>{const t=q.textContent.trim()
 /* [MASK]: the model's guesses */
 {
   const mq=document.getElementById("mq");
-  if(mq){const G=[["a user",14],["a worker",11],["a consumer",9],["an agent",8],["data",7],["a body",6],["a mind",5],["a product",4],["an animal",4],["a cost",3]];
+  if(mq){const G=[["a social being",20.5],["not a machine",4.5],["composed of 60% water",4.4],["the most important thing in the world",4.3],["able to see the world in a …",1.5],["more than just a body",1.1],["like a tree",0.9]];
     mq.innerHTML=TK("A human being is")+'<span class="tk slot" style="--c:#ede6d6;--t:#141210"><b id="mg">[MASK]</b><i id="mp"></i></span>';
     const mg=document.getElementById("mg"),mp=document.getElementById("mp");let k=0,tm=null;
     const io3=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!tm&&!still){tm=setInterval(()=>{const g=G[k++%G.length];mg.textContent=g[0];mp.textContent=g[1]+"%"},720)}else if(!e.isIntersecting&&tm){clearInterval(tm);tm=null}}));io3.observe(mq);
     if(still){mg.textContent=G[0][0];mp.textContent=G[0][1]+"%"}}
 }
-/* the rose window. Built from the values the labs list, with the old centre in the middle.
-   Scroll spins it faster and faster until the pieces fly off and the centre is an empty outline. */
+/* the rose window: glass and lead, glazed with the labs' own words, lit from a centre that reads
+   "made in the image of God". It turns faster as you scroll, the centre goes dark first, then each
+   ring of panes from the centre out, until only the lead tracery is left around an empty centre. */
 {
   const sec=document.getElementById("rose"),cv=sec&&sec.querySelector("canvas");
-  if(cv){const c=cv.getContext("2d"),c1=sec.querySelector(".c1"),c2=sec.querySelector(".c2");
-    const RINGS=[{n:12,w:["helpful","honest","harmless"],a:.20,b:.36},{n:24,w:["fair","safe","private","free"],a:.39,b:.56},
-      {n:36,w:["autonomy","wellbeing","consent","dignity","agency","equity"],a:.59,b:.80},{n:48,w:["user","preference","feedback","reward","rating","policy","signal","value"],a:.83,b:1}];
+  if(cv){const c=cv.getContext("2d"),c1=sec.querySelector(".c1");
+    const PET=["helpful","honest","harmless","assist","benefit","humanity","bold","innovation","responsible","progress","aligned","human values"];
+    const LAN=["helpful","honest","harmless","developer","end user","benefit","humanity","reflect well","bold","innovation","responsible","development","deployment","collaborative","progress","aligned","human","values","follow","intent","safe","assist","OpenAI","Google"];
     const CEN=[["made","in","the"],["image","of","God"]];
-    const rnd=(i=>()=>(i=(i*16807)%2147483647)/2147483647)(7);
-    let W,H,dpr,R,T=[],C=[],vis=false,mono=f=>`500 ${f}px "Martian Mono",ui-monospace,monospace`;
-    const build=()=>{dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;
-      R=Math.min(W*.47,H*.33);T=[];
-      RINGS.forEach((g,ri)=>{const band=(g.b-g.a)*R,tang=2*Math.PI*((g.a+g.b)/2)*R/g.n;
-        c.font=mono(10);const longest=Math.max(...g.w.map(w=>c.measureText(w).width))/10;
-        const fs=Math.max(5,Math.min(band*.82/(longest+1),tang*.62/1.9,22));
-        for(let k=0;k<g.n;k++){const ang=k/g.n*Math.PI*2,w=g.w[k%g.w.length];c.font=mono(fs);
-          const len=Math.min(band*.94,c.measureText(w).width+fs*1.1),col=PIG[[[1,1,2],[0,1,0,3],[0,0,1,0,2,0],[0,4,0,6,0,4,0,6]][ri][k%[3,4,6,8][ri]]];
-          T.push({ri,ang,rad:(g.a+g.b)/2*R,len,th:fs*1.9,fs,w,col,
-            sx:(rnd()*2-1)*W,sy:(rnd()*2-1)*H,sr:(rnd()*2-1)*4,
-            st:.02+rnd()*.12+ri*.02, ex:.5+(3-ri)*.045+rnd()*.05, sp:(rnd()*2-1)*7, tv:(rnd()*2-1)*.8})}});
-      C=[];const fs=Math.max(10,R*.075);c.font=mono(fs);
-      CEN.forEach((line,li)=>{const ws=line.map(w=>c.measureText(w).width+fs*.9),tot=ws.reduce((a,b)=>a+b,0)+fs*.3*(ws.length-1);let x=-tot/2;
-        line.forEach((w,j)=>{C.push({w,fs,x:x+ws[j]/2,y:(li-.5)*fs*2.05,bw:ws[j],bh:fs*1.75,col:PC(tokOf(w)[0][1])});x+=ws[j]+fs*.3})})};
-    const chip=(x,y,a,bw,bh,col,txt,fs,alpha,ghost)=>{c.save();c.translate(x,y);c.rotate(a);c.globalAlpha=alpha;
-      if(ghost){c.strokeStyle="rgba(237,230,214,.45)";c.lineWidth=1;c.setLineDash([3,3]);c.beginPath();c.rect(-bw/2,-bh/2,bw,bh);c.stroke();c.setLineDash([]);
-        if(ghost<1){c.globalAlpha=alpha*(1-ghost);c.fillStyle=col;c.fill();c.fillStyle=INK(col);c.font=mono(fs);c.fillText(txt,0,fs*.05)}}
-      else{c.globalAlpha=alpha;c.fillStyle=col;c.beginPath();c.rect(-bw/2,-bh/2,bw,bh);c.fill();c.fillStyle=INK(col);c.font=mono(fs);c.fillText(txt,0,fs*.05)}
-      c.restore()};
-    let t0=performance.now();
-    const draw=now=>{if(!vis)return;requestAnimationFrame(draw);
-      const r=sec.getBoundingClientRect(),p=cl(-r.top/(sec.offsetHeight-innerHeight)),t=(now-t0)/1000;
-      const spin=Math.pow(cl((p-.34)/.5),3.2);
-      const th=(still?0:t*.05)+p*.9+spin*Math.PI*2*7;
+    const B=PIG[0],Rr=PIG[1],Y=PIG[2],G=PIG[3],P=PIG[4],S=PIG[6];
+    const petCol=k=>[Rr,B,Rr,B][k%4], lanCol=k=>[B,S,B,Y,B,P,B,G][k%8];
+    let W,H,dpr,R,vis=false,lastTh=0;
+    const mono=f=>`500 ${f}px "Martian Mono",ui-monospace,monospace`;
+    const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;R=Math.min(W*.46,H*.4)};
+    const r0=.25,r1=.56,r2=.6,r3=.97;
+    const pane=(a0,a1,ri,ro,pointed)=>{c.beginPath();c.arc(0,0,ri*R,a0,a1);
+      if(pointed){const am=(a0+a1)/2,ro2=ro*R,tip=ro2+(a1-a0)*ro2*.55;c.lineTo(Math.cos(a1)*ro2,Math.sin(a1)*ro2);
+        c.quadraticCurveTo(Math.cos(a1)*tip*.99,Math.sin(a1)*tip*.99,Math.cos(am)*tip,Math.sin(am)*tip);
+        c.quadraticCurveTo(Math.cos(a0)*tip*.99,Math.sin(a0)*tip*.99,Math.cos(a0)*ro2,Math.sin(a0)*ro2)}
+      else{c.arc(0,0,ro*R,a1,a0,true)}c.closePath()};
+    const label=(txt,am,rad,fs,ink,maxLen,th)=>{c.save();let a=am,flip=Math.cos(am+th)<0;c.rotate(flip?a+Math.PI:a);c.font=mono(fs);
+      let f=fs;while(c.measureText(txt).width>maxLen&&f>5){f-=.5;c.font=mono(f)}
+      c.fillStyle=ink;c.textAlign="center";c.textBaseline="middle";c.fillText(txt,flip?-rad:rad,0);c.restore()};
+    const lead=Math.max(2,R*.016);
+    const draw=()=>{if(!vis)return;requestAnimationFrame(draw);
+      const r=sec.getBoundingClientRect(),p=cl(-r.top/(sec.offsetHeight-innerHeight));
+      const sm=x=>x*x*(3-2*x),spin=sm(cl((p-.3)/.5));
+      const th=-Math.PI/2+p*.5+spin*Math.PI*2*4,vel=Math.abs(th-lastTh);lastTh=th;
+      const lit=cl(p/.12);
+      const dC=cl((p-.5)/.08),dP=cl((p-.6)/.1),dL=cl((p-.7)/.12);
       c.setTransform(dpr,0,0,dpr,0,0);
-      c.fillStyle=`rgba(7,6,5,${spin>.02&&!still&&p<.8?Math.max(.16,.9-spin*1.6):1})`;c.fillRect(0,0,W,H);
-      const cx=W/2,cy=H*.41;
-      {const gl=cl((p-.08)/.14)*(1-cl((p-.6)/.16));if(gl>0){const rg=c.createRadialGradient(cx,cy,0,cx,cy,R*1.5);rg.addColorStop(0,`rgba(255,236,200,${.22*gl})`);rg.addColorStop(.35,`rgba(232,180,60,${.08*gl})`);rg.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=rg;c.fillRect(0,0,W,H)}}
-      c.translate(cx,cy);c.rotate(th);c.textAlign="center";c.textBaseline="middle";
-      const built=cl(p/.16),tr=cl(built*1.2-.2)*(1-cl((p-.45)/.15));
-      if(tr>0){c.strokeStyle=`rgba(237,230,214,${.1*tr})`;c.lineWidth=1;
-        [.18,.375,.575,.815,1.02].forEach(f=>{c.beginPath();c.arc(0,0,f*R,0,6.283);c.stroke()});
-        for(let k=0;k<12;k++){const a=k/12*6.283;c.beginPath();c.moveTo(Math.cos(a)*.18*R,Math.sin(a)*.18*R);c.lineTo(Math.cos(a)*1.02*R,Math.sin(a)*1.02*R);c.stroke()}}
-      for(const q of T){const u=still?1:cl((p-q.st)/.14),e=1-Math.pow(1-u,3);if(u<=0)continue;
-        const ca=Math.cos(q.ang),sa=Math.sin(q.ang);let x=ca*q.rad,y=sa*q.rad,a=q.ang;
-        if(e<1){x=q.sx+(x-q.sx)*e;y=q.sy+(y-q.sy)*e;a=a+q.sr*(1-e)}
-        const f=cl((p-q.ex)/.22);let al=e;
-        if(f>0){const d=f*f*R*3.2;x+=ca*d-sa*d*q.tv;y+=sa*d+ca*d*q.tv;a+=f*f*q.sp;al*=1-cl((f-.6)/.4)}
-        if(al>.01)chip(x,y,a,q.len,q.th,q.col,q.w,q.fs,al,0)}
-      const ce=still?1:cl((p-.1)/.12),g=cl((p-.62)/.14);
-      for(const q of C){if(ce<=0)continue;chip(q.x,q.y,0,q.bw,q.bh,q.col,q.w,q.fs,ce,g>0?Math.max(g,.001):0)}
-      c1.classList.toggle("on",p>.14&&p<.4);c2.classList.toggle("on",p>.8)};
-    build();addEventListener("resize",build);document.fonts&&document.fonts.ready.then(build);
+      c.fillStyle=`rgba(7,6,5,${still?1:Math.max(.25,1-vel*6)})`;c.fillRect(0,0,W,H);
+      const cx=W/2,cy=H*.46;
+      const light=lit*(1-dC);
+      if(light>0){const g=c.createRadialGradient(cx,cy,0,cx,cy,R*1.6);g.addColorStop(0,`rgba(255,238,205,${.2*light})`);g.addColorStop(.5,`rgba(255,210,150,${.05*light})`);g.addColorStop(1,"rgba(0,0,0,0)");c.fillStyle=g;c.fillRect(0,0,W,H)}
+      c.translate(cx,cy);c.rotate(th);
+      /* stone ring */
+      c.strokeStyle="rgba(237,230,214,.16)";c.lineWidth=R*.035;c.beginPath();c.arc(0,0,R*1.04,0,6.283);c.stroke();
+      const glass=(dark)=>{const a=lit*(1-dark);return a};
+      /* lancets */
+      for(let k=0;k<24;k++){const a0=k/24*6.283+.012,a1=(k+1)/24*6.283-.012,am=(a0+a1)/2,ga=glass(dL);
+        pane(a0,a1,r2,r3-.06,true);
+        c.globalAlpha=1;c.fillStyle="#0b0a09";c.fill();
+        if(ga>0){c.globalAlpha=ga*.95;c.fillStyle=lanCol(k);c.fill();c.globalAlpha=ga;label(LAN[k],am,(r2+r3-.06)/2*R,R*.045,INK(lanCol(k)),(r3-r2-.1)*R,th)}
+        c.globalAlpha=1;c.strokeStyle=ga>0?"#050404":"rgba(237,230,214,.32)";c.lineWidth=ga>0?lead:1;c.stroke()}
+      /* petals */
+      for(let k=0;k<12;k++){const a0=k/12*6.283+.02,a1=(k+1)/12*6.283-.02,am=(a0+a1)/2,ga=glass(dP);
+        pane(a0,a1,r0,r1,true);
+        c.globalAlpha=1;c.fillStyle="#0b0a09";c.fill();
+        if(ga>0){c.globalAlpha=ga*.95;c.fillStyle=petCol(k);c.fill();c.globalAlpha=ga;label(PET[k],am,(r0+r1)/2*R,R*.06,INK(petCol(k)),(r1-r0-.04)*R,th)}
+        c.globalAlpha=1;c.strokeStyle=ga>0?"#050404":"rgba(237,230,214,.32)";c.lineWidth=ga>0?lead:1;c.stroke()}
+      /* the centre: upright, whatever the window does */
+      c.rotate(-th);
+      c.beginPath();c.arc(0,0,r0*R-lead,0,6.283);c.fillStyle="#0b0a09";c.fill();
+      let fs=R*.058;c.font=mono(fs);{const wid=l=>l.reduce((x,w)=>x+c.measureText(w).width+fs*.8,0)+fs*.25*(l.length-1);const need=Math.max(...CEN.map(wid)),room=r0*R*1.62;if(need>room){fs*=room/need;c.font=mono(fs)}}c.textAlign="center";c.textBaseline="middle";
+      CEN.forEach((line,li)=>{const ws=line.map(w=>c.measureText(w).width+fs*.8),tot=ws.reduce((x,y)=>x+y,0)+fs*.25*(ws.length-1);let x=-tot/2;
+        line.forEach((w,j)=>{const bw=ws[j],bh=fs*1.7,y=(li-.5)*fs*2.1,col=PC(tokOf(w)[0][1]);x+=bw/2;
+          if(dC<1){c.globalAlpha=lit*(1-dC);c.fillStyle=col;c.fillRect(x-bw/2,y-bh/2,bw,bh);c.fillStyle=INK(col);c.fillText(w,x,y+fs*.05)}
+          if(dC>0){c.globalAlpha=dC*.7;c.strokeStyle="#ede6d6";c.lineWidth=1;c.setLineDash([3,3]);c.strokeRect(x-bw/2,y-bh/2,bw,bh);c.setLineDash([])}
+          x+=bw/2+fs*.25})});
+      c.globalAlpha=1;c.strokeStyle=dC<1?"#050404":"rgba(237,230,214,.32)";c.lineWidth=dC<1?lead:1;c.beginPath();c.arc(0,0,r0*R,0,6.283);c.stroke();
+      c1.classList.toggle("on",p>.06&&p<.3)};
+    size();addEventListener("resize",size);
     new IntersectionObserver(es=>es.forEach(e=>{const was=vis;vis=e.isIntersecting;if(vis&&!was)requestAnimationFrame(draw)}),{rootMargin:"100px"}).observe(sec)}
 }
 /* babel rain: the same words, in many tongues, as pieces */
@@ -718,9 +695,8 @@ function paint(s,now){
     const inBand=edge>0,spot=!inBand&&sd>.9&&(p>.06||s.mode==="shrink");
     const intro=s.mode==="shrink"?1:cl(seg(p,0,.12)*1.4-sd*.4);
     const col=inBand||spot?PIG[Math.floor(((sd*977)%1)*PIG.length)]:colAt(s,(x+T/2-pl.x)/pl.dw,(y+T/2-pl.y)/pl.dh);
-    c.globalAlpha=inBand?.5+.5*Math.abs(Math.sin(t*2.2+sd*9)):spot?.55+.45*Math.sin(t*1.6+sd*40):(.35+.65*intro);
-    rr(c,x+1.5,y+1.5,T-3,T-3,Math.min(5,T*.18));c.fillStyle=col;c.fill();
-    if(inBand||spot){c.globalAlpha=inBand?.16:.1;c.fillStyle=col;c.fillRect(x-T*.3,y-T*.3,T*1.6,T*1.6)}
+    c.globalAlpha=inBand?.92:spot?.85:(.35+.65*intro);
+    c.fillStyle=col;c.fillRect(x+.5,y+.5,T-1,T-1);
     c.globalAlpha=1;
   }
   /* the glimmer */
@@ -736,7 +712,7 @@ function paint(s,now){
     const g=c.createRadialGradient(F[0],F[1],0,F[0],F[1],R);
     g.addColorStop(0,`rgba(255,216,144,${.44*glow})`);g.addColorStop(.45,`rgba(255,190,110,${.15*glow})`);g.addColorStop(1,"rgba(0,0,0,0)");
     c.fillStyle=g;c.fillRect(F[0]-R,F[1]-R,R*2,R*2);
-    for(const q of s.spark){
+    for(const q of []){
       const tw=still?.7:Math.max(0,Math.sin(t*q.sp+q.ph));if(tw<.05)continue;
       let px,py;
       if(s.mode==="beam"){const L=Math.hypot(F[0]-S[0],F[1]-S[1]),a=L*(.15+.9*q.r),wd=lerp(T,Math.min(w,h)*.2,a/L)*q.j;px=S[0]+u[0]*a+nv[0]*wd;py=S[1]+u[1]*a+nv[1]*wd}
@@ -759,7 +735,7 @@ function draw(now){
   const r=gen.getBoundingClientRect();
   if(r.bottom>0&&r.top<vh){
     const p=cl(-r.top/(r.height-vh));
-    gen.classList.toggle("intro",p<.08);
+    
     verse.classList.toggle("split",p>.3);
     gen.style.setProperty("--hl",seg(p,.45,.8).toFixed(3));
     gen.style.setProperty("--sh",(.4-.15*seg(p,.45,.8)).toFixed(3));
@@ -818,62 +794,45 @@ draw();
   size();draw();addEventListener("scroll",req,{passive:true});addEventListener("resize",()=>{size();req()});
 }
 
-
-/* soundtrack: Deep In My Soul by default, started by the first tap */
+/* the letter: any country, the question first, the name the reader typed carried in */
 {
-  const T=[["5nmr0qCA3JXN2MRdEDUFi6","Deep In My Soul","16BL"],["6lDH1WqbEhOtma7ETHnOaJ","It All Began With a Burst","Kishi Bashi"],["3tnfHy341CDlAtcSmUtuOG","I Am the Antichrist to You","Kishi Bashi"]];
-  const st=document.getElementById("st"),b=document.getElementById("stb"),l=document.getElementById("stl"),box=document.getElementById("stf");
-  let cur=-1,api=null,ctl=null,want=false;
-  l.innerHTML=T.map((t,i)=>`<li><button type="button" data-i="${i}" aria-current="false"><b>${t[1]}</b>${t[2]}</button></li>`).join("");
-  const mark=i=>l.querySelectorAll("button").forEach((x,j)=>x.setAttribute("aria-current",j===i));
-  const fallback=i=>{box.innerHTML=`<iframe title="Spotify player" style="display:block;width:100%;height:152px;border:0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/track/${T[i][0]}?utm_source=generator&theme=0"></iframe>`};
-  const play=i=>{cur=i;mark(i);const uri="spotify:track:"+T[i][0];
-    if(ctl){ctl.loadUri(uri);ctl.play();return}
-    if(api){api.createController(box,{uri,width:"100%",height:152,theme:"dark"},c=>{ctl=c;c.addListener("ready",()=>{if(want)c.play()});c.addListener("playback_update",e=>st.classList.toggle("on",!e.data.isPaused))});return}
-    fallback(i)};
-  window.onSpotifyIframeApiReady=a=>{api=a;if(cur>=0&&!ctl){box.innerHTML="";play(cur)}};
-  const sc=document.createElement("script");sc.src="https://open.spotify.com/embed/iframe-api/v1";sc.async=true;document.head.appendChild(sc);
-  l.addEventListener("click",e=>{const x=e.target.closest("button");if(x){want=true;play(+x.dataset.i)}});
-  b.addEventListener("click",()=>{const o=st.classList.toggle("open");b.setAttribute("aria-expanded",o);if(o&&cur<0){want=true;play(0)}});
-  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&st.classList.contains("open")){st.classList.remove("open");b.setAttribute("aria-expanded","false");b.focus()}});
-}
-
-/* the letter */
-{
-  const w=document.getElementById("lw"),pl=document.getElementById("lp"),y=document.getElementById("ly"),t=document.getElementById("lt"),c=document.getElementById("lc");
+  const $=id=>document.getElementById(id);
+  const w=$("lw"),pl=$("lp"),y=$("ly"),t=$("lt"),c=$("lc"),co=$("lco"),lk=$("lk"),nmi=$("nm");
   const v=(el,d)=>el.value.trim()||d;
   const art=x=>/^[aeiou]/i.test(x)?"an":"a";
-  const upd=()=>{const who=w.value.trim();t.textContent=`Dear [Representative or Senator],
+  const C={us:["Dear [Representative or Senator],",[["Find your representative","https://www.house.gov/representatives/find-your-representative"],["Find your senators","https://www.senate.gov/senators/senators-contact.htm"]]],
+    uk:["Dear [your MP's name],",[["Write to your MP","https://www.writetothem.com/"]]],
+    ca:["Dear [your MP's name],",[["Find your MP","https://www.ourcommons.ca/members/en"]]],
+    au:["Dear [your Member or Senator],",[["Find your Member or Senators","https://www.aph.gov.au/Senators_and_Members"]]],
+    ie:["Dear [your TD's name],",[["Find your TDs","https://www.oireachtas.ie/en/members/"]]],
+    eu:["Dear [your MEP's name],",[["Find your MEPs","https://www.europarl.europa.eu/meps/en/home"]]],
+    xx:["Dear [the name of your elected representative],",[]]};
+  const upd=()=>{const who=w.value.trim(),k=C[co.value]||C.us,nm=nmi?nmi.value.trim():"";
+    lk.innerHTML=k[1].map(([a,h])=>`<a href="${h}" target="_blank" rel="noopener">${a}</a>`).join("")||"Look up your national parliament’s member directory.";
+    t.textContent=`${k[0]}
 
-I am ${who?art(who)+" "+who:"a [parent, nurse, engineer…]"} in ${v(pl,"[your town]")}. ${v(y,"[Why this matters to you, in one sentence.]")}
+I am ${who?art(who)+" "+who:"a [parent, nurse, engineer…]"} in ${v(pl,"[your town]")}. ${v(y,"[Why this matters to you, in one sentence.]")}${nm?`
 
-AI systems will soon help make decisions about people's work, schooling, health and care. I ask you to support one principle: those who build and govern these systems should never decide matters of human life without considering that human beings may be made in the image of God, and are owed the respect that follows.
+I am writing with ${nm} in mind.`:""}
 
-In practice, I ask you to put one question to AI companies in hearings: are human beings made in the image of God, and if they might be, what does that change about what you build?
+When AI companies come before you, please ask them one question: are human beings made in the image of God, and if they might be, what does that change about what you build?
+
+AI systems will soon help make decisions about people's work, schooling, health and care. Those who build and govern them should never decide matters of human life without considering that human beings may be made in the image of God.
 
 Please tell me where you stand.
 
 Sincerely,
 [Your name and address]`};
-  [w,pl,y].forEach(e=>e.addEventListener("input",upd));upd();
+  [w,pl,y,co,nmi].forEach(e=>e&&e.addEventListener("input",upd));co.addEventListener("change",upd);upd();
   c.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(t.textContent);c.textContent="Copied"}catch(e){const r=document.createRange();r.selectNodeContents(t);const sl=getSelection();sl.removeAllRanges();sl.addRange(r);c.textContent="Selected, press copy"}setTimeout(()=>c.textContent="Copy the letter",2200)});
 }
 
 /* the ache: one question that stays on screen until it is asked aloud */
 {
-  const ache=document.getElementById("ache"),why=document.querySelector(".why"),whynot=document.getElementById("whynot");
-  const lights=[...document.querySelectorAll(".logos,.last,footer,.nx")].filter(e=>getComputedStyle(e).backgroundColor!=="rgba(0, 0, 0, 0)");
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.35,rootMargin:"0px 0px -10% 0px"});
   document.querySelectorAll(".ledger,.why p,.debate .topics,.debate .h,.whynot .plate,.act,.borrow .pl,.borrow .pair").forEach(p=>io.observe(p));
   const gio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("on")}),{threshold:.8});
   
-  const tick=()=>{
-    const vh=innerHeight,a=why.getBoundingClientRect(),b=whynot.getBoundingClientRect();
-    ache.classList.toggle("on",a.bottom<vh*.6&&b.top>vh*.9);
-    const s0=a.bottom+scrollY,s1=b.top+scrollY-vh;ache.style.setProperty("--a",Math.max(0,Math.min(1,(scrollY-s0)/(s1-s0||1))).toFixed(3));
-    const y=vh-20;ache.classList.toggle("light",lights.some(e=>{const r=e.getBoundingClientRect();return r.top<y&&r.bottom>y}));
-  };
-  addEventListener("scroll",tick,{passive:true});tick();
 }
 </script>
 </body>
