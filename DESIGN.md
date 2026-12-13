@@ -1,0 +1,32 @@
+# Design notes
+
+The page sets one image against another: Christian art, and the same art cut
+into the pieces a language model reads. Everything follows from that.
+
+## Rules
+
+1. **Tokens are real.** Every coloured chip is an actual token from the o200k
+   tokenizer (the one GPT-4o uses), with its real id. No invented splits.
+   "superintelligence" really is `super · int · elligence`.
+2. **Colour is glass, and it is data.** The palette is Gothic stained glass:
+   cobalt and ruby dominate, as at Chartres, with yellow, green, manganese
+   purple, amber and sapphire. A token's colour is fixed by its id, so the
+   token " God" is the same pane everywhere on the page.
+3. **Cut glass, not interface pills.** Square corners, no glows, no gradients
+   on the pieces. Light comes from behind the work, never from the UI.
+4. **The tradition supplies the forms.** The rose window (coloured pieces
+   around a sacred centre, lit from behind) and the Byzantine mosaic (an image
+   made of tesserae) are the ancestors of the token grid. Use their structure
+   and their symbolism: twelvefold divisions, a centre, light.
+5. **Words change what a picture says** (John Berger, *Ways of Seeing*). The
+   text over each painting is the argument; keep it short and plain.
+6. **Excerpt, cut and re-set language** the way Corita Kent set scripture
+   against advertising: the labs' own words, re-set in their own units.
+7. **Show the data plainly**, as Ryoji Ikeda does: ids, counts, percentages,
+   in mono, small, unadorned.
+
+## Regenerating the token map
+
+`tools/tokmap.py` (in the working folder, needs `pip install tiktoken`)
+rewrites the `TOKMAP` line from every word on the page. Re-run it after
+changing copy.
