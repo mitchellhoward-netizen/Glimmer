@@ -30,6 +30,14 @@ into the pieces a language model reads. Everything follows from that.
 9. **Show the data plainly**, as Ryoji Ikeda does: ids, counts, percentages,
    in mono, small, unadorned.
 
+10. **Images are public domain or CC0, and credited.** Paintings from
+    Wikimedia Commons (PD-Art); the denarius and the Fayum portraits from the
+    Art Institute of Chicago and the Cleveland Museum of Art open-access
+    collections (CC0). The coin sequence uses the actual coin type of the
+    tribute question and a girl painted in the same reign.
+11. **Every quotation is checked against a source before it ships**, and the
+    footer names the source.
+
 ## Regenerating the token map
 
 `tools/tokmap.py` (in the working folder, needs `pip install tiktoken`)
