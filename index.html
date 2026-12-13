@@ -41,7 +41,7 @@ a{color:inherit;text-underline-offset:4px}
 .tok::before{content:"";position:absolute;left:50%;top:50%;width:3.2em;height:3.2em;margin:-1.6em 0 0 -1.6em;border-radius:50%;background:radial-gradient(circle,var(--c) 0,transparent 68%);opacity:0;transform:scale(.2);transition:transform .9s cubic-bezier(.2,.9,.3,1),opacity .9s ease;transition-delay:calc(var(--i) * 18ms);z-index:-1;pointer-events:none}
 .split .tok{font-family:"Martian Mono",ui-monospace,monospace;font-style:normal;font-stretch:112.5%;font-size:.42em;letter-spacing:0;padding:.1em .22em;margin:0 .07em;color:var(--t,#fff);text-shadow:none;background-color:var(--c);box-shadow:none}
 .split .tok::before{opacity:.55;transform:scale(1)}
-.lab{position:absolute;z-index:2;left:clamp(20px,6vw,96px);bottom:7vh;margin:0;font:400 13px "Martian Mono",ui-monospace,monospace;color:#d8d3c8;opacity:0;transition:opacity .4s}
+.lab{position:absolute;z-index:2;left:clamp(20px,6vw,96px);right:clamp(20px,6vw,96px);bottom:max(7vh,88px);margin:0;font:400 13px "Martian Mono",ui-monospace,monospace;color:#d8d3c8;opacity:0;transition:opacity .4s}
 .split~.lab{opacity:1}
 
 .say{padding:clamp(110px,18vh,200px) 0;display:grid;gap:clamp(90px,18vh,200px)}
@@ -220,8 +220,10 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 .dots .dcap p.on{opacity:1;transform:none}
 .dots .dcap b{font-weight:800;color:#fff}
 @media (prefers-reduced-motion:reduce){.ledger li,.ledger .end,.dots .dcap p{transition:none}}
-.gen .lede{position:absolute;z-index:3;left:clamp(16px,6vw,96px);right:clamp(16px,6vw,96px);top:clamp(64px,12vh,120px);margin:0;max-width:30ch;font:600 clamp(22px,2.6vw,40px)/1.12 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.7);transition:opacity .6s ease}
-.gen .stage:has(.verse.split) .lede{opacity:0}
+.gen .lede{position:absolute;z-index:3;inset:0;margin:auto;height:max-content;padding:0 clamp(20px,6vw,96px);max-width:min(1040px,100%);font:600 clamp(30px,4.2vw,68px)/1.06 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.025em;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.75);text-wrap:balance;opacity:0;transition:opacity .6s ease}
+.gen.intro .lede{opacity:1}
+.gen .verse{transition:opacity .7s ease}
+.gen.intro .verse{opacity:0}
 .why p.rec{font:italic 400 clamp(22px,2.4vw,36px)/1.25 "EB Garamond",Georgia,serif;letter-spacing:0;max-width:32ch;color:#ede6d6}
 .why p.rec span{display:block;margin-bottom:12px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6}
 @media (max-width:600px){.ache{display:none}}
@@ -252,7 +254,7 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 <body>
 <p class="ache" id="ache" aria-hidden="true">Are we made in God’s image?</p>
 
-<section class="gen" id="gen"><div class="stage">
+<section class="gen intro" id="gen"><div class="stage">
   <img src="img/light.jpg" alt="Michelangelo's Separation of Light from Darkness on the Sistine ceiling: God, twisting, divides light from dark">
   <div class="shade"></div><div class="halo"></div>
   <p class="lede">AI labs promise to align their systems with human values. They leave out the one most people have held: that we are made by God.</p>
@@ -576,6 +578,7 @@ function draw(now){
   const r=gen.getBoundingClientRect();
   if(r.bottom>0&&r.top<vh){
     const p=cl(-r.top/(r.height-vh));
+    gen.classList.toggle("intro",p<.08);
     verse.classList.toggle("split",p>.3);
     gen.style.setProperty("--hl",seg(p,.45,.8).toFixed(3));
     gen.style.setProperty("--sh",(.4-.15*seg(p,.45,.8)).toFixed(3));

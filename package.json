@@ -1,0 +1,7 @@
+{
+  "name": "glimmer",
+  "private": true,
+  "description": "Static page served by a dependency-free Node server",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" }
+}
