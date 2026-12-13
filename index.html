@@ -228,6 +228,13 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 .why p.rec span{display:block;margin-bottom:12px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6}
 @media (max-width:600px){.ache{display:none}}
 
+
+/* the tumbler: everyone's future, shaken like dice */
+.tumble{position:relative;height:340vh}
+.tumble .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0b0a09}
+.tumble canvas{position:absolute;inset:0;width:100%;height:100%}
+.tumble .cap{position:absolute;left:50%;bottom:clamp(56px,11vh,120px);transform:translate(-50%,12px);width:min(88vw,30ch);text-align:center;font:500 clamp(22px,2.6vw,40px)/1.15 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#ede6d6;opacity:0;transition:opacity .9s ease,transform .9s ease;margin:0}
+.tumble.done .cap{opacity:1;transform:translate(-50%,0)}
 /* babel rain */
 .wd{white-space:nowrap}
 .say{position:relative;overflow:hidden}
@@ -252,8 +259,7 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 .why .ma{font:italic 400 clamp(34px,4.6vw,76px)/1 "EB Garamond",Georgia,serif;color:#fff;max-width:18ch}
 .why .ma small{display:block;margin-top:14px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6}
 /* the statement assembles, then becomes whole */
-.stmt .one .tk{font-size:.42em;vertical-align:middle;opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r));transition:transform 1.5s cubic-bezier(.2,.8,.2,1),opacity .5s ease,background-color .9s ease,color .9s ease,padding .9s ease,margin .9s ease,font-size .9s ease;transition-delay:calc(var(--i) * 22ms)}
-.stmt.in .one .tk{opacity:1;transform:none}
+.stmt .one .tk{font-size:.42em;vertical-align:middle;will-change:transform;transition:background-color .9s ease,color .9s ease,padding .9s ease,margin .9s ease,font-size .9s ease}
 .stmt.whole .one .tk{font:inherit;font-size:1em;background-color:transparent;color:inherit;padding:0;margin:0;vertical-align:baseline;transition-delay:calc(var(--i) * 14ms)}
 @media (prefers-reduced-motion:reduce){.ledger .q.tq .tk,.stmt .one .tk{transition:none;animation:none}.why .mq .slot::after{animation:none}}
 
@@ -318,7 +324,12 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
     <li><p class="src">Dario Amodei · as reported by Axios, September 2025</p><p class="q">A 25% chance things go “really, really badly”</p></li>
     <li><p class="src">OpenAI · alignment research, August 2022</p><p class="q">“aligned with human values and follow human intent”</p></li>
   </ol>
-  <p class="end">They are betting everyone’s future and promising it will be aligned with human values.</p>
+
+</div></section>
+
+<section class="tumble" id="tumble"><div class="stage">
+  <canvas aria-hidden="true"></canvas>
+  <p class="cap">They are betting everyone’s future and promising it will be aligned with human values.</p>
 </div></section>
 
 <section class="nx vals"><div class="wrap">
@@ -512,8 +523,15 @@ document.querySelectorAll(".ledger .q").forEach(q=>{const t=q.textContent.trim()
 {
   const one=document.querySelector(".stmt .one"),st=document.querySelector(".stmt");
   if(one){const t=one.textContent.trim();one.setAttribute("aria-label",t);one.innerHTML=TK(t);
-    one.querySelectorAll(".tk").forEach(e=>{e.setAttribute("aria-hidden","true");e.style.setProperty("--x",(Math.random()*360-180|0)+"px");e.style.setProperty("--y",(Math.random()*260-130|0)+"px");e.style.setProperty("--r",(Math.random()*40-20|0)+"deg")});
-    const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!st.classList.contains("in")){st.classList.add("in");setTimeout(()=>st.classList.add("whole"),still?0:2600)}}),{threshold:.5});io2.observe(st)}
+    one.querySelectorAll(".tk").forEach(e=>{e.setAttribute("aria-hidden","true");e.style.setProperty("--x",(Math.random()*2-1)*Math.min(innerWidth*.45,520)+"px");e.style.setProperty("--y",(Math.random()*2-1)*Math.min(innerHeight*.5,420)+"px");e.style.setProperty("--r",(Math.random()*240-120|0)+"deg")});
+    const tks=[...one.querySelectorAll(".tk")],N=tks.length;let whole=0,wt=0;
+    const run=()=>{const r=st.getBoundingClientRect(),H=innerHeight;
+      const k=still?1:cl((H*.95-r.top)/(H*.75));
+      tks.forEach((e,i)=>{const d=i/N*.45,t=cl((k-d)/.55),u=1-Math.pow(1-t,3);
+        e.style.transform=u>=1?"none":`translate(calc(var(--x)*${(1-u).toFixed(3)}),calc(var(--y)*${(1-u).toFixed(3)})) rotate(calc(var(--r)*${(1-u).toFixed(3)})) scale(${(1+.6*(1-u)).toFixed(3)})`;e.style.opacity=(.15+.85*u).toFixed(3)});
+      if(k>=1&&!whole&&!wt)wt=setTimeout(()=>{whole=1;wt=0;st.classList.add("whole")},still?0:900);
+      if(k<.97){clearTimeout(wt);wt=0;if(whole){whole=0;st.classList.remove("whole")}}};
+    addEventListener("scroll",run,{passive:true});addEventListener("resize",run);run()}
 }
 /* [MASK]: the model's guesses */
 {
@@ -523,6 +541,50 @@ document.querySelectorAll(".ledger .q").forEach(q=>{const t=q.textContent.trim()
     const mg=document.getElementById("mg"),mp=document.getElementById("mp");let k=0,tm=null;
     const io3=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!tm&&!still){tm=setInterval(()=>{const g=G[k++%G.length];mg.textContent=g[0];mp.textContent=g[1]+"%"},720)}else if(!e.isIntersecting&&tm){clearInterval(tm);tm=null}}));io3.observe(mq);
     if(still){mg.textContent=G[0][0];mp.textContent=G[0][1]+"%"}}
+}
+/* the tumbler: the stage spins with the scroll; the pieces fall wherever down now is */
+{
+  const sec=document.getElementById("tumble"),cv=sec&&sec.querySelector("canvas");
+  if(cv){const c=cv.getContext("2d");
+    const words=["your children","your faith","your work","your name","your vote","your body","your town","your prayers","your death","your grandmother","your language","your soul","your church","your consent","your choices","your future","your mind","your home","your neighbours","your God"];
+    let W,H,dpr,S,B=[],vis=false,last=0,lastY=scrollY,kick=0,th=0;
+    const mono=f=>`500 ${f}px "Martian Mono",ui-monospace,monospace`;
+    const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;
+      S=Math.min(W*.86,H*.5,560);const fs=Math.max(9,S/34);c.font=mono(fs);
+      const old=B;B=words.map((w,i)=>{const pieces=w.split(" ");const tw=c.measureText(w).width;const o=old[i];
+        return{w,fs,bw:tw+fs*1.1,bh:fs*2.1,x:o?o.x:(Math.random()-.5)*S*.6,y:o?o.y:(Math.random()-.5)*S*.6,vx:0,vy:0,a:0,va:0,col:PIG[i%PIG.length]}})};
+    const step=(dt,gx,gy)=>{const h=S/2;
+      for(const b of B){b.vx+=gx*dt*2200;b.vy+=gy*dt*2200;b.vx*=.996;b.vy*=.996;b.x+=b.vx*dt;b.y+=b.vy*dt;b.a+=b.va*dt;b.va*=.985;
+        const ca=Math.abs(Math.cos(b.a)),sa=Math.abs(Math.sin(b.a)),hw=ca*b.bw/2+sa*b.bh/2,hh=sa*b.bw/2+ca*b.bh/2;
+        if(b.x<-h+hw){b.x=-h+hw;b.vx=Math.abs(b.vx)*.55;b.va+=b.vy*.004}
+        if(b.x>h-hw){b.x=h-hw;b.vx=-Math.abs(b.vx)*.55;b.va-=b.vy*.004}
+        if(b.y<-h+hh){b.y=-h+hh;b.vy=Math.abs(b.vy)*.55;b.va-=b.vx*.004}
+        if(b.y>h-hh){b.y=h-hh;b.vy=-Math.abs(b.vy)*.55;b.va+=b.vx*.004}}
+      for(let it=0;it<3;it++)for(let i=0;i<B.length;i++)for(let j=i+1;j<B.length;j++){const a=B[i],b=B[j];
+        const dx=b.x-a.x,dy=b.y-a.y,ox=(a.bw+b.bw)/2-Math.abs(dx),oy=(a.bh+b.bh)/2-Math.abs(dy);
+        if(ox>0&&oy>0){if(ox<oy){const s=Math.sign(dx)||1,m=ox/2*s;a.x-=m;b.x+=m;const rv=(b.vx-a.vx)*s;if(rv<0){const imp=-rv*.75;a.vx-=imp*s;b.vx+=imp*s;a.va+=(Math.random()-.5)*2;b.va+=(Math.random()-.5)*2}}
+          else{const s=Math.sign(dy)||1,m=oy/2*s;a.y-=m;b.y+=m;const rv=(b.vy-a.vy)*s;if(rv<0){const imp=-rv*.75;a.vy-=imp*s;b.vy+=imp*s}}}}
+      for(const b of B){b.a*=.985}};
+    const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+    const draw=t=>{if(!vis)return;requestAnimationFrame(draw);const dt=Math.min(.033,(t-last)/1000||.016);last=t;
+      const r=sec.getBoundingClientRect(),p=cl(-r.top/(sec.offsetHeight-innerHeight));
+      const target=ease(cl((p-.06)/.7))*Math.PI*4+(p<.06?0:Math.sin(p*40)*.04*(1-cl((p-.7)/.1)));
+      th+=(target-th)*.12;
+      const v=scrollY-lastY;lastY=scrollY;kick=Math.min(1,kick*.9+Math.abs(v)/600);
+      const gx=Math.sin(th),gy=Math.cos(th);
+      if(kick>.05&&!still)for(const b of B){b.vx+=(Math.random()-.5)*kick*900;b.vy+=(Math.random()-.5)*kick*900}
+      step(dt/2,gx,gy);step(dt/2,gx,gy);
+      sec.classList.toggle("done",p>.82);
+      c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
+      const cx=W/2,cy=H*.38;
+      c.save();c.translate(cx,cy);c.rotate(th);
+      c.strokeStyle="rgba(237,230,214,.22)";c.lineWidth=1.5;c.strokeRect(-S/2,-S/2,S,S);
+      c.textBaseline="middle";c.textAlign="center";
+      for(const b of B){c.save();c.translate(b.x,b.y);c.rotate(b.a);c.fillStyle=b.col;c.beginPath();c.roundRect?c.roundRect(-b.bw/2,-b.bh/2,b.bw,b.bh,b.fs*.35):c.rect(-b.bw/2,-b.bh/2,b.bw,b.bh);c.fill();
+        c.fillStyle=INK(b.col);c.font=mono(b.fs);c.fillText(b.w,0,1);c.restore()}
+      c.restore()};
+    size();addEventListener("resize",size);document.fonts&&document.fonts.ready.then(size);
+    new IntersectionObserver(es=>es.forEach(e=>{const was=vis;vis=e.isIntersecting;if(vis&&!was){last=performance.now();requestAnimationFrame(draw)}}),{rootMargin:"100px"}).observe(sec)}
 }
 /* babel rain: the same words, in many tongues, as pieces */
 {
