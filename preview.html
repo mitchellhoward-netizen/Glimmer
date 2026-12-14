@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divine consideration</title>
+<meta name="description" content="The AI labs promise to align AI with human values. They will not consider the one most people have held: that human beings are made by God. There can be no consent without divine consideration.">
+<meta property="og:title" content="Divine consideration">
+<meta property="og:description" content="There can be no consent without divine consideration.">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="A scroll-driven page arguing there can be no consent without divine consideration. Real tokens and real model odds, the labs' own words, a stained-glass rose window glazed with their values, 1,170 dots for everyone who has ever lived, and Michelangelo, Rembrandt and Bosch cut into tiles. Ends with a letter to your representative, in any country.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Martian+Mono:wdth,wght@75..112.5,100..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#ede6d6;--grey:#8e8a82;--lapis:#1d3f9e;--verm:#b3202a;--gold:#e3b23c;--verd:#2c7a55;--rose:#5b2f86;--ochre:#b56e28;--azure:#2f6db5}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#0b0a09;color:var(--ink)}
+body{font:400 18px/1.55 "Archivo","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,6vw,96px)}
+.back{position:fixed;top:14px;left:16px;z-index:20;font:400 13px "Martian Mono",ui-monospace,monospace;color:#cfcac0;text-decoration:none;text-shadow:0 1px 6px #000}
+
+/* gilded words: the one typographic moment */
+.gilt{font:italic 400 clamp(46px,6.6vw,122px)/1 "EB Garamond",Georgia,serif;letter-spacing:-.012em;text-wrap:balance;}
+.gilt .tk{font-size:max(15px,.3em);opacity:0;transform:translateY(.35em);transition:opacity .35s ease,transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i) * 45ms)}
+.gilt.on .tk{opacity:1;transform:none}
+.gilt.on .w{opacity:1;font:500 max(15px,.3em)/1.2 "Martian Mono",ui-monospace,monospace;font-stretch:112.5%;font-style:normal;letter-spacing:0;color:var(--t,#fff);background:var(--c);padding:.32em .5em;border-radius:.35em;margin:.12em .14em;vertical-align:middle;box-shadow:none;transform:translateY(-.1em)}
+.gilt.on .w.h{font:inherit;font-size:1em;letter-spacing:inherit;padding:.04em .07em .12em;margin:0 -.03em;border-radius:0;box-shadow:none;vertical-align:baseline;transform:none;background:linear-gradient(105deg,#c8a84b 0%,#d9b863 30%,#f2dc9a 40%,#fff6dc 44%,#f2dc9a 48%,#d2ae58 58%,#c29c43 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:resolve 1.3s cubic-bezier(.2,.8,.2,1) both,sheen 2.8s cubic-bezier(.4,0,.2,1) .5s both}
+@keyframes resolve{from{opacity:0;filter:blur(14px);transform:translateY(.12em) scale(1.06)}to{opacity:1;filter:blur(0);transform:none}}
+@keyframes sheen{from{background-position:100% 0}to{background-position:0 0}}
+
+/* scene 1: the verse splits into coloured pieces */
+.gen{position:relative;height:220vh}
+.gen .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;align-items:center}
+.gen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.gen .shade{position:absolute;inset:0;background:rgba(0,0,0,var(--sh,.4))}
+.gen .halo{position:absolute;inset:0;background:radial-gradient(circle at 50% 46%,rgba(255,220,150,.55),rgba(255,200,120,0) 38%);mix-blend-mode:screen;opacity:var(--hl,0);animation:breathe 4.5s ease-in-out infinite}
+@keyframes breathe{50%{filter:brightness(1.35)}}
+.verse{position:relative;z-index:2;max-width:1040px;margin:0 auto;padding:0 clamp(20px,6vw,96px);font:italic 400 clamp(30px,3.8vw,58px)/1.35 "EB Garamond",Georgia,serif;text-shadow:0 2px 20px rgba(0,0,0,.8)}
+.tok{position:relative;display:inline;border-radius:1px;transition:background-color .5s ease,color .4s ease,font-size .4s ease,padding .4s ease,box-shadow .6s ease;transition-delay:calc(var(--i) * 18ms)}
+.tok::before{display:none;content:"";position:absolute;left:50%;top:50%;width:3.2em;height:3.2em;margin:-1.6em 0 0 -1.6em;border-radius:50%;background:radial-gradient(circle,var(--c) 0,transparent 68%);opacity:0;transform:scale(.2);transition:transform .9s cubic-bezier(.2,.9,.3,1),opacity .9s ease;transition-delay:calc(var(--i) * 18ms);z-index:-1;pointer-events:none}
+.split .tok{font-family:"Martian Mono",ui-monospace,monospace;font-style:normal;font-stretch:112.5%;font-size:.42em;letter-spacing:0;padding:.1em .22em;margin:0 .07em;color:var(--t,#fff);text-shadow:none;background-color:var(--c);box-shadow:none}
+.split .tok::before{opacity:.55;transform:scale(1)}
+.lab{position:absolute;z-index:2;left:clamp(20px,6vw,96px);right:clamp(20px,6vw,96px);bottom:max(7vh,88px);margin:0;font:400 13px "Martian Mono",ui-monospace,monospace;color:#d8d3c8;opacity:0;transition:opacity .4s}
+.split~.lab{opacity:1}
+
+.say{padding:clamp(110px,18vh,200px) 0;display:grid;gap:clamp(90px,18vh,200px)}
+.say p{margin:0;font:500 clamp(36px,5.6vw,92px)/1.0 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;max-width:20ch}
+.say .m{font:400 clamp(16px,1.4vw,19px)/1.65 "Martian Mono",ui-monospace,monospace;color:#c3beb4;max-width:60ch}
+
+/* next piece */
+.nx{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:12vh 0}
+.nx .q{font:400 clamp(22px,2.6vw,36px)/1.6 "Martian Mono",ui-monospace,monospace;margin:0 0 40px}
+.nx .q .tok{font-size:.7em}
+.nx .q .blank{display:inline-block;width:3.2em;border-bottom:3px solid var(--gold);animation:caret 1.1s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.bars{display:grid;gap:10px;max-width:780px}
+.bar{display:grid;grid-template-columns:minmax(90px,170px) minmax(0,1fr) auto;align-items:center;gap:14px;font:400 15px "Martian Mono",ui-monospace,monospace;color:#e9e4da}
+.bar i{display:block;height:18px;border-radius:0;background:var(--c);min-width:1px;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i) * 90ms)}
+.nx.in .bar i{width:var(--v)}
+.bar b{font-weight:400;text-align:right;color:#bdb8ae}
+.nx .line{margin:56px 0 0;font:500 clamp(34px,4.6vw,72px)/1.02 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;max-width:22ch}
+.nx .note{margin:18px 0 0;font:400 13px/1.5 "Martian Mono",ui-monospace,monospace;color:#8e8a82;max-width:60ch}
+
+/* the mosaic scenes */
+.mos{position:relative;height:300vh}
+.mos.adam{height:240vh}.mos.prod{height:180vh}
+.mos .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000}
+.mos canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mos .scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.82) 0,rgba(0,0,0,.45) 18%,rgba(0,0,0,0) 40%);opacity:0;transition:opacity .8s ease;pointer-events:none}
+.mos .stage.n .scrim{opacity:1}
+.mos .gs{position:absolute;inset:0;background:radial-gradient(ellipse 75% 48% at 50% 86%,rgba(0,0,0,.82),rgba(0,0,0,.5) 45%,rgba(0,0,0,0) 75%);opacity:0;transition:opacity 1s ease;pointer-events:none}
+.mos .stage.g .gs{opacity:1}
+.mos .cap{position:absolute;inset:0;pointer-events:none}
+.mos .cap p{text-wrap:pretty;position:absolute;left:clamp(20px,6vw,96px);top:max(64px,9vh);margin:0;max-width:min(34ch,80vw);font:400 clamp(16px,1.35vw,20px)/1.45 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:0;text-shadow:0 2px 16px rgba(0,0,0,.9);opacity:0;transform:translateY(-8px);transition:opacity .7s ease,transform .9s ease}
+.mos .cap p.on{opacity:1;transform:none}
+.mos .cap p:not(.gilt){top:auto;bottom:max(84px,12vh);font-size:clamp(18px,1.7vw,24px);line-height:1.4;max-width:min(30ch,86vw)}
+.nx .bar b{white-space:nowrap}
+#lk{display:flex;flex-wrap:wrap;gap:12px 22px}
+.mos .cap p:not(.gilt){background:rgba(7,6,5,.88);padding:16px 20px;text-shadow:none}
+@media (max-width:700px){.mos .cap p:not(.gilt){padding:12px 14px;left:12px;right:12px;max-width:none}}
+.mos .cap p.hl{font:500 clamp(28px,3.4vw,56px)/1.06 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;max-width:min(19ch,88vw)}
+.mos .cap p small{display:block;margin-top:16px;font:500 11px/1.4 "Martian Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#ef6a4c;text-shadow:0 1px 8px rgba(0,0,0,.9);filter:none}
+.mos .cap p.gilt{top:auto;bottom:6vh;left:clamp(16px,4vw,64px);right:clamp(16px,4vw,64px);max-width:15ch;margin:0 auto;text-align:center;font:italic 400 clamp(44px,6.4vw,118px)/1 "EB Garamond",Georgia,serif;transform:none;transition:opacity .25s}
+.mos .cap p.gilt small{text-align:center;margin-top:18px}
+
+.logos{min-height:100vh;min-height:100svh;display:flex;align-items:center;background:#f5f0e6;color:#0b0b0b;position:relative;overflow:hidden}
+.logos .g{margin:0;font:italic 400 clamp(56px,9.6vw,176px)/.9 "EB Garamond",Georgia,serif;letter-spacing:-.02em;max-width:12ch;position:relative}
+.logos .gr{display:block;margin-top:24px;font:500 11px "Martian Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#c2412a!important;color:#6b6760;position:relative}
+.logos .k{margin:clamp(40px,7vh,72px) 0 0;font:400 clamp(15px,1.3vw,18px)/1.7 "Martian Mono",ui-monospace,monospace;max-width:46ch;position:relative}
+.logos .blot{position:absolute;border-radius:50%;filter:blur(40px);opacity:.38;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+.logos .blot:nth-child(2){animation-duration:23s;animation-direction:alternate-reverse}
+@keyframes drift{to{transform:translate(6vw,4vh) scale(1.15)}}
+
+/* a name */
+.nm{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:14vh 0;position:relative;overflow:hidden}
+.nm .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,110px);align-items:center}
+.nm .altar{margin:0}
+.nm .altar img{display:block;width:100%;max-height:82vh;max-height:82svh;aspect-ratio:4/5;object-fit:cover}
+.nm .altar figcaption{margin-top:12px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;letter-spacing:.04em;color:#8f9aa6}
+@media (max-width:760px){.nm .wrap{grid-template-columns:1fr}.nm .altar img{max-height:62svh;width:auto;max-width:100%}}
+.nm .ask{margin:0;font:500 clamp(40px,6vw,104px)/.96 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;max-width:18ch}
+.nm input{display:block;width:100%;max-width:820px;margin:44px 0 0;padding:.1em 0;background:none;border:0;border-bottom:2px solid #5a564f;color:var(--ink);font:italic 400 clamp(40px,6vw,96px)/1.2 "EB Garamond",Georgia,serif;outline:none;caret-color:var(--gold)}
+.nm input:focus{border-color:var(--gold)}
+.nm input::placeholder{color:#4a4640}
+.nm .chips{min-height:2.2em;margin:34px 0 0;font:400 clamp(26px,3.4vw,46px)/1.9 "EB Garamond",serif}
+.nm .chips .tok{font-family:"Martian Mono",ui-monospace,monospace;font-stretch:112.5%;font-size:.5em;padding:.12em .26em;margin:0 .1em;color:var(--t,#fff);background-color:var(--c);box-shadow:none;animation:pop .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 60ms)}
+.nm .chips .tok::before{opacity:.6;transform:scale(1)}
+@keyframes pop{from{opacity:0;transform:scale(.4)}}
+.nm .count{margin:10px 0 0;min-height:1.6em;font:400 15px "Martian Mono",ui-monospace,monospace;color:#bdb8ae}
+.nm .gilt{margin:clamp(40px,8vh,80px) 0 0;max-width:16ch;font-size:clamp(40px,5.6vw,92px);opacity:0;transform:translateY(10px);transition:opacity 1.6s ease,transform 1.8s cubic-bezier(.2,.8,.2,1)}
+.nm .gilt.on{opacity:1;transform:none}
+.nm .cite{margin:14px 0 0;font:500 11px "Martian Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#ef6a4c}
+.nm .small{margin:40px 0 0;font:400 13px "Martian Mono",ui-monospace,monospace;color:#8f8a80}
+
+.last{background:#f6eedb;color:#141210;padding:clamp(120px,22vh,240px) 0 clamp(80px,12vh,140px)}
+.last .big{margin:0;font:500 clamp(46px,7.4vw,136px)/.96 "EB Garamond",Georgia,serif;letter-spacing:-.025em;max-width:12ch;text-wrap:balance}
+.last .m{margin:56px 0 0;font:400 clamp(18px,1.6vw,22px)/1.6 "Archivo","Helvetica Neue",Arial,sans-serif;max-width:52ch;color:#2c2925}
+.last .askx{margin:56px 0 0;font:500 clamp(17px,1.5vw,20px)/1.6 "Martian Mono",ui-monospace,monospace;max-width:52ch}
+.last .ask em{font-style:normal;background:linear-gradient(transparent 58%,rgba(232,180,60,.55) 58%)}
+.last .psalm{margin:48px 0 0;font:italic 400 clamp(24px,2.6vw,36px)/1.3 "EB Garamond",serif;color:#5a4a2a}
+.last .psalm span{display:block;margin-top:6px;font:normal 400 13px "Martian Mono",ui-monospace,monospace;color:#6b6252}
+.last .lbl{margin:0 0 14px;font:500 13px "Martian Mono",ui-monospace,monospace;color:#6e5318}
+.last .stmt{margin:clamp(80px,14vh,140px) 0 0;padding:clamp(28px,4vw,48px);background:#141210;color:#ede6d6;border-radius:0;max-width:900px;overflow:hidden}
+.last .stmt .lbl{color:#8f9aa6}
+.last .one{margin:0;font:italic 400 clamp(32px,4.2vw,64px)/1.04 "EB Garamond",Georgia,serif;color:#ede6d6;text-wrap:balance}
+.last .m2{margin:18px 0 0;font:400 clamp(17px,1.4vw,20px)/1.55 "Archivo","Helvetica Neue",Arial,sans-serif;max-width:56ch}
+.last .letter{margin:clamp(80px,14vh,140px) 0 0;max-width:900px}
+.last .fields{display:flex;flex-wrap:wrap;gap:14px 20px;margin:24px 0 0}
+.last label{display:flex;flex-direction:column;gap:6px;font:400 14px "Martian Mono",ui-monospace,monospace;color:#5c564c;flex:1 1 220px}
+.last label.wide{flex-basis:100%}
+.last input,.last select{font:400 22px "EB Garamond",serif;padding:6px 0 8px;border:0;border-bottom:1.5px solid #141210;border-radius:0;background:transparent;color:#141210;outline:none;appearance:none}
+.last input:focus,.last select:focus{border-bottom-color:#b3202a;border-bottom-width:3px;padding-bottom:6.5px}
+.last .draft{margin:30px 0 0;padding:26px 0 0;background:transparent;border:0;border-top:1.5px solid #141210;border-radius:0;white-space:pre-wrap;font:400 18px/1.55 "EB Garamond",serif;color:#1f1c18}
+.last .btns{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:18px 0 0;font:400 15px "Martian Mono",ui-monospace,monospace}
+.last button{font:500 15px "Martian Mono",ui-monospace,monospace;padding:12px 18px;border:0;border-radius:0;background:#b3202a;color:#fff;cursor:pointer}
+.last .btns a{color:#141210}
+.last .small2{margin:12px 0 0;font:400 13px "Martian Mono",ui-monospace,monospace;color:#6b6252}
+.last .pre{margin:56px 0 0;max-width:60ch;display:grid;gap:18px;font:400 clamp(17px,1.4vw,20px)/1.55 "Archivo","Helvetica Neue",Arial,sans-serif}
+.last .pre p{margin:0}
+.last .close{margin:clamp(80px,14vh,140px) 0 0;font:italic 400 clamp(34px,4.6vw,72px)/1.05 "EB Garamond",Georgia,serif;max-width:20ch;text-wrap:balance}
+
+.why{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:14vh 0}
+.why .wrap{display:grid;gap:clamp(60px,14vh,140px)}
+.why p{margin:0;font:500 clamp(36px,5.6vw,92px)/1.0 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;max-width:19ch;opacity:.15;transition:opacity 1.2s ease}
+.why p.in{opacity:1}
+.why em{font:italic 400 1.08em "EB Garamond",Georgia,serif;letter-spacing:0;color:#fff}
+.ache{position:fixed;z-index:19;right:clamp(16px,3vw,36px);bottom:clamp(14px,3vh,28px);margin:0;font:italic 400 calc(18px + 12px * var(--a,0))/1 "EB Garamond",Georgia,serif;color:#cfc6b2;opacity:0;transition:opacity 1.6s ease,color .6s ease;pointer-events:none;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.ache.on{opacity:calc(.55 + .4 * var(--a,0));animation:ache 5s ease-in-out infinite}
+.ache.light{color:#5d574c;text-shadow:none}
+@keyframes ache{50%{opacity:.3}}
+.whynot{padding:clamp(120px,22vh,240px) 0;background:#0b0a09}
+.whynot .wrap{display:grid;gap:clamp(110px,26vh,260px);max-width:1500px}
+.whynot .h{margin:0;font:700 clamp(56px,9.4vw,180px)/.88 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.04em;max-width:9ch}
+.whynot .plate{display:grid;gap:22px;opacity:.08;transition:opacity 1.2s ease}
+.whynot .plate.in{opacity:1}
+.whynot .n{margin:0;font:500 clamp(26px,2.9vw,44px)/1.16 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;max-width:28ch;color:#e3dccb;text-wrap:pretty}
+.whynot .n.big{font-size:clamp(36px,5.2vw,86px);line-height:1;max-width:18ch;color:#ede6d6;font-style:normal}
+.whynot .src{margin:0;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6;max-width:60ch}
+.whynot .doc{position:relative;margin:0;font:800 clamp(52px,10.4vw,200px)/.84 "Archivo","Arial Narrow",sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em;color:#ede6d6;max-width:11ch;text-wrap:balance}
+.whynot .doc.strike::after{content:"";position:absolute;left:-.04em;right:-.04em;top:50%;height:.07em;background:#e0482c;transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.7,0,.2,1) .7s}
+.whynot .plate.in .doc.strike::after{transform:scaleX(1)}
+.whynot .plate.in .doc.strike{color:#8b857a;transition:color 1s ease 1.6s}
+@media (prefers-reduced-motion:reduce){.ache.on{animation:none}.why p,.whynot p{transition:none}}
+
+.act{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:14vh 0;text-align:center}
+.act .wrap{display:flex;flex-direction:column;align-items:center}
+.act .num{margin:0;font:700 clamp(14px,1.2vw,18px) "EB Garamond",Georgia,serif;letter-spacing:.4em;color:#ef6a4c}
+.act .word{margin:22px 0 0;font:500 clamp(54px,11vw,210px)/.9 "EB Garamond",Georgia,serif;letter-spacing:.12em;text-transform:uppercase;color:#ede6d6;margin-right:-.12em}
+.act .vs,.borrow .vs{margin:clamp(40px,7vh,80px) 0 0;font:italic 400 clamp(26px,3vw,46px)/1.22 "EB Garamond",Georgia,serif;color:#ede6d6;max-width:26ch;text-wrap:balance}
+.act .ref,.borrow .ref{margin:16px 0 0;font:500 11px "Martian Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#ef6a4c}
+.act .nar{margin:clamp(50px,9vh,100px) 0 0;font:400 clamp(16px,1.3vw,19px)/1.6 "Archivo","Helvetica Neue",Arial,sans-serif;color:#bdb6a6;max-width:46ch}
+.act .word,.act .vs,.act .ref,.act .nar,.act .num{opacity:0;transform:translateY(14px);transition:opacity 1.2s ease,transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.act.in .num{opacity:1;transform:none}.act.in .word{opacity:1;transform:none;transition-delay:.15s}.act.in .vs{opacity:1;transform:none;transition-delay:.7s}.act.in .ref{opacity:1;transform:none;transition-delay:.9s}.act.in .nar{opacity:1;transform:none;transition-delay:1.3s}
+.borrow{padding:clamp(120px,20vh,220px) 0}
+.borrow .wrap{display:grid;gap:clamp(110px,22vh,220px);max-width:1500px}
+.borrow .src{margin:0 0 18px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6}
+.borrow .doc{margin:0;font:800 clamp(56px,11vw,210px)/.84 "Archivo","Helvetica Neue",Arial,sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em;color:#ede6d6;max-width:10ch;text-wrap:balance}
+.borrow .doc.sm{font-size:clamp(34px,4.6vw,80px);line-height:.92;max-width:16ch}
+.borrow .nar{margin:28px 0 0;font:400 clamp(18px,1.6vw,24px)/1.5 "Archivo","Helvetica Neue",Arial,sans-serif;color:#d8d1c0;max-width:44ch}
+.borrow .nar.big{font:500 clamp(28px,3.6vw,58px)/1.08 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;color:#ede6d6;max-width:24ch}
+.borrow .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,90px);align-items:end}
+.borrow .pair .vs{margin:0;max-width:24ch}
+.borrow .pl,.borrow .pair{opacity:.08;transition:opacity 1.2s ease}
+.borrow .pl.in,.borrow .pair.in{opacity:1}
+@media (max-width:760px){.borrow .pair{grid-template-columns:1fr}}
+.last .charge{margin:0 0 0;font:italic 400 clamp(46px,7.4vw,136px)/.94 "EB Garamond",Georgia,serif;letter-spacing:-.02em;max-width:13ch;color:#141210;text-wrap:balance}
+.last .big{margin-top:clamp(90px,16vh,160px)!important}
+footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "Martian Mono",ui-monospace,monospace}
+@media (max-width:600px){.bar{grid-template-columns:100px minmax(0,1fr) auto;font-size:12px;gap:8px}}
+@media (prefers-reduced-motion:reduce){.gen img{transform:none!important}.tok,.tok::before,.mos .cap p,.bar i{transition:none}.gen .halo,.logos .blot,.gilt .w,.nm .chips .tok,.nx .q .blank{animation:none}.gilt .w{transition:none;filter:none;transform:none}}
+.why p.sm{font:400 clamp(17px,1.5vw,22px)/1.6 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:0;max-width:52ch;color:#cfc8b8;margin-top:2vh}
+.debate{padding:clamp(120px,22vh,220px) 0}
+.debate .h{margin:0 0 clamp(24px,4vh,40px);font:500 clamp(30px,4vw,64px)/1 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;color:#ede6d6;opacity:.15;transition:opacity 1.2s ease}
+.debate .h.in{opacity:1}
+.debate .h.miss{margin-top:clamp(110px,22vh,220px)}
+.debate .topics{display:flex;flex-wrap:wrap;gap:12px 10px;max-width:1100px}
+.debate .topics span{font:500 clamp(15px,2vw,30px)/1 "Martian Mono",ui-monospace,monospace;font-stretch:112.5%;color:#fff;background:var(--c);padding:.6em .8em;border-radius:.4em;box-shadow:0 0 26px -6px var(--c);opacity:0;transform:translateY(10px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.debate .topics.in span{opacity:1;transform:none}
+.debate .topics.in span:nth-child(1){transition-delay:0.00s}
+.debate .topics.in span:nth-child(2){transition-delay:0.09s}
+.debate .topics.in span:nth-child(3){transition-delay:0.18s}
+.debate .topics.in span:nth-child(4){transition-delay:0.27s}
+.debate .topics.in span:nth-child(5){transition-delay:0.36s}
+.debate .topics.in span:nth-child(6){transition-delay:0.45s}
+.debate .topics.in span:nth-child(7){transition-delay:0.54s}
+.debate .topics.in span:nth-child(8){transition-delay:0.63s}
+.debate .topics.in span:nth-child(9){transition-delay:0.72s}
+.debate .topics.in span:nth-child(10){transition-delay:0.81s}
+.debate .topics.in span:nth-child(11){transition-delay:0.90s}
+.debate .topics.in span:nth-child(12){transition-delay:0.99s}
+.debate .topics.in span:nth-child(13){transition-delay:1.08s}
+.debate .topics span.gap{background:transparent;color:#ede6d6;border:2px dashed #6f6a60;box-shadow:none;font-size:clamp(17px,2.6vw,40px);padding:.8em 1em}
+@media (prefers-reduced-motion:reduce){.debate .topics span,.debate .h{transition:none}}
+.whynot .doc.sm{font-size:clamp(34px,5.2vw,96px);line-height:.92;max-width:18ch}
+.stakes .h{max-width:12ch}
+.ledger{padding:clamp(90px,16vh,170px) 0}
+.ledger .h{margin:0 0 clamp(28px,5vh,56px);font:600 clamp(28px,3.4vw,54px)/1 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;color:#ede6d6}
+.ledger ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(26px,5vh,48px) clamp(24px,4vw,64px);max-width:1300px}
+.ledger li{opacity:0;transform:translateY(12px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.ledger.in li{opacity:1;transform:none}
+.ledger.in li:nth-child(2){transition-delay:.15s}.ledger.in li:nth-child(3){transition-delay:.3s}.ledger.in li:nth-child(4){transition-delay:.45s}.ledger.in li:nth-child(5){transition-delay:.6s}
+.ledger .src{margin:0 0 10px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6}
+.ledger .q{margin:0;font:800 clamp(22px,2.4vw,38px)/1 "Archivo","Arial Narrow",sans-serif;font-stretch:62%;text-transform:uppercase;color:#ede6d6;text-wrap:balance;max-width:22ch}
+.ledger .q.strike{color:#8d877c;text-decoration:line-through;text-decoration-color:#e0482c;text-decoration-thickness:.09em}
+.ledger .brazil{margin:clamp(56px,10vh,110px) 0 0}
+.ledger .brazil .q{font-size:clamp(26px,4vw,60px);margin-top:14px}
+.ledger .vs{margin:0;font:italic 400 clamp(20px,2vw,30px)/1.25 "EB Garamond",Georgia,serif;color:#ede6d6;max-width:30ch}
+.ledger .nar{margin:-24px 0 clamp(28px,5vh,48px);font:400 clamp(16px,1.3vw,19px)/1.6 "Archivo","Helvetica Neue",Arial,sans-serif;color:#bdb6a6;max-width:52ch}
+.ledger .end{margin:clamp(44px,8vh,84px) 0 0;font:500 clamp(22px,2.6vw,40px)/1.15 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#ede6d6;max-width:30ch;opacity:0;transition:opacity 1s ease .8s}
+.ledger.in .end{opacity:1}
+.dots{height:220vh;position:relative;background:#0b0a09}
+.dots .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.dots canvas{position:absolute;inset:0;width:100%;height:100%}
+.dots .dcap p{position:absolute;left:clamp(16px,6vw,96px);right:clamp(16px,6vw,96px);bottom:clamp(28px,7vh,72px);margin:0;max-width:34ch;font:500 clamp(20px,2.3vw,36px)/1.18 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.018em;color:#ede6d6;opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .6s ease}
+.dots .dcap p.on{opacity:1;transform:none}
+.dots .dcap b{font-weight:800;color:#fff}
+@media (prefers-reduced-motion:reduce){.ledger li,.ledger .end,.dots .dcap p{transition:none}}
+.gen .lede{position:absolute;z-index:3;inset:0;margin:auto;height:max-content;padding:0 clamp(20px,6vw,96px);max-width:min(1040px,100%);font:600 clamp(30px,4.2vw,68px)/1.06 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.025em;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.75);text-wrap:balance;opacity:0;transition:opacity .6s ease}
+.gen.intro .lede{opacity:1}
+.gen .verse{transition:opacity .7s ease}
+.gen.intro .verse{opacity:0}
+.why p.rec{font:italic 400 clamp(22px,2.4vw,36px)/1.25 "EB Garamond",Georgia,serif;letter-spacing:0;max-width:32ch;color:#ede6d6}
+.why p.rec span{display:block;margin-bottom:12px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6}
+@media (max-width:600px){.ache{display:none}}
+
+
+/* the rose window: their values, spinning until the centre is gone */
+.rose{position:relative;height:260vh}
+.rose .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#070605}
+.rose canvas{position:absolute;inset:0;width:100%;height:100%}
+.rose .cap{position:absolute;left:50%;bottom:clamp(90px,12vh,130px);transform:translate(-50%,10px);width:min(88vw,40ch);text-align:center;font:500 12px/1.4 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#ede6d6;opacity:0;transition:opacity .8s ease,transform .8s ease;margin:0;text-shadow:0 2px 24px #070605,0 0 8px #070605}
+.rose .cap.on{opacity:1;transform:translate(-50%,0)}
+
+/* the turn: three plain lines, then the verdict alone on its own screen */
+.why .doc{display:grid;gap:clamp(18px,3.4vh,34px)}
+.why .doc p{font:500 clamp(24px,2.7vw,42px)/1.12 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.018em;max-width:24ch}
+.why .doc p:first-child{font-size:clamp(36px,5.6vw,92px);letter-spacing:-.03em}
+.why .verdict{min-height:100vh;min-height:100svh;display:grid;align-content:center}
+.why .verdict p{font:400 clamp(50px,9vw,168px)/.94 "EB Garamond",Georgia,serif;letter-spacing:-.028em;max-width:11ch;color:#f3ecdc;text-wrap:balance}
+.why .verdict em{font:italic 400 1em/.94 "EB Garamond",Georgia,serif;letter-spacing:-.02em;color:#fff}
+.why .verdict .stop{display:inline-block;width:.16em;height:.16em;margin-left:.06em;background:#b3202a;vertical-align:baseline}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.say>.wrap,.nx>.wrap,.why>.wrap,.nm>.wrap{width:100%}
+/* behold the man */
+.why .ecce{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(220px,.75fr);gap:clamp(32px,6vw,96px);align-items:center}
+.why .eh{margin:0}
+.why .eh img{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:1078/1400;object-fit:cover;background:#111}
+.why .eh figcaption{margin-top:14px;font:400 11px/1.6 "Martian Mono",ui-monospace,monospace;letter-spacing:.04em;color:#8f9aa6;max-width:44ch}
+.why .eh figcaption b{display:block;margin-bottom:6px;font:italic 400 clamp(22px,2vw,30px)/1.2 "EB Garamond",Georgia,serif;letter-spacing:0;color:#ede6d6}
+@media (max-width:760px){.why .ecce{grid-template-columns:1fr}.why .eh img{max-width:78vw}}
+/* the argument's last steps */
+.why p.rec.lincoln{font-size:clamp(26px,3vw,46px);max-width:24ch}
+.last .ein{margin:clamp(64px,11vh,120px) 0 0;font:italic 400 clamp(20px,2vw,28px)/1.3 "EB Garamond",Georgia,serif;max-width:40ch;color:#3a352d}
+.last .ein span{display:block;margin-bottom:10px;font:500 11px/1.4 "Martian Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#6e5318}
+.last .would{margin:48px 0 0;max-width:60ch;padding:28px 0 0;border-top:1.5px solid #141210}
+.last .would ol{margin:0;padding:0;list-style:none;counter-reset:w;display:grid;gap:14px}
+.last .would li{counter-increment:w;display:grid;grid-template-columns:2.4em 1fr;font:500 clamp(19px,1.7vw,24px)/1.35 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em}
+.last .would li::before{content:counter(w,decimal-leading-zero);font:500 13px/2 "Martian Mono",ui-monospace,monospace;color:#b3202a}
+/* what they say: a broadside in their own voice */
+.they{padding:clamp(90px,16vh,170px) 0 0;overflow:hidden}
+.they .h{margin:0 0 clamp(48px,9vh,100px);font:600 clamp(28px,3.4vw,54px)/1 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em;color:#ede6d6}
+.they .src{margin:0 0 14px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6}
+.they .b{margin:0 0 clamp(90px,18vh,200px)}
+.they .pre{margin:0;font:400 clamp(20px,2vw,30px)/1.2 "Archivo","Helvetica Neue",Arial,sans-serif;color:#bdb6a6}
+.they .huge{margin:.08em 0 0;font:800 clamp(44px,9.2vw,150px)/.86 "Archivo","Arial Narrow",sans-serif;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em;color:#ede6d6;text-wrap:balance}
+.they .b1 .huge{max-width:12ch}
+.they .post{margin-top:.5em}
+.they .b4{text-align:center;padding:clamp(40px,10vh,120px) 0}
+.they .cat{margin:0 auto 18px;font:italic 400 clamp(34px,5vw,84px)/1.06 "EB Garamond",Georgia,serif;color:#ede6d6;max-width:16ch;text-wrap:balance}
+.they .ask{margin:0 auto 22px;font:400 clamp(16px,1.4vw,21px)/1.4 "Archivo","Helvetica Neue",Arial,sans-serif;color:#8f8878;max-width:34ch}
+.they .b4 .src{margin:0}
+.they .tick{margin:22px 0 0;font:500 clamp(13px,1.1vw,16px)/1.4 "Martian Mono",ui-monospace,monospace;color:#e3b23c;letter-spacing:.02em}
+.they .tick b{font-weight:700;color:#fff}
+.they .b2{text-align:right;margin-left:auto;max-width:15ch;max-width:min(100%,1100px)}
+.they .b2 .huge{margin-left:auto;max-width:9ch}
+.they .b2 .post{color:#ede6d6}
+.they .out span{display:inline-block;transition:color 1.1s ease}
+.they .b2.in .out span{color:#221f1b}
+.they .b2.in .out span:nth-child(1){transition-delay:1.4s}.they .b2.in .out span:nth-child(2){transition-delay:1.75s}.they .b2.in .out span:nth-child(3){transition-delay:2.1s}.they .b2.in .out span:nth-child(4){transition-delay:2.45s}.they .b2.in .out span:nth-child(5){transition-delay:2.8s}
+.they .b3{display:flex;align-items:flex-end;gap:clamp(16px,3vw,48px);flex-wrap:wrap}
+.they .num{margin:0;font:800 clamp(64px,16vw,260px)/.8 "Archivo","Arial Narrow",sans-serif;font-stretch:62%;letter-spacing:-.03em;color:#dd3b35}
+.they .b3 .txt{margin:0 0 14px;font:500 clamp(22px,2.6vw,40px)/1.12 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#ede6d6;max-width:14ch}
+.they .dip{display:grid;grid-template-columns:1fr 1fr;min-height:min(92vh,820px)}
+.they .dip>div{padding:clamp(40px,8vw,120px) clamp(24px,6vw,96px);display:flex;flex-direction:column;justify-content:center}
+.they .dip .l{background:#0b0a09}
+.they .dip .l .q{margin:0;font:500 clamp(24px,2.7vw,42px)/1.14 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#ede6d6;max-width:20ch}
+.they .dip .r{background-color:#c9a043;background-image:linear-gradient(rgba(70,48,10,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(70,48,10,.22) 1px,transparent 1px);background-size:64px 64px;background-position:-1px -1px;color:#1c140a}
+.they .dip .r .src{color:#4a3510}
+.they .dip .r .vs{margin:0;font:italic 400 clamp(26px,3vw,48px)/1.18 "EB Garamond",Georgia,serif;max-width:22ch}
+.they .end{margin:clamp(70px,12vh,130px) 0 clamp(90px,16vh,170px);font:500 clamp(22px,2.6vw,40px)/1.15 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#ede6d6;max-width:30ch}
+.they .b,.they .dip>div,.they .end{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
+.they .in,.they .dip>div.in{opacity:1;transform:none}
+@media (max-width:700px){.they .dip{grid-template-columns:1fr;min-height:0}.they .b2{text-align:left}.they .b2 .huge{margin-left:0}}
+/* the human values: a specification sheet */
+.spec{background:#f6eedb;color:#141210;padding:clamp(90px,16vh,170px) 0}
+.spec .h{margin:0 0 clamp(36px,6vh,64px);font:600 clamp(28px,3.4vw,54px)/1 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.022em}
+.spec .tbl{max-width:1300px;border-top:2px solid #141210}
+.spec .row{display:grid;grid-template-columns:minmax(90px,.7fr) minmax(140px,1.3fr) minmax(0,4fr) 90px;gap:clamp(12px,2vw,32px);align-items:start;padding:clamp(18px,3vh,30px) 0;border-bottom:1px solid #b9ae95}
+.spec .hd{padding:10px 0;font:500 10px/1.4 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#6b6252}
+.spec .hd span:last-child,.spec .n{text-align:right}
+.spec .who{font:700 clamp(17px,1.5vw,22px)/1.2 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em}
+.spec .doc{font:400 12px/1.5 "Martian Mono",ui-monospace,monospace;color:#5e5647}
+.spec .v{font:500 clamp(13px,1.2vw,17px)/1 "Martian Mono",ui-monospace,monospace}
+.spec .v .tk{opacity:0;transform:translateY(6px);transition:opacity .3s ease,transform .45s cubic-bezier(.2,.8,.2,1);transition-delay:calc(.1s + var(--i) * 26ms)}
+.spec.in .v .tk{opacity:1;transform:none}
+.spec .ids .tk::after{color:#141210;opacity:.5}
+.spec .n{font:700 clamp(34px,4vw,64px)/.9 "Archivo","Arial Narrow",sans-serif;font-stretch:62%;font-variant-numeric:tabular-nums}
+.spec .tot{border-bottom:2px solid #141210}
+.spec .tot .v0{font:500 clamp(15px,1.3vw,19px)/1.3 "Archivo","Helvetica Neue",Arial,sans-serif;color:#141210}
+.spec .tot .n{color:#b3202a}
+.spec .end{margin:clamp(48px,9vh,96px) 0 0;font:500 clamp(22px,2.6vw,40px)/1.15 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;max-width:30ch}
+@media (max-width:700px){.spec .hd{display:none}.spec .row{grid-template-columns:1fr auto;gap:8px 16px}.spec .who{grid-column:1}.spec .doc{grid-column:1/-1;grid-row:2}.spec .v{grid-column:1/-1;grid-row:3}.spec .n{grid-column:2;grid-row:1}.spec .tot .v0{grid-column:1;grid-row:1}.spec .tot span:empty{display:none}}
+@media (prefers-reduced-motion:reduce){.they .b,.they .dip>div,.they .end,.they .out span,.spec .v .tk{transition:none}}
+/* the verdict: Richter's field, the words in clear glass */
+.glory{position:relative;height:340vh;background:#050404}
+.glory .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#050404}
+.glory canvas{position:absolute;inset:0;width:100%;height:100%}
+.glory .vd{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);display:flex;justify-content:center;padding:0 clamp(20px,6vw,96px);pointer-events:none}
+.glory .vd h2{margin:0;text-align:center;font:500 clamp(38px,min(5.4vw,9vh),110px)/1.02 "EB Garamond",Georgia,serif;letter-spacing:-.022em;color:#1b140e;max-width:22ch;text-wrap:balance}
+.glory .vd em{font-style:italic;color:#a51e27}
+.glory .w{display:inline-block;opacity:0;transition:opacity 1.3s ease}
+.glory .w.on{opacity:1}
+.glory .stop{display:inline-block;width:.15em;height:.15em;margin-left:.06em;background:#a51e27;vertical-align:baseline;opacity:0;transition:opacity .5s ease}
+.glory .stop.on{opacity:1}
+@media (max-width:700px){.glory .vd h2{font-size:clamp(36px,11vw,58px);max-width:11ch}}
+@media (prefers-reduced-motion:reduce){.glory .w,.glory .stop{transition:none}}
+.glory .gl{position:absolute;left:clamp(16px,4vw,64px);right:clamp(16px,4vw,64px);bottom:clamp(14px,2.4vh,24px);margin:0;text-align:right;font:400 10px/1.5 "Martian Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#bdb6a6;opacity:0;transition:opacity 1s ease}
+.glory .gl.on{opacity:1}
+.glory .gl span{background:#050404;padding:3px 6px}
+@media (max-width:700px){.glory .gl{bottom:64px;text-align:left}}
+/* whose image */
+.img{height:520vh;position:relative;background:#0b0a09}
+.img .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.img canvas{position:absolute;inset:0;width:100%;height:100%}
+.img .icap p{text-shadow:0 0 24px #0b0a09,0 0 8px #0b0a09;position:absolute;left:clamp(16px,6vw,96px);right:clamp(16px,6vw,96px);bottom:max(96px,12vh);margin:0;max-width:30ch;color:#ede6d6;opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .7s ease}
+.img .icap p.on{opacity:1;transform:none}
+.img .icap .sc{font:400 clamp(26px,3.2vw,52px)/1.12 "EB Garamond",Georgia,serif;letter-spacing:-.01em}
+.img .icap .sc.mi{font-size:clamp(20px,2.1vw,32px);max-width:44ch}
+.img .icap span{display:block;margin-bottom:12px;font:500 11px/1.4 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#e3b23c}
+.img .icap .pl{font:500 clamp(22px,2.4vw,38px)/1.16 "Archivo","Helvetica Neue",Arial,sans-serif;letter-spacing:-.018em;max-width:26ch}
+.img .lbl{position:absolute;top:clamp(16px,3vh,32px);right:clamp(16px,4vw,64px);margin:0;max-width:30ch;text-align:right;font:500 10px/1.5 "Martian Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#8d8678;opacity:0;transition:opacity .5s ease}
+.img .lbl.on{opacity:1}
+@media (max-width:700px){.img .icap p{bottom:64px}.img .lbl{left:16px;right:16px;text-align:left}}
+@media (prefers-reduced-motion:reduce){.img .icap p,.img .lbl{transition:none}}
+/* babel rain */
+.wd{white-space:nowrap}
+.say{position:relative;overflow:hidden}
+.say .rain{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.say .towr{position:absolute;right:clamp(16px,4vw,64px);bottom:clamp(20px,4vh,40px);z-index:1;margin:0;max-width:44ch;text-align:right;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;letter-spacing:.04em;color:#bdb6a6}
+@media (max-width:700px){.say .towr{left:16px;right:16px;text-align:left;bottom:72px}}
+.say .tower{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;object-position:50% 40%;z-index:0;opacity:.34;filter:saturate(.75) contrast(1.05);-webkit-mask-image:linear-gradient(#000 0,#000 55%,transparent 100%),linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 0,#000 55%,transparent 100%),linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-composite:intersect;will-change:transform}
+.say .wrap{position:relative;z-index:1}
+.say p{text-shadow:0 2px 30px #0b0a09,0 0 60px #0b0a09}
+/* lab words as tokens */
+.tk{display:inline-block;font:500 1em/1 "Martian Mono",ui-monospace,monospace;font-style:normal;font-stretch:112.5%;letter-spacing:0;text-transform:none;color:var(--t,#fff);background:var(--c);padding:.34em .4em;margin:.14em 0;border-radius:1px}
+.wd .tk+.tk{margin-left:2px}
+.ids .tk{position:relative;margin-bottom:1.05em}
+.ids .tk::after{content:attr(data-id);position:absolute;left:0;top:calc(100% + .3em);font:400 .5em/1 "Martian Mono",ui-monospace,monospace;letter-spacing:.02em;color:currentColor;opacity:.42;color:#ede6d6}
+.ledger .q.tq{font:500 clamp(13px,1.22vw,17px)/1 "Martian Mono",ui-monospace,monospace;max-width:44ch;text-decoration:none}
+.ledger .q.tq .tk{opacity:0;transform:translateY(8px) scale(.9);transition:opacity .35s ease,transform .5s cubic-bezier(.2,.8,.2,1);transition-delay:calc(.15s + var(--i) * 28ms)}
+.ledger.in .q.tq .tk{opacity:1;transform:none}
+.ledger.in .q.tq.strike .tk{animation:drop .7s ease forwards;animation-delay:calc(2s + var(--i) * 110ms)}
+@keyframes drop{to{background:transparent;color:#6f695f;box-shadow:inset 0 0 0 1px #4a453d;transform:translateY(6px)}}
+.vals .bar:last-child span{color:#ede6d6;font-weight:600}
+/* [MASK] */
+.why .mask{display:grid;gap:clamp(26px,5vh,48px)}
+.why .mq{font:500 clamp(15px,1.7vw,24px)/1 "Martian Mono",ui-monospace,monospace}
+.why .mq .slot{min-width:12em;text-align:left;background:#ede6d6;color:#141210;position:relative}
+.why .mq .slot i{font-style:normal;opacity:.55;margin-left:.6em}
+.why .mq .slot::after{content:"";position:absolute;inset:-4px;border-radius:.5em;box-shadow:0 0 0 1px rgba(237,230,214,.35);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.why .ma{font:italic 400 clamp(34px,4.6vw,76px)/1 "EB Garamond",Georgia,serif;color:#fff;max-width:18ch}
+.why .ma small{display:block;margin-top:14px;font:400 11px/1.5 "Martian Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#8f9aa6}
+.last{overflow:hidden}
+/* the statement assembles, then becomes whole */
+.stmt .one{line-height:1.1}
+.stmt .one .tk{font-size:.46em;vertical-align:middle;will-change:transform}
+.stmt.set .one .tk{animation:lock .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 9ms)}
+@keyframes lock{40%{transform:scale(1.12);filter:brightness(1.35)}100%{transform:none;filter:none}}
+@media (prefers-reduced-motion:reduce){.ledger .q.tq .tk,.stmt .one .tk{transition:none;animation:none}.why .mq .slot::after{animation:none}}
+
+/* soundtrack */
+.st{position:fixed;left:clamp(12px,2vw,24px);bottom:clamp(12px,2.4vh,24px);z-index:30;font:400 12px/1.3 "Martian Mono",ui-monospace,monospace;color:#ede6d6}
+.st>button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 10px;border:0;border-radius:0;background:#0b0a09;color:inherit;font:inherit;letter-spacing:.06em;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.st>button:focus-visible,.st li button:focus-visible{outline:2px solid #e3b23c;outline-offset:2px}
+.st .eq{display:flex;gap:2px;align-items:flex-end;height:14px}
+.st .eq i{width:3px;height:4px;background:#b3202a;border-radius:1px}
+.st .eq i:nth-child(2){background:#1d3f9e}.st .eq i:nth-child(3){background:#e3b23c}
+.st.on .eq i{animation:eq 1.1s ease-in-out infinite alternate}.st.on .eq i:nth-child(2){animation-delay:.3s}.st.on .eq i:nth-child(3){animation-delay:.6s}
+@keyframes eq{from{height:3px}to{height:14px}}
+.st .panel{position:absolute;left:0;bottom:56px;width:min(380px,calc(100vw - 24px));padding:14px;border-radius:0;background:#0b0a09;border:1px solid rgba(237,230,214,.2);display:none}
+.st.open .panel{display:block}
+.st ol{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:4px}
+.st li button{width:100%;min-height:44px;display:grid;gap:2px;text-align:left;padding:8px 10px;border:0;border-radius:0;background:transparent;color:#cfc8b8;font:inherit;cursor:pointer}
+.st li button b{font:500 14px/1.2 "Archivo",Arial,sans-serif;color:#ede6d6}
+.st li button[aria-current=true]{background:rgba(255,255,255,.07)}
+.st li button[aria-current=true] b{color:#fff}
+.st iframe{display:block;width:100%;height:152px;border:0;border-radius:0;background:#1a1815}
+.st .fine{margin:10px 2px 0;color:#8f9aa6;font-size:10.5px}
+.st .fine a{color:#cfc8b8}
+@media (prefers-reduced-motion:reduce){.st.on .eq i{animation:none;height:10px}}
+.st .sf{min-height:150px;border-radius:0;overflow:hidden;background:#1a1815}
+
+.cue{position:fixed;left:clamp(12px,2vw,24px);bottom:calc(clamp(12px,2.4vh,24px) + 52px);z-index:30;min-height:40px;padding:0 12px;border:0;background:#0b0a09;color:#ede6d6;font:400 12px/1.3 "Martian Mono",ui-monospace,monospace;letter-spacing:.04em;cursor:pointer;text-decoration:underline;text-underline-offset:4px;animation:cuein 1.2s ease both}
+.cue[hidden]{display:none}
+.st.open~.cue{display:none}
+@keyframes cuein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.cue{animation:none}}
+
+.st .sf{position:relative;aspect-ratio:16/9;min-height:200px;background:#000}
+.st .yt{position:absolute;inset:0;visibility:hidden}
+.st .yt.show{visibility:visible}
+.st .yt iframe{width:100%;height:100%;border:0;border-radius:0}
+</style>
+</head>
+<body>
+
+<section class="gen" id="gen"><div class="stage">
+  <img src="img/light.jpg" alt="Michelangelo's Separation of Light from Darkness on the Sistine ceiling: God, twisting, divides light from dark">
+  <div class="shade"></div><div class="halo"></div>
+  <p class="verse" id="verse">In the beginning God created the heaven and the earth. And the earth was without form, and void; and darkness was upon the face of the deep. And God said, Let there be light: and there was light.</p>
+  <p class="lab">A language model splits text into pieces like these, called tokens.</p>
+</div></section>
+
+<section class="say"><img class="tower" src="img/babel.jpg" alt="" aria-hidden="true"><canvas class="rain" aria-hidden="true"></canvas><div class="wrap" style="display:grid;gap:inherit">
+  <p>Models like this are trained on a large share of everything people have written down, including the Bible in hundreds of languages.</p>
+  <p>What they learn is which piece is likely to come next.</p>
+</div><p class="towr">Pieter Bruegel the Elder, <i>The Tower of Babel</i>, 1563 · “let us make us a name” · Genesis 11:4</p></section>
+
+<section class="nx"><div class="wrap">
+  <p class="q" data-q="The purpose of a human life is"></p>
+  <div class="bars" data-b="to live in harmony with nature:62.5,not to be a slave to the …:5.6,the meaning of life:1.7,happiness:0.61,self-actualization:0.46,love:0.39,to glorify God:0.05208"></div>
+  <p class="line">It has read the Bible in hundreds of languages. It gives “to glorify God” a 1 in 1,920 chance.</p>
+  <p class="note">Real output from Qwen2.5-1.5B, an open-weights base model, run for this page in December 2026. Each phrase is the model’s likeliest continuation of a top first token. It is not any lab’s product; it shows how a model of this kind weighs us.</p>
+</div></section>
+
+<section class="they" id="they">
+  <div class="wrap">
+    <p class="h">What they say</p>
+    <div class="b b1">
+      <p class="src">Elon Musk, xAI · post on X, April 2025</p>
+      <p class="pre">“it increasingly appears that humanity is a</p>
+      <p class="huge">biological bootloader</p>
+      <p class="pre post">for digital superintelligence”</p>
+    </div>
+    <div class="b b4">
+      <p class="ask">Asked about his line that, beside superintelligent AI, people will at best be pet Labradors:</p>
+      <p class="cat">“Labradors are pretty happy creatures.”</p>
+      <p class="src">Elon Musk · interview with <i>The Economist</i>, 2026</p>
+    </div>
+    <div class="b b2">
+      <p class="src">Sam Altman, a few months before founding OpenAI · June 2015</p>
+      <p class="pre">“AI will probably, most likely, sort of lead to</p>
+      <p class="huge out"><span>the</span> <span>end</span> <span>of</span> <span>the</span> <span>world.”</span></p>
+      <p class="pre post">“But in the meantime, there will be great companies.”</p>
+    </div>
+  </div>
+  <div class="dip">
+    <div class="l"><p class="src">Dario Amodei · “Machines of Loving Grace”, October 2024</p><p class="q">“the elimination all at once of most of the scourges that have haunted humanity for millennia”</p></div>
+    <div class="r"><p class="src">Revelation 21:4</p><p class="vs">And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain.</p></div>
+  </div>
+  <div class="wrap"><p class="end">No more tears is an old Christian promise. In Revelation it comes because God lives among his people. The new version keeps the promise and leaves God out.</p></div>
+</section>
+
+<section class="spec" id="values"><div class="wrap">
+  <p class="h">The human values they align to</p>
+  <div class="tbl" role="table" aria-label="The values each company names, cut into tokens">
+    <div class="row hd" role="row"><span role="columnheader">Who</span><span role="columnheader">Document</span><span role="columnheader">The values, as the machine reads them</span><span role="columnheader">Tokens</span></div>
+    <div class="row" role="row"><span class="who" role="cell">Anthropic</span><span class="doc" role="cell">A General Language Assistant as a Laboratory for Alignment, December 2021</span><span class="v" role="cell">helpful, honest, and harmless</span><span class="n" role="cell"></span></div>
+    <div class="row" role="row"><span class="who" role="cell">OpenAI</span><span class="doc" role="cell">Model Spec, May 2024: the model’s objectives</span><span class="v" role="cell">Assist the developer and end user. Benefit humanity. Reflect well on OpenAI.</span><span class="n" role="cell"></span></div>
+    <div class="row" role="row"><span class="who" role="cell">Google</span><span class="doc" role="cell">AI Principles, February 2025</span><span class="v" role="cell">Bold innovation. Responsible development and deployment. Collaborative progress.</span><span class="n" role="cell"></span></div>
+    <div class="row tot" role="row"><span role="cell"></span><span role="cell"></span><span class="v0" role="cell">Every human value, as written by the three companies</span><span class="n" role="cell" id="ntot"></span></div>
+  </div>
+  <p class="end">A few companies, answerable to their investors, are deciding what “human values” will mean for everyone.</p>
+</div></section>
+
+<section class="rose" id="rose"><div class="stage">
+  <canvas aria-label="A rose window glazed with the labs' words, with nothing at its centre. It turns; then every pane goes dark until only the lead is left."></canvas>
+  <p class="cap c1">A rose window, glazed with their words.</p>
+  <p class="cap c2">At the centre of a cathedral’s rose sits Christ, “the image of the invisible God”. At the centre of theirs, nothing.</p>
+</div></section>
+
+<section class="dots" id="dots"><div class="stage">
+  <canvas aria-label="A field of 1,170 dots, one for every 100 million people who have ever lived. Nearly all of them light up in colour, and stay lit."></canvas>
+  <div class="dcap">
+    <p>Everyone who has ever lived: about 117 billion people. Each dot is 100 million of them.</p>
+    <p>Almost every culture we have records of understood a human being in relation to God or the gods. Today more than half the world belongs to a faith that teaches it was created by God.</p>
+    <p>How many AI labs’ published principles say whether people are made by God: <b>none.</b></p>
+  </div>
+</div></section>
+
+<section class="img" id="image"><div class="stage">
+  <canvas aria-label="A silver denarius of Tiberius, still, in the dark. It turns once and falls away in coloured pieces; out of the dark rises the painted face of a girl from Roman Egypt. Then three identical coins beside her turn, one by one, into three different faces."></canvas>
+  <div class="icap">
+    <p class="sc"><span>Mark 12:16</span>“Whose is this image and superscription?” And they said unto him, “Caesar’s.”</p>
+    <p class="sc"><span>Mark 12:17</span>“Render to Caesar the things that are Caesar’s, and to God the things that are God’s.”</p>
+    <p class="pl">The coin bore Caesar’s image, so it was Caesar’s. His hearers knew Genesis: they bore God’s.</p>
+    <p class="sc mi"><span>Mishnah, Sanhedrin 4:5</span>“A person stamps several coins with one seal, and they are all similar to each other. But the King of kings stamped all people with the seal of Adam, and not one of them is similar to another.”</p>
+    <p class="pl">No company struck the image a person carries.</p>
+  </div>
+  <p class="lbl l0">Denarius of Tiberius, AD 14–37, the coin traditionally identified with the tribute question</p>
+  <p class="lbl l1">Portrait of a girl, Roman Egypt, painted in the reign of Tiberius (c. AD 25–37)</p>
+</div></section>
+
+<section class="ledger" id="whynot"><div class="wrap">
+  <p class="h">Where human dignity came from</p>
+  <ol>
+    <li><p class="src">7th century · Qur’an 17:70</p><p class="q">“We have certainly honoured the children of Adam”</p></li>
+    <li><p class="src">1690 · John Locke, Second Treatise, §6 · the root of “consent of the governed”</p><p class="q">“all the workmanship of one omnipotent, and infinitely wise maker”</p></li>
+    <li><p class="src">1776 · Declaration of Independence</p><p class="q">“endowed by their Creator with certain unalienable Rights”</p></li>
+    <li><p class="src">1948 · Universal Declaration of Human Rights, Article 1</p><p class="q">“born free and equal in dignity and rights”</p></li>
+    <li><p class="src">EU Charter of Fundamental Rights, Article 1 · what Europe’s AI law protects</p><p class="q">“Human dignity is inviolable”</p></li>
+    <li><p class="src">1889 · Friedrich Nietzsche, who did not believe, on those who kept the morality and dropped the faith</p><p class="q">“When one gives up the Christian faith, one pulls the right to Christian morality out from under one’s feet.”</p></li>
+  </ol>
+  <div class="brazil"><p class="src">1948 · wording proposed by Brazil for Article 1. Not adopted.</p><p class="q strike">“created in the image and likeness of God”</p></div>
+  <p class="end">The AI debate runs on the language of dignity and rights. It does not ask where the dignity comes from.</p>
+</div></section>
+
+<section class="why"><div class="wrap">
+  <p class="rec"><span>Pope Leo XIV · Magnifica Humanitas, 15 May 2026</span>“A more moral AI is not enough if that morality is determined by a few.”</p>
+  <p>How do you get someone’s consent while refusing to consider what they believe they are?</p>
+  <div class="ecce"><div class="mask" role="img" aria-label="A real model finishing the sentence 'A human being is': a social being 20%, made up of 60% water 7%, not a machine 4%. Made in the image of God: 1 in 2,817.">
+    <div class="mq" id="mq" aria-hidden="true"></div>
+    <div class="ma" aria-hidden="true">made in the image of God.<small>Genesis 1:27 · the same model puts it at 1 in 2,817, ahead of “a user”. The model has heard us. The principles have not.</small></div>
+  </div>
+  <figure class="eh"><img src="img/ecce.jpg" alt="Antonello da Messina's Christ Crowned with Thorns: a man's face, crowned with thorns, looking straight out of the dark" loading="lazy"><figcaption><b>“Behold the man!”</b> John 19:5<br>Antonello da Messina, <i>Christ Crowned with Thorns</i>, c. 1470. The Metropolitan Museum of Art</figcaption></figure></div>
+  <div class="doc"><p>You can’t.</p><p>To align AI with human values is to claim to act on our behalf.</p><p>Acting for someone takes their consent. In law, consent counts only if it covers what a reasonable person in their place would think significant.</p><p>For most people on earth, what a person is, and what a person is for, begins with God.</p></div>
+  <p class="rec lincoln"><span>Abraham Lincoln · Peoria, 16 October 1854</span>“No man is good enough to govern another man, without that other’s consent.”</p>
+</div></section>
+
+<section class="glory" id="glory"><div class="stage">
+  <canvas aria-hidden="true"></canvas>
+  <h2 class="sr">There can be no consent without divine consideration.</h2>
+  <p class="sr">A screen of 11,263 squares of coloured glass, placed at random. Light rises through it from below; squares turn to clear glass and spell the sentence in light, with divine consideration and the full stop in red glass.</p>
+  <p class="gl"><span>After Gerhard Richter’s window in Cologne Cathedral, 2007: 11,263 squares of glass in 72 colours, placed by a random number generator.</span></p>
+</div></section>
+
+<section class="mos adam" data-img="img/adam.jpg" data-f="39,45" data-cam0="12,36" data-cam="39,45" data-z="2.1,1.25"><div class="stage">
+  <canvas aria-label="Michelangelo's Creation of Adam: first Adam alone, in coloured tiles; then the view pulls back along his arm until God's hand comes clear, and it rests on the gap between the two fingers"></canvas>
+  <div class="scrim"></div><div class="gs"></div>
+  <div class="cap">
+    <p>Michelangelo painted the answer the debate leaves out: a person made on purpose, by God, in God’s likeness.</p>
+    <p class="gilt">So God created man in his own image.<small>Genesis 1:27</small></p>
+  </div>
+</div></section>
+
+<section class="mos prod" data-img="img/prodigal.jpg" data-f="29,56" data-cam0="29,52" data-cam="29,55" data-z="1.15,1.5" data-mode="cut"><div class="stage">
+  <canvas aria-label="Rembrandt's Return of the Prodigal Son: the father's hands on the kneeling son's back, cut in from black"></canvas>
+  <div class="scrim"></div><div class="gs"></div>
+  <div class="cap">
+    <p>The father in Rembrandt’s Return of the Prodigal Son, taking back a son who wasted everything he was given.</p>
+    <p class="hl">If people bear God’s image, their worth does not depend on what they produce. That matters once machines can do most of the producing.</p>
+  </div>
+</div></section>
+
+<section class="nm"><div class="wrap">
+  <figure class="altar"><img src="img/fayum-girl.jpg" alt="The painted face of a girl from Roman Egypt, looking straight out" loading="lazy"><figcaption>Portrait of a girl, Roman Egypt, c. AD 25–37. Cleveland Museum of Art</figcaption></figure>
+  <div class="nmi">
+  <p class="ask">Type the name of someone you love.</p>
+  <input id="nm" maxlength="40" autocomplete="off" spellcheck="false" placeholder="A name" aria-label="The name of someone you love">
+  <div class="chips split" id="nmt" aria-live="polite"></div>
+  <p class="count" id="nmc"></p>
+  <p class="gilt" id="nmg">I have called thee by thy name; thou art mine.</p><p class="cite" id="nmcite">Isaiah 43:1</p>
+  <p class="small">Nothing you type leaves this page.</p>
+  </div>
+</div></section>
+
+<section class="mos" data-img="img/ascent.jpg" data-f="24,26" data-cam0="50,86" data-cam="26,27" data-z="1.1,1.9" data-out="1"><div class="stage">
+  <canvas aria-label="Bosch's Ascent of the Blessed: souls carried upward by angels toward a tunnel of light, rising out of coloured tiles until the light fills the screen"></canvas>
+  <div class="scrim"></div><div class="gs"></div>
+  <div class="cap">
+    <p>Bosch painted the blessed led toward the light, each by an angel.</p>
+    <p class="gilt">What is man, that thou art mindful of him?<small>Psalm 8:4</small></p>
+  </div>
+</div></section>
+
+<section class="last"><div class="wrap">
+  <p class="big">The duty of divine consideration</p>
+  <div class="stmt">
+    <p class="lbl">The statement</p>
+    <p class="one">Those who build AI, and those who govern it, should never decide matters of human life without considering that human beings may be made in the image of God.</p>
+  </div>
+  <p class="m">We ask the people building and governing AI to answer one question in public: are human beings made in the image of God, and if they might be, what does that change about what you build?</p>
+  <p class="m">Some of them have decided the answer is no. That is their right. Acting for everyone without saying so is not.</p>
+  <p class="ein"><span>Albert Einstein · Caltech, 1931</span>“Concern for man himself and his fate must always form the chief interest of all technical endeavors.”</p>
+  <div class="would"><p class="lbl">What considering would look like</p><ol>
+    <li>Say in public what you take a human being to be, and to be for.</li>
+    <li>Do not build systems that rank a person’s worth by what they produce.</li>
+    <li>Keep people, not systems, beside us at birth, in sickness, in judgment and at death.</li>
+    <li>Ask religious communities before you decide, as communities, not as “stakeholders”.</li>
+  </ol></div>
+  <div class="pre">
+    <p><b>Is this against AI?</b> No. It asks the people building it to consider the oldest account of what a person is before machines make decisions about people.</p>
+    <p><b>Is this a religious test?</b> No. It does not ask anyone to believe it. It asks whether they have considered it.</p>
+    <p><b>Wasn’t God left out of the Universal Declaration on purpose?</b> Yes, so that people of every faith and none could sign it. Writing for UNESCO in 1949, the philosopher Jacques Maritain put the bargain plainly: “we agree about the rights, but on condition that no one asks us why.” A declaration can leave the why to each of us. A system that acts on our behalf cannot.</p>
+    <p><b>Do I have to be religious to agree?</b> No. You only have to think the question deserves an answer.</p>
+  </div>
+  <div class="letter">
+    <p class="lbl">Write to your representative</p>
+    <p class="m2">A letter in your own words counts for far more than a form letter. Fill this in, read it, change it, send it. Then take the question to your church, synagogue or mosque, and ask its leaders to put it to the companies.</p>
+    <div class="fields">
+      <label class="wide">Where you live<select id="lco">
+        <option value="us">United States</option><option value="uk">United Kingdom</option><option value="ca">Canada</option><option value="au">Australia</option><option value="ie">Ireland</option><option value="eu">Another EU country</option><option value="xx">Somewhere else</option>
+      </select></label>
+      <label>I am a<input id="lw" placeholder="parent, nurse, engineer…" maxlength="60"></label>
+      <label>in<input id="lp" placeholder="town or city" maxlength="60"></label>
+      <label class="wide">It matters to me because<input id="ly" placeholder="one sentence, your own reason" maxlength="240"></label>
+    </div>
+    <pre id="lt" class="draft"></pre>
+    <div class="btns"><button id="lc" type="button">Copy the letter</button><span id="lk"></span></div>
+    <p class="small2">Nothing you type leaves this page.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Michelangelo, <i>The Separation of Light from Darkness</i> and <i>The Creation of Adam</i>, c. 1512, Sistine Chapel; Rembrandt van Rijn, <i>The Return of the Prodigal Son</i>, c. 1668, Hermitage Museum; Hieronymus Bosch, <i>Ascent of the Blessed</i>, c. 1505–1515, Gallerie dell'Accademia, Venice; Pieter Bruegel the Elder, <i>The Tower of Babel</i>, 1563, Kunsthistorisches Museum, Vienna. All public domain, via Wikimedia Commons. Denarius of Tiberius, AD 14–37, and two mummy portraits of men wearing wreaths, Roman Egypt, 2nd century: Art Institute of Chicago, CC0. Funerary portraits of a young girl and of a woman, Roman Egypt: Cleveland Museum of Art, CC0. Antonello da Messina, <i>Christ Crowned with Thorns</i>, c. 1470: The Metropolitan Museum of Art, 32.100.82, public domain (Open Access). The Mishnah in the Sefaria translation; the Qur’an in the Sahih International translation. Scripture from the King James Version. Quoted: Dario Amodei, “Machines of Loving Grace” (darioamodei.com, October 2024); Elon Musk on X (April 2025; the line first appears in his post of August 2014, “Hope we’re not just the biological boot loader for digital superintelligence”); the Declaration of Independence (1776); the Universal Declaration of Human Rights (1948) and UN document A/C.3/243 (Brazil’s proposed amendment); the Charter of Fundamental Rights of the European Union, Article 1; Population Reference Bureau, “How Many People Have Ever Lived on Earth?” (2022 estimate, about 117 billion); Elon Musk in an interview with <i>The Economist</i> (2026), recalling his remark on <i>StarTalk</i> with Neil deGrasse Tyson (2015); Sam Altman at Airbnb’s OpenAir conference (June 2015);  Anthropic, Askell et al., “A General Language Assistant as a Laboratory for Alignment” (arXiv:2112.00861, December 2021); OpenAI, Model Spec (May 2024); Google, AI Principles (February 2025); Jacques Maritain, introduction to UNESCO, <i>Human Rights: Comments and Interpretations</i> (1949); Pew Research Center, “How the Global Religious Landscape Changed From 2010 to 2020” (June 2025); Pope Leo XIV, Magnifica Humanitas, §107 (15 May 2026). On “none”: Anthropic’s constitution for its models (2026) mentions religious traditions and names clergy among those it consulted; it does not say whether people are made by God. Abraham Lincoln, speech at Peoria (16 October 1854); John Locke, <i>Second Treatise of Government</i>, §6 (1690); Friedrich Nietzsche, <i>Twilight of the Idols</i>, “Skirmishes”, §5 (1889); <i>Canterbury v. Spence</i>, 464 F.2d 772 (D.C. Cir. 1972), on informed consent; Albert Einstein, address at Caltech (16 February 1931). Every coloured piece is a real token from OpenAI’s o200k tokenizer, numbered with its real id. The odds are real output from Qwen2.5-1.5B, an open-weights base model, run on CPU for this page in December 2026; each phrase is the model’s greedy continuation of one of its top first tokens. The painting tiles are sampled from the paintings.</div></footer>
+
+<div class="st" id="st">
+  <button type="button" id="stb" aria-expanded="false" aria-controls="stp"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Soundtrack</button>
+  <div class="panel" id="stp" role="region" aria-label="Soundtrack">
+    <ol id="stl"></ol>
+    <div class="sf"><div class="yt" id="yt0"></div><div class="yt" id="yt1"></div></div>
+    <p class="fine">An organ until the window. Silence for the window. Then the dance. Plays through YouTube.</p>
+  </div>
+</div>
+<button type="button" class="cue" id="stc" hidden></button>
+
+<script>
+{
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const cl=x=>Math.max(0,Math.min(1,x)),ez=t=>t<.5?2*t*t:1-((-2*t+2)**2)/2,seg=(p,a,b)=>cl((p-a)/(b-a)),lerp=(a,b,t)=>a+(b-a)*t;
+const TOKMAP={"(15":[["(",350],["15",1055]],"(16":[["(",350],["16",1125]],"(1690);":[["(",350],["169",20335],["0",15],[");",2245]],"(1776);":[["(",350],["177",19227],["6",21],[");",2245]],"(1889);":[["(",350],["188",13096],["9",24],[");",2245]],"(1948)":[["(",350],["194",8034],["8",23],[")",8]],"(1949);":[["(",350],["194",8034],["9",24],[");",2245]],"(2015);":[["(",350],["201",667],["5",20],[");",2245]],"(2022":[["(",350],["202",1323],["2",17]],"(2026)":[["(",350],["202",1323],["6",21],[")",8]],"(2026),":[["(",350],["202",1323],["6",21],["),",936]],"(April":[["(",350],["April",30102]],"(Brazil’s":[["(",350],["Brazil",118337],["’s",802]],"(D.C.":[["(",350],["D",35],[".C",2010],[".",13]],"(February":[["(",350],["February",35728]],"(June":[["(",350],["June",30856]],"(May":[["(",350],["May",13561]],"(Open":[["(",350],["Open",6447]],"(arXiv:2112.00861,":[["(",350],["ar",277],["X",55],["iv",349],[":",25],["211",20350],["2",17],[".",13],["008",20145],["61",8954],[",",11]],"(c.":[["(",350],["c",66],[".",13]],"(darioamodei.com,":[["(",350],["d",67],["ario",3544],["am",313],["ode",676],["i",72],[".com",1136],[",",11]],",":1366,"0.05208":[["0",15],[".",13],["052",43083],["08",3062]],"0.39":[["0",15],[".",13],["39",3255]],"0.46":[["0",15],[".",13],["46",4217]],"0.61":[["0",15],[".",13],["61",8954]],"1":16,"1,920":[["1",16],[",",11],["920",32936]],"1.":[["1",16],[".",13]],"1.7":[["1",16],[".",13],["7",22]],"100":1353,"11,263":[["11",994],[",",11],["263",28557]],"117":15607,"11:4":[["11",994],[":",25],["4",19]],"12:16":[["12",899],[":",25],["16",1125]],"12:17":[["12",899],[":",25],["17",1422]],"1470.":[["147",18902],["0",15],[".",13]],"1470:":[["147",18902],["0",15],[":",25]],"14–37,":[["14",1265],["–",1585],["37",2991],[",",11]],"15":1055,"1505–1515,":[["150",5215],["5",20],["–",1585],["151",17395],["5",20],[",",11]],"1512,":[["151",17395],["2",17],[",",11]],"1563":[["156",18369],["3",18]],"1563,":[["156",18369],["3",18],[",",11]],"16":1125,"1668,":[["166",19341],["8",23],[",",11]],"1690":[["169",20335],["0",15]],"1776":[["177",19227],["6",21]],"17:70":[["17",1422],[":",25],["70",2789]],"1854":[["185",14741],["4",19]],"1854);":[["185",14741],["4",19],[");",2245]],"1889":[["188",13096],["9",24]],"1931":[["193",9244],["1",16]],"1931).":[["193",9244],["1",16],[").",741]],"1948":[["194",8034],["8",23]],"1949,":[["194",8034],["9",24],[",",11]],"1972),":[["197",5695],["2",17],["),",936]],"19:5":[["19",858],[":",25],["5",20]],"1:27":[["1",16],[":",25],["27",2092]],"1;":[["1",16],[";",26]],"2,817,":[["2",17],[",",11],["817",48437],[",",11]],"2007:":[["200",1179],["7",22],[":",25]],"2010":[["201",667],["0",15]],"2014,":[["201",667],["4",19],[",",11]],"2015":[["201",667],["5",20]],"2015);":[["201",667],["5",20],[");",2245]],"2020”":[["202",1323],["0",15],["”",693]],"2021":[["202",1323],["1",16]],"2021);":[["202",1323],["1",16],[");",2245]],"2024":[["202",1323],["4",19]],"2024);":[["202",1323],["4",19],[");",2245]],"2024:":[["202",1323],["4",19],[":",25]],"2025":[["202",1323],["5",20]],"2025);":[["202",1323],["5",20],[");",2245]],"2025;":[["202",1323],["5",20],[";",26]],"2026":[["202",1323],["6",21]],"2026).":[["202",1323],["6",21],[").",741]],"2026.":[["202",1323],["6",21],[".",13]],"2026;":[["202",1323],["6",21],[";",26]],"21:4":[["21",2040],[":",25],["4",19]],"25–37)":[["25",1161],["–",1585],["37",2991],[")",8]],"25–37.":[["25",1161],["–",1585],["37",2991],[".",13]],"2nd":[["2",17],["nd",301]],"32.100.82,":[["32",1398],[".",13],["100",1353],[".",13],["82",10116],[",",11]],"43:1":[["43",5320],[":",25],["1",16]],"464":39030,"4:5":[["4",19],[":",25],["5",20]],"5.6":[["5",20],[".",13],["6",21]],"62.5":[["62",8947],[".",13],["5",20]],"72":8540,"772":44486,"7th":[["7",22],["th",404]],"8:4":[["8",23],[":",25],["4",19]],"A":355,"A/C.3/243":[["A",355],["/C",18828],[".",13],["3",18],["/",14],["243",25150]],"AD":13247,"AI":20837,"AI,":[["AI",20837],[",",11]],"AI?":[["AI",20837],["?",30]],"Abraham":52798,"Access).":[["Access",12993],[").",741]],"Acting":123720,"Adam":25552,"Adam,":[["Adam",25552],[",",11]],"Adam”":[["Adam",25552],["”",693]],"After":6311,"Airbnb’s":[["Airbnb",77970],["’s",802]],"Albert":40833,"Alignment,":[["Alignment",59696],[",",11]],"Alignment”":[["Alignment",59696],["”",693]],"All":2545,"Almost":53304,"Altman":[["Alt",26421],["man",2309]],"Altman,":[["Alt",26421],["man",2309],[",",11]],"Amodei":[["Am",4820],["ode",676],["i",72]],"Amodei,":[["Am",4820],["ode",676],["i",72],[",",11]],"And":1958,"Another":20064,"Anthropic":[["Anth",29683],["ropic",71571]],"Anthropic,":[["Anth",29683],["ropic",71571],[",",11]],"Anthropic’s":[["Anth",29683],["ropic",71571],["’s",802]],"Antonello":[["Anton",24263],["ello",6053]],"April":7655,"Art":5431,"Art,":[["Art",5431],[",",11]],"Article":21328,"Ascent":[["As",1877],["cent",1939]],"Ask":23600,"Asked":71870,"Askell":[["Ask",23600],["ell",596]],"Assist":51082,"Assistant":30207,"At":3604,"August":7940,"Australia":11930,"Babel":165526,"Benefit":98624,"Bible":19732,"Blessed":129104,"Bold":83138,"Bosch":67577,"Bosch,":[["Bosch",67577],[",",11]],"Brazil":24868,"Bruegel":[["Br",2866],["ue",466],["gel",9457]],"Bureau,":[["Bureau",32921],[",",11]],"But":3072,"CC0.":[["CC",21547],["0",15],[".",13]],"CPU":28391,"Caesar":94978,"Caesar’s":[["Caesar",94978],["’s",802]],"Caesar’s,":[["Caesar",94978],["’s",802],[",",11]],"Caesar’s.":[["Caesar",94978],["’s",802],[".",13]],"Caltech":[["Cal",4453],["tech",16710]],"Caltech,":[["Cal",4453],["tech",16710],[",",11]],"Canada":10351,"Canterbury":136301,"Cathedral,":[["Cathedral",73752],[",",11]],"Center,":[["Center",7249],[",",11]],"Changed":101980,"Chapel;":[["Chapel",73535],[";",26]],"Charter":61974,"Chicago,":[["Chicago",16864],[",",11]],"Christ":4380,"Christ,":[["Christ",4380],[",",11]],"Christian":12607,"Cir.":[["Cir",39325],[".",13]],"Cleveland":44634,"Collaborative":150907,"Cologne":143930,"Comments":17461,"Commons.":[["Commons",45792],[".",13]],"Copy":25930,"Creation":62645,"Creator":58173,"Crowned":[["Crown",51328],["ed",295]],"Dario":[["D",415],["ario",3544]],"Darkness":123348,"December":9207,"Declaration":78572,"Denarius":[["Den",9622],["arius",44709]],"Do":3756,"Document":18594,"EU":13204,"Each":11555,"Earth?”":[["Earth",16464],["?”",14181]],"Economist":153266,"Egypt,":[["Egypt",25047],[",",11]],"Egypt:":[["Egypt",25047],[":",25]],"Einstein":83400,"Einstein,":[["Einstein",83400],[",",11]],"Elder,":[["Elder",78184],[",",11]],"Elon":121711,"European":11836,"Europe’s":[["Europe",6267],["’s",802]],"Ever":25621,"Every":9312,"Everyone":29995,"F.2d":[["F",454],[".",13],["2",17],["d",67]],"February":10206,"Fill":32680,"For":2214,"Friedrich":91664,"From":7217,"Fundamental":122774,"Funerary":[["Fun",18628],["er",259],["ary",815]],"Gallerie":[["G",499],["aller",11605],["ie",396]],"General":5694,"Genesis":64726,"Genesis:":[["Genesis",64726],[":",25]],"Gerhard":[["Ger",14233],["hard",31916]],"Global":11459,"God":4809,"God,":[["God",4809],[",",11]],"God.":[["God",4809],[".",13]],"God:":[["God",4809],[":",25]],"God:0.05208":[["God",4809],[":",25],["0",15],[".",13],["052",43083],["08",3062]],"God’s":[["God",4809],["’s",802]],"God’s.":[["God",4809],["’s",802],[".",13]],"God’s.”":[["God",4809],["’s",802],[".”",2517]],"God”":[["God",4809],["”",693]],"God”.":[["God",4809],["”.",7810]],"Google":5800,"Google,":[["Google",5800],[",",11]],"Government":15682,"Grace”":[["Grace",42580],["”",693]],"Grace”,":[["Grace",42580],["”,",5305]],"Have":14465,"Hermitage":[["Herm",39779],["itage",22507]],"Hieronymus":[["Hier",15923],["onym",11105],["us",385]],"His":7792,"How":3253,"Human":16296,"Humanitas,":[["Human",16296],["itas",11113],[",",11]],"I":357,"Idols":[["Id",8210],["ols",12048]],"If":1843,"In":730,"Independence":71273,"Institute":14544,"International":8688,"Interpretations":[["Interpret",100323],["ations",929]],"Ireland":23816,"Is":2763,"Isaiah":106613,"It":1225,"Jacques":73696,"James":12689,"John":5928,"June":7843,"Keep":16835,"King":8768,"Kingdom":20431,"Kunsthistorisches":[["Kunst",40704],["histor",65609],["isches",43130]],"Laboratory":49934,"Labradors:":[["Labr",110316],["adors",58784],[":",25]],"Landscape":90121,"Language":20333,"Leo":46926,"Let":9024,"Light":12936,"Lincoln":34999,"Lincoln,":[["Lincoln",34999],[",",11]],"Lived":[["L",451],["ived",3276]],"Locke,":[["Locke",168457],[",",11]],"Loving":141579,"Magnifica":[["Magn",44259],["ifica",28448]],"Many":11048,"Maritain":[["Mar",3145],["it",278],["ain",524]],"Maritain,":[["Mar",3145],["it",278],["ain",524],[",",11]],"Mark":5070,"May":4273,"Messina,":[["Mess",22393],["ina",1522],[",",11]],"Metropolitan":68606,"Michelangelo":[["Michel",27596],["angelo",114581]],"Michelangelo,":[["Michel",27596],["angelo",114581],[",",11]],"Mishnah":[["Mish",147276],["nah",17762]],"Mishnah,":[["Mish",147276],["nah",17762],[",",11]],"Model":8186,"Models":50258,"Museum":17982,"Museum,":[["Museum",17982],[",",11]],"Museum;":[["Museum",17982],[";",26]],"Musk":61737,"Musk,":[["Musk",61737],[",",11]],"Neil":58186,"Nietzsche,":[["Nietzsche",159175],[",",11]],"No":3004,"No.":[["No",3004],[".",13]],"Not":4037,"Nothing":23207,"October":8750,"On":2160,"OpenAI":[["Open",7788],["AI",17527]],"OpenAI,":[["Open",7788],["AI",17527],[",",11]],"OpenAI.":[["Open",7788],["AI",17527],[".",13]],"OpenAI’s":[["Open",7788],["AI",17527],["’s",802]],"OpenAir":[["Open",7788],["Air",22135]],"People":12598,"Peoria":[["Pe",6173],["oria",6112]],"Peoria,":[["Pe",6173],["oria",6112],[",",11]],"Pew":130113,"Pieter":190590,"Pope":54415,"Population":75827,"Portrait":92850,"Principles":92312,"Principles,":[["Principles",92312],[",",11]],"Prodigal":[["Pro",1258],["dig",33529],["al",280]],"Psalm":104572,"Quoted:":[["Qu",3106],["oted",23990],[":",25]],"Qur’an":[["Qur",115017],["’an",33653]],"Qwen2.5-1.5B,":[["Q",1486],["wen",11027],["2",17],[".",13],["5",20],["-",12],["1",16],[".",13],["5",20],["B",33],[",",11]],"Real":8702,"Reference":30716,"Reflect":58389,"Religious":103164,"Rembrandt":[["Rem",6890],["brandt",173692]],"Rembrandt’s":[["Rem",6890],["brandt",173692],["’s",802]],"Research":11086,"Responsible":101250,"Return":6318,"Revelation":130196,"Richter’s":[["Richter",127228],["’s",802]],"Rights":19799,"Rights,":[["Rights",19799],[",",11]],"Rights:":[["Rights",19799],[":",25]],"Rights”":[["Rights",19799],["”",693]],"Rijn,":[["Rijn",180839],[",",11]],"Roman":18753,"Sahih":[["Sah",50610],["ih",2431]],"Sam":8726,"Sanhedrin":[["San",6610],["hed",1736],["rin",23910]],"Say":33667,"Scripture":76230,"Second":16652,"Sefaria":[["S",336],["ef",1079],["aria",6477]],"Separation":172201,"Sistine":[["Sist",86447],["ine",514]],"So":2632,"Some":6083,"Somewhere":185038,"Son":11247,"Son,":[["Son",11247],[",",11]],"Spec":19665,"Spec,":[["Spec",19665],[",",11]],"Spence":[["Sp",2856],["ence",1082]],"StarTalk":[["Star",11307],["Talk",37992]],"States":6737,"That":4569,"The":623,"Then":7801,"There":3274,"Thorns":[["Th",748],["orns",101910]],"Those":21079,"Tiberius":[["T",353],["iber",9078],["ius",15740]],"Tiberius,":[["T",353],["iber",9078],["ius",15740],[",",11]],"To":2514,"Today":13228,"Tokens":124325,"Tower":37994,"Treatise":[["Treat",25189],["ise",1096]],"Treatise,":[["Treat",25189],["ise",1096],[",",11]],"Twilight":97123,"Type":7003,"Tyson":137556,"UN":9014,"UNESCO":73829,"UNESCO,":[["UNESCO",73829],[",",11]],"Union,":[["Union",14746],[",",11]],"United":5553,"Universal":35500,"Venice;":[["Venice",73472],[";",26]],"Version.":[["Version",10004],[".",13]],"Vienna.":[["Vienna",70502],[".",13]],"Wasn’t":[["Was",14512],["n",77],["’t",1573]],"We":1416,"What":4614,"Where":16349,"Who":15179,"Wikimedia":117680,"Write":16465,"Writing":27562,"X":2127,"X,":[["X",2127],[",",11]],"XIV":102623,"XIV,":[["XIV",102623],[",",11]],"Yes,":[["Yes",11377],[",",11]],"You":1608,"a":261,"about":1078,"account":3527,"act":1330,"acts":24615,"address":3772,"adopted.":[["adopted",29886],[".",13]],"against":4372,"agency":15496,"agent":11793,"agree":10758,"agree?":[["agree",10758],["?",30]],"ahead":12207,"al.,":[["al",434],[".,",4213]],"align":9538,"all":722,"always":3324,"am":939,"amendment);":[["amendment",61093],[");",2245]],"among":6200,"an":448,"and":326,"angel.":[["angel",45562],[".",13]],"animal":13983,"another":3613,"another.”":[["another",3613],[".”",2517]],"answer":6052,"answer.":[["answer",6052],[".",13]],"answerable":[["answer",6052],["able",562]],"any":1062,"anyone":7545,"appears":14518,"are":553,"are?":[["are",553],["?",30]],"art":1957,"as":472,"ask":3810,"asks":31064,"at":540,"autonomy":102428,"away":4194,"back":1602,"bargain":70494,"base":3611,"be":413,"be,":[["be",413],[",",11]],"bear":16387,"because":2236,"before":2254,"beginning":10526,"begins":18015,"behalf":27581,"behalf.":[["behalf",27581],[".",13]],"being":2447,"beings":42607,"believe":6423,"believe,":[["believe",6423],[",",11]],"belongs":33063,"below;":[["below",4895],[";",26]],"beside":49662,"best":1636,"billion":12842,"billion);":[["billion",12842],[");",2245]],"biological":36598,"birth,":[["birth",9596],[",",11]],"blessed":40969,"body":3641,"boot":17180,"bootloader":[["boot",17180],["loader",14120]],"bore":62284,"build":3024,"build?":[["build",3024],["?",30]],"building":6282,"but":889,"by":656,"c.":[["c",274],[".",13]],"called":4358,"came":5831,"can":665,"cannot.":[["cannot",6284],[".",13]],"can’t.":[["can",665],["’t",1573],[".",13]],"carries.":[["carries",39046],[".",13]],"cathedral’s":[["cathedral",119462],["’s",802]],"centre":13268,"century":14015,"century:":[["century",14015],[":",25]],"certain":4454,"certainly":9567,"chance.":[["chance",8058],[".",13]],"change":3343,"chief":20915,"children":3953,"church,":[["church",11967],[",",11]],"claim":6445,"clear":5364,"clergy":147028,"coin":22179,"coins":28969,"coloured":82318,"colours,":[["colours",31764],[",",11]],"come":3063,"comes":5124,"communities":15061,"communities,":[["communities",15061],[",",11]],"companies":6005,"companies,":[["companies",6005],[",",11]],"companies.":[["companies",6005],[".",13]],"companies.”":[["companies",6005],[".”",2517]],"company":3175,"condition":7060,"conference":15465,"consent":18458,"consent.":[["consent",18458],[".",13]],"consent.”":[["consent",18458],[".”",2517]],"consent;":[["consent",18458],[";",26]],"consider":3331,"consideration":22863,"consideration.":[["consideration",22863],[".",13]],"considered":9474,"considering":17227,"constitution":33582,"consulted;":[["consulted",120273],[";",26]],"consumer":15318,"continuation":74139,"cost":3097,"could":2023,"country":4931,"counts":28991,"covers":17804,"created":5371,"creatures.”":[["creatures",43509],[".”",2517]],"crying,":[["crying",53524],[",",11]],"culture":9674,"da":1033,"darkness":44420,"data":1238,"deGrasse":[["de",334],["Gr",3193],["asse",5788]],"death,":[["death",8027],[",",11]],"death.":[["death",8027],[".",13]],"debate":20880,"decide":13001,"decide,":[["decide",13001],[",",11]],"decided":9805,"deciding":41214,"decisions":14678,"declaration":34068,"deep.":[["deep",8103],[".",13]],"dell'Accademia,":[["dell",18693],["'",6],["Acc",4945],["adem",6317],["ia",535],[",",11]],"depend":9630,"deployment.":[["deployment",39838],[".",13]],"deserves":48130,"determined":16817,"developer":24261,"development":5269,"did":2242,"digital":7058,"dignity":72644,"divine":48376,"do":621,"document":3213,"does":2226,"domain":11819,"domain,":[["domain",11819],[",",11]],"dot":16579,"down,":[["down",1917],[",",11]],"dropped":22664,"duty":23142,"each":2454,"earth":13440,"earth,":[["earth",13440],[",",11]],"earth.":[["earth",13440],[".",13]],"elimination":77324,"else":1203,"end":1268,"endeavors.”":[["endeavors",108831],[".”",2517]],"enough":4951,"equal":12629,"equity":30922,"estimate,":[["estimate",24572],[",",11]],"et":859,"ever":4862,"every":1753,"everyone":6524,"everyone.":[["everyone",6524],[".",13]],"everything":5519,"eyes;":[["eyes",9623],[";",26]],"face":4950,"fair":9510,"faith":13963,"faith,":[["faith",13963],[",",11]],"far":4150,"fate":46289,"father":11609,"feedback":14058,"feet.”":[["feet",11059],[".”",2517]],"few":3120,"few.”":[["few",3120],[".”",2517]],"first":1577,"for":395,"for,":[["for",395],[",",11]],"for.":[["for",395],[".",13]],"form":1625,"form,":[["form",1625],[",",11]],"founding":56066,"free":2240,"from":591,"from.":[["from",591],[".",13]],"full":3149,"generator.":[["generator",23989],[".",13]],"get":717,"girl":8881,"girl,":[["girl",8881],[",",11]],"given.":[["given",4335],[".",13]],"gives":8967,"glass":11022,"glass,":[["glass",11022],[",",11]],"glass.":[["glass",11022],[".",13]],"glazed":124074,"glimmer":[["gl",2000],["immer",15902]],"glorify":[["glor",70954],["ify",1985]],"gods.":[["gods",52901],[".",13]],"good":1899,"govern":4661,"governed”":[["governed",50860],["”",693]],"governing":17931,"great":2212,"greedy":107110,"half":6375,"happiness":30664,"happy":7150,"harmless":93637,"harmony":39136,"has":853,"haunted":98198,"have":679,"he":501,"heard":10542,"hearers":[["hear",9598],["ers",409]],"heaven":30696,"helpful":10297,"helpful,":[["helpful",10297],[",",11]],"him,":[["him",2395],[",",11]],"him?":[["him",2395],["?",30]],"himself":11166,"his":1232,"honest":13734,"honest,":[["honest",13734],[",",11]],"honoured":147707,"how":1495,"human":5396,"humanity":41006,"humanity.":[["humanity",41006],[".",13]],"hundreds":17839,"id.":[["id",1211],[".",13]],"identified":17800,"if":538,"image":3621,"image,":[["image",3621],[",",11]],"image.":[["image",3621],[".",13]],"in":306,"in,":[["in",306],[",",11]],"including":3463,"increasingly":25094,"infinitely":155483,"informed":21254,"innovation.":[["innovation",21879],[".",13]],"interest":3425,"interview":12459,"into":1511,"introduction":22575,"investors,":[["investors",20601],[",",11]],"inviolable”":[["inv",1827],["iol",77704],["able",562],["”",693]],"invisible":49667,"is":382,"is,":[["is",382],[",",11]],"it":480,"it,":[["it",480],[",",11]],"it.":[["it",480],[".",13]],"its":1617,"judgment":34571,"just":1327,"keeps":18295,"kept":13185,"kind":3675,"kings":76070,"knew":11199,"labs’":[["labs",73786],["’",438]],"lab’s":[["lab",9887],["’s",802]],"language":6439,"languages.":[["languages",22772],[".",13]],"large":4410,"law":3954,"law,":[["law",3954],[",",11]],"lead":4124,"leaders":13998,"learn":4484,"leave":7668,"leaves":15657,"led":8920,"left":3561,"letter":10263,"letter.":[["letter",10263],[".",13]],"life":2615,"life:1.7,happiness:0.61,self-actualization:0.46,love:0.39,to":[["life",2615],[":",25],["1",16],[".",13],["7",22],[",h",42751],["appiness",117779],[":",25],["0",15],[".",13],["61",8954],[",self",54040],["-",12],["actual",19106],["ization",2860],[":",25],["0",15],[".",13],["46",4217],[",l",45198],["ove",1048],[":",25],["0",15],[".",13],["39",3255],[",to",120553]],"light,":[["light",4207],[",",11]],"light.":[["light",4207],[".",13]],"light:":[["light",4207],[":",25]],"like":1299,"likeliest":[["lik",4130],["eli",6039],["est",376]],"likely":6960,"likely,":[["likely",6960],[",",11]],"likeness":172165,"likeness.":[["likeness",172165],[".",13]],"line":2543,"live":4561,"lived:":[["lived",18755],[":",25]],"lives":8354,"loader":30470,"look":1631,"love":3047,"love.":[["love",3047],[".",13]],"machine":7342,"machines":14656,"made":2452,"make":1520,"maker”":[["maker",33348],["”",693]],"man":873,"man!”":[["man",873],["!”",19279]],"man,":[["man",873],[",",11]],"many":1991,"matters":19854,"may":1340,"me":668,"mean":4774,"meaning":10915,"meantime,":[["meantime",56724],[",",11]],"men":1966,"mentions":66396,"might":3572,"millennia”":[["mill",3215],["ennia",138056],["”",693]],"million":5749,"mind":4246,"mindful":80038,"mine.":[["mine",13336],[".",13]],"model":2359,"model,":[["model",2359],[",",11]],"models":7015,"model’s":[["model",2359],["’s",802]],"months":5503,"moral":23278,"morality":101511,"more":945,"mosque,":[["mosque",134839],[",",11]],"most":1645,"mummy":194661,"must":2804,"name":1308,"name;":[["name",1308],[";",26]],"names":8747,"name”":[["name",1308],["”",693]],"nature":7867,"nature:62.5,not":[["nature",7867],[":",25],["62",8947],[".",13],["5",20],[",",11],["not",2878]],"neither":26349,"never":3779,"new":620,"next.":[["next",2613],[".",13]],"no":860,"no.":[["no",860],[".",13]],"none":12698,"none.":[["none",12698],[".",13]],"nor":11777,"not":625,"not.":[["not",625],[".",13]],"nothing.":[["nothing",6939],[".",13]],"number":2086,"numbered":93194,"o200k":[["o",293],["200",1179],["k",74]],"objectives":30042,"odds":28374,"of":328,"old":2890,"oldest":34331,"omnipotent,":[["omn",58007],["ipot",127252],["ent",299],[",",11]],"on":402,"once":4730,"one":1001,"one’s":[["one",1001],["’s",802]],"only":1606,"open-weights":[["open",2494],["-",12],["weights",29630]],"or":503,"other.":[["other",1273],[".",13]],"other’s":[["other",1273],["’s",802]],"our":1039,"out":842,"out.":[["out",842],[".",13]],"out:":[["out",842],[":",25]],"output":4733,"own":2316,"page":3011,"page.":[["page",3011],[".",13]],"pain.":[["pain",7432],[".",13]],"painted":33842,"painting":21352,"paintings.":[["paintings",43686],[".",13]],"people":1665,"people,":[["people",1665],[",",11]],"people.":[["people",1665],[".",13]],"person":1647,"person’s":[["person",1647],["’s",802]],"pet":5716,"philosopher":114601,"phrase":27179,"piece":9047,"pieces":12762,"place":2475,"placed":12989,"plainly:":[["plainly",131160],[":",25]],"policy":7562,"portraits":78722,"post":1926,"preference":35627,"pretty":7264,"principles":23477,"private":1249,"probably,":[["probably",7038],[",",11]],"produce.":[["produce",10635],[".",13]],"producing.":[["producing",24168],[".",13]],"product":1888,"product;":[["product",1888],[";",26]],"progress.":[["progress",7408],[".",13]],"promise":18070,"promise.":[["promise",18070],[".",13]],"proposed":17994,"protects":52652,"public":751,"public:":[["public",751],[":",25]],"published":7269,"pulls":63714,"purpose":9676,"purpose,":[["purpose",9676],[",",11]],"purpose?":[["purpose",9676],["?",30]],"put":3006,"puts":19237,"question":4928,"random":7526,"random.":[["random",7526],[".",13]],"rank":10302,"rating":13632,"read":1729,"reads":31523,"real":1374,"reasonable":19599,"recalling":183768,"records":11722,"red":3592,"refusing":93492,"reign":55118,"relation":18075,"religious":20159,"remark":20930,"representative":26958,"reward":16563,"right":1849,"right.":[["right",1849],[".",13]],"rights,":[["rights",6393],[",",11]],"rights.":[["rights",6393],[".",13]],"rights”":[["rights",6393],["”",693]],"rises":67628,"root":6577,"rose":23103,"run":2461,"runs":13719,"safe":7703,"said":2059,"said,":[["said",2059],[",",11]],"same":2684,"sampled":84838,"say":2891,"saying":10326,"scourges":[["scour",180315],["ges",4431]],"screen":6188,"seal":30803,"seal,":[["seal",30803],[",",11]],"self-actualization":[["self",1051],["-",12],["actual",19106],["ization",2860]],"send":4952,"sentence":21872,"several":4919,"shall":8712,"share":5143,"should":1757,"shows":7398,"sickness,":[["sickness",85016],[",",11]],"sign":2232,"signal":12884,"significant.":[["significant",6933],[".",13]],"similar":6771,"sits":38174,"slave":42677,"so":813,"someone":5693,"someone’s":[["someone",5693],["’s",802]],"son":2391,"sorrow,":[["sorrow",96003],[",",11]],"sort":4506,"speech":18926,"spell":29176,"splits":76848,"squares":57269,"stamped":90766,"stamps":77190,"statement":9710,"stop":5666,"struck":35103,"superintelligence”":[["super",2539],["int",491],["elligence",33465],["”",693]],"superintelligence”);":[["super",2539],["int",491],["elligence",33465],["”",693],[");",2245]],"superintelligent":[["super",2539],["int",491],["elligent",77326]],"superscription?”":[["supers",79730],["cription",2087],["?”",14181]],"synagogue":196627,"system":2420,"systems":7511,"systems,":[["systems",7511],[",",11]],"take":2304,"takes":6948,"taking":6167,"teaches":45459,"tears":37095,"technical":11814,"test?":[["test",1746],["?",30]],"text":2201,"than":1572,"that":484,"that,":[["that",484],[",",11]],"the":290,"thee":54979,"their":1043,"theirs,":[["theirs",84249],[",",11]],"them":1373,"them.":[["them",1373],[".",13]],"there":1354,"these,":[["these",1879],[",",11]],"they":1023,"things":3283,"think":2411,"this":495,"those":2617,"thou":65865,"three":3407,"through":1819,"thy":35115,"tiles":33001,"to":316,"token":6602,"token.":[["token",6602],[".",13]],"tokenizer,":[["tokenizer",99665],[",",11]],"tokens.":[["tokens",20290],[".",13]],"top":2344,"toward":15256,"traditionally":61191,"traditions":41371,"trained":22203,"translation.":[["translation",24005],[".",13]],"translation;":[["translation",24005],[";",26]],"tribute":53699,"turn":3716,"two":1920,"type":1490,"unalienable":[["un",537],["alien",80382],["able",562]],"under":1641,"understood":26681,"unto":47329,"up":869,"upon":7557,"us":765,"us.":[["us",765],[".",13]],"user":1825,"user.":[["user",1825],[".",13]],"user”.":[["user",1825],["”.",7810]],"v.":[["v",323],[".",13]],"value":1432,"value,":[["value",1432],[",",11]],"values":4824,"values,":[["values",4824],[",",11]],"values”":[["values",4824],["”",693]],"van":1164,"version":3926,"versions":17980,"via":4493,"void;":[["void",1010],[";",26]],"was":673,"wasted":65202,"we":581,"wearing":19633,"weighs":83539,"well":1775,"wellbeing":63923,"we’re":[["we",581],["’re",3462]],"what":1412,"where":1919,"whether":5588,"which":1118,"while":2049,"who":1218,"why":4436,"why.”":[["why",4436],[".”",2517]],"will":738,"window":5734,"window,":[["window",5734],[",",11]],"wipe":56500,"wise":30331,"with":483,"without":2935,"woman,":[["woman",8773],[",",11]],"wording":117551,"words":6391,"words.":[["words",6391],[".",13]],"worker":22682,"workmanship":107321,"world":2375,"world.”":[["world",2375],[".”",2517]],"worth":7549,"would":1481,"wreaths,":[["wreath",105028],["s",82],[",",11]],"written":7582,"xAI":[["x",1215],["AI",17527]],"you":481,"young":5612,"your":634,"§107":[["§",23604],["107",13665]],"§5":[["§",23604],["5",20]],"§6":[["§",23604],["6",21]],"·":8464,"“A":[["“",966],["A",32]],"“AI":[["“",966],["AI",17527]],"“Behold":[["“",966],["Be",3238],["hold",7842]],"“But":[["“",966],["But",7943]],"“Caesar’s.”":[["“",966],["Ca",30942],["esar",27583],["’s",802],[".”",2517]],"“Concern":[["“",966],["Concern",133383]],"“Hope":[["“",966],["Hope",54082]],"“How":[["“",966],["How",5299]],"“Human":[["“",966],["Human",48426]],"“Labradors":[["“",966],["L",43],["abr",15846],["adors",58784]],"“Machines":[["“",966],["Machines",181402]],"“No":[["“",966],["No",3160]],"“Render":[["“",966],["Render",8792]],"“Skirmishes”,":[["“",966],["Sk",11898],["irm",2835],["ishes",28664],["”,",5305]],"“We":[["“",966],["We",2167]],"“When":[["“",966],["When",5958]],"“Whose":[["“",966],["Wh",2073],["ose",918]],"“a":[["“",966],["a",64]],"“all":[["“",966],["all",586]],"“born":[["“",966],["born",26918]],"“consent":[["“",966],["cons",9673],["ent",299]],"“created":[["“",966],["created",11644]],"“endowed":[["“",966],["end",419],["owed",44585]],"“human":[["“",966],["human",51527]],"“it":[["“",966],["it",278]],"“let":[["“",966],["let",1347]],"“none”:":[["“",966],["none",12851],["”:",69375]],"“stakeholders”.":[["“",966],["stake",199402],["holders",21994],["”.",7810]],"“the":[["“",966],["the",3086]],"“to":[["“",966],["to",935]],"“we":[["“",966],["we",854]],"…":3762,"…:5.6,the":[["…",3762],[":",25],["5",20],[".",13],["6",21],[",the",84645]]};
+/* glass, not neon: the five colours of Gothic glass (cobalt, ruby, yellow, green, manganese purple) plus amber and sapphire.
+   Blue and red dominate, as they do at Chartres. A token's colour is fixed by its id, so " God" is the same glass everywhere. */
+const PIG=["#1d3f9e","#b3202a","#e3b23c","#2c7a55","#5b2f86","#9a5a1c","#2f6db5"];
+const INK=c=>c==="#e3b23c"?"#16120c":"#fff";
+const GLASS=[0,6,0,3,6,2,0,4,5];
+const RUBRIC=/^(God|God’s|image)$/;
+const HID=t=>{let h=7;for(const ch of t)h=(h*31+ch.codePointAt(0))%199999;return h};
+const PC=id=>PIG[GLASS[id%GLASS.length]];
+const tokOf=w=>{const v=TOKMAP[w];if(v!==undefined)return typeof v==="number"?[[w,v]]:v;
+  const m=w.match(/^([“"‘(]*)(.*?)([.,;:!?”"’)]*)$/),core=m&&m[2]?TOKMAP[m[2]]:undefined;
+  if(core!==undefined){const a=[];if(m[1])a.push([m[1],HID(m[1])]);(typeof core==="number"?[[m[2],core]]:core).forEach(x=>a.push(x));if(m[3])a.push([m[3],HID(m[3])]);return a}
+  return[[w,HID(w)]]};
+const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* gilded lines: one span per word */
+const GL="abcdefghijklmnopqrstuvwxyz0123456789#%&*+=<>/";
+
+/* pieces */
+const cut=w=>tokOf(w).map(x=>x[0]);
+let n=0;
+const chips=(text,start)=>{n=start||0;return text.split(" ").flatMap(w=>tokOf(w).map(([p,id],i,a)=>{const c=PC(id);return`<span class="tok" data-id="${id}" style="--i:${n++};--c:${c};--t:${INK(c)}">${esc(p)}${i===a.length-1?" ":""}</span>`})).join("")};
+const verse=document.getElementById("verse"),gen=document.getElementById("gen"),gimg=gen.querySelector("img");
+verse.innerHTML=chips(verse.textContent);
+
+/* next-piece odds */
+document.querySelectorAll(".nx").forEach(sec=>{
+  const q=sec.querySelector(".q");q.innerHTML=chips(q.dataset.q,3)+'<span class="blank"></span>';q.classList.add("split");
+  const b=sec.querySelector(".bars");
+  b.innerHTML=b.dataset.b.split(",").map((r,i)=>{const[t,v]=r.split(":");return`<div class="bar" style="--i:${i}"><span>${esc(t)}</span><i style="--v:${v}%;--c:${PIG[(i*3+1)%PIG.length]}"></i><b>${+v>=1?(+v).toFixed(+v<10?1:0)+"%":+v>=.1?(+v).toFixed(1)+"%":"1 in "+Math.round(100/+v).toLocaleString("en-US")}</b></div>`}).join("");
+  new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&sec.classList.add("in")),{threshold:.45}).observe(sec);
+});
+
+
+/* tokens everywhere the labs speak */
+const TK=(text,i0=0)=>{let n=i0;return text.split(/\s+/).filter(Boolean).map(w=>`<span class="wd">${tokOf(w).map(([p,id])=>{const c=RUBRIC.test(p)?PIG[1]:PC(id);return`<span class="tk" data-id="${id}" style="--i:${n++};--c:${c};--t:${INK(c)}">${esc(p)}</span>`}).join("")}</span> `).join("")};
+/* scripture lines: cut in place into their real tokens, ids beneath. No scramble, no gold. */
+/* scripture is set whole: only what the machine reads is cut into tokens */
+document.querySelectorAll(".ledger .q").forEach(q=>{const t=q.textContent.trim();q.setAttribute("aria-label",t);q.innerHTML=TK(t);q.classList.add("tq")});
+/* the spec sheet: the values in their real tokens, counted */
+{let tot=0;document.querySelectorAll(".spec .row:not(.hd):not(.tot)").forEach(r=>{const v=r.querySelector(".v"),t=v.textContent.trim();v.setAttribute("aria-label",t);v.innerHTML=TK(t);v.classList.add("ids");const n=v.querySelectorAll(".tk").length;tot+=n;r.querySelector(".n").textContent=n});
+ const nt=document.getElementById("ntot");if(nt)nt.textContent=tot;
+ const dn=document.getElementById("dayn");if(dn)dn.textContent=Math.floor((Date.now()-Date.UTC(2024,8,23))/864e5).toLocaleString("en-US");}
+
+/* the statement: scattered pieces that come together */
+{
+  const one=document.querySelector(".stmt .one"),st=document.querySelector(".stmt");
+  if(one){const t=one.textContent.trim();one.setAttribute("aria-label",t);one.innerHTML=TK(t);one.classList.add("ids");
+    one.querySelectorAll(".tk").forEach(e=>{e.setAttribute("aria-hidden","true");e.style.setProperty("--x",(Math.random()*2-1)*Math.min(innerWidth*.45,520)+"px");e.style.setProperty("--y",(Math.random()*2-1)*Math.min(innerHeight*.5,420)+"px");e.style.setProperty("--r",(Math.random()*240-120|0)+"deg")});
+    const tks=[...one.querySelectorAll(".tk")],N=tks.length;let whole=0,wt=0;
+    const run=()=>{const r=st.getBoundingClientRect(),H=innerHeight;
+      const k=still?1:cl((H*.95-r.top)/(H*.75));
+      tks.forEach((e,i)=>{const d=i/N*.45,t=cl((k-d)/.55),u=1-Math.pow(1-t,3);
+        e.style.transform=u>=1?"none":`translate(calc(var(--x)*${(1-u).toFixed(3)}),calc(var(--y)*${(1-u).toFixed(3)})) rotate(calc(var(--r)*${(1-u).toFixed(3)})) scale(${(1+.6*(1-u)).toFixed(3)})`;e.style.opacity=(.15+.85*u).toFixed(3)});
+      st.classList.toggle("set",k>=1)};
+    addEventListener("scroll",run,{passive:true});addEventListener("resize",run);run()}
+}
+/* [MASK]: the model's guesses */
+{
+  const mq=document.getElementById("mq");
+  if(mq){const G=[["a social being",20.5],["not a machine",4.5],["composed of 60% water",4.4],["the most important thing in the world",4.3],["able to see the world in a …",1.5],["more than just a body",1.1],["like a tree",0.9]];
+    mq.innerHTML=TK("A human being is")+'<span class="tk slot" style="--c:#ede6d6;--t:#141210"><b id="mg">[MASK]</b><i id="mp"></i></span>';
+    const mg=document.getElementById("mg"),mp=document.getElementById("mp");let k=0,tm=null;
+    const io3=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!tm&&!still){tm=setInterval(()=>{const g=G[k++%G.length];mg.textContent=g[0];mp.textContent=g[1]+"%"},720)}else if(!e.isIntersecting&&tm){clearInterval(tm);tm=null}}));io3.observe(mq);
+    if(still){mg.textContent=G[0][0];mp.textContent=G[0][1]+"%"}}
+}
+/* the rose window: glass and lead, glazed with the labs' own words, lit from a centre that reads
+   "made in the image of God". It turns faster as you scroll, the centre goes dark first, then each
+   ring of panes from the centre out, until only the lead tracery is left around an empty centre. */
+{
+  const sec=document.getElementById("rose"),cv=sec&&sec.querySelector("canvas");
+  if(cv){const c=cv.getContext("2d"),c1=sec.querySelector(".c1"),c2=sec.querySelector(".c2");
+    const PET=["helpful","honest","harmless","assist","benefit","humanity","bold","innovation","responsible","progress","aligned","human values"];
+    const LAN=["helpful","honest","harmless","developer","end user","benefit","humanity","reflect well","bold","innovation","responsible","development","deployment","collaborative","progress","aligned","human","values","follow","intent","safe","assist","OpenAI","Google"];
+    const CEN=[["made","in","the"],["image","of","God"]];
+    const B=PIG[0],Rr=PIG[1],Y=PIG[2],G=PIG[3],P=PIG[4],S=PIG[6];
+    const petCol=k=>[Rr,B,Rr,B][k%4], lanCol=k=>[B,S,B,Y,B,P,B,G][k%8];
+    let W,H,dpr,R,vis=false,lastTh=0;
+    const mono=f=>`500 ${f}px "Martian Mono",ui-monospace,monospace`;
+    const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;R=Math.min(W*.46,H*.4)};
+    const r0=.25,r1=.56,r2=.6,r3=.97;
+    const pane=(a0,a1,ri,ro,pointed)=>{c.beginPath();c.arc(0,0,ri*R,a0,a1);
+      if(pointed){const am=(a0+a1)/2,ro2=ro*R,tip=ro2+(a1-a0)*ro2*.55;c.lineTo(Math.cos(a1)*ro2,Math.sin(a1)*ro2);
+        c.quadraticCurveTo(Math.cos(a1)*tip*.99,Math.sin(a1)*tip*.99,Math.cos(am)*tip,Math.sin(am)*tip);
+        c.quadraticCurveTo(Math.cos(a0)*tip*.99,Math.sin(a0)*tip*.99,Math.cos(a0)*ro2,Math.sin(a0)*ro2)}
+      else{c.arc(0,0,ro*R,a1,a0,true)}c.closePath()};
+    const label=(txt,am,rad,fs,ink,maxLen,th)=>{c.save();let a=am,flip=Math.cos(am+th)<0;c.rotate(flip?a+Math.PI:a);c.font=mono(fs);
+      let f=fs;while(c.measureText(txt).width>maxLen&&f>5){f-=.5;c.font=mono(f)}
+      c.fillStyle=ink;c.textAlign="center";c.textBaseline="middle";c.fillText(txt,flip?-rad:rad,0);c.restore()};
+    const lead=Math.max(2,R*.016);
+    const draw=()=>{if(!vis)return;requestAnimationFrame(draw);
+      const r=sec.getBoundingClientRect(),p=cl(-r.top/(sec.offsetHeight-innerHeight));
+      const sm=x=>x*x*(3-2*x),spin=sm(cl((p-.3)/.5));
+      const th=-Math.PI/2+p*.4+spin*Math.PI*2*1.5,vel=Math.abs(th-lastTh);lastTh=th;
+      const lit=cl(p/.12);
+      const dC=1,dP=cl((p-.66)/.1),dL=cl((p-.74)/.12);
+      c.setTransform(dpr,0,0,dpr,0,0);
+      c.fillStyle=`rgba(7,6,5,${still?1:Math.max(.25,1-vel*6)})`;c.fillRect(0,0,W,H);
+      const cx=W/2,cy=H*.46;
+      const light=lit*(1-dP)*.6;
+      if(light>0){const g=c.createRadialGradient(cx,cy,0,cx,cy,R*1.6);g.addColorStop(0,`rgba(255,238,205,${.2*light})`);g.addColorStop(.5,`rgba(255,210,150,${.05*light})`);g.addColorStop(1,"rgba(0,0,0,0)");c.fillStyle=g;c.fillRect(0,0,W,H)}
+      c.translate(cx,cy);c.rotate(th);
+      /* stone ring */
+      c.strokeStyle="rgba(237,230,214,.16)";c.lineWidth=R*.035;c.beginPath();c.arc(0,0,R*1.04,0,6.283);c.stroke();
+      const glass=(dark)=>{const a=lit*(1-dark);return a};
+      /* lancets */
+      for(let k=0;k<24;k++){const a0=k/24*6.283+.012,a1=(k+1)/24*6.283-.012,am=(a0+a1)/2,ga=glass(dL);
+        pane(a0,a1,r2,r3-.06,true);
+        c.globalAlpha=1;c.fillStyle="#0b0a09";c.fill();
+        if(ga>0){c.globalAlpha=ga*.95;c.fillStyle=lanCol(k);c.fill();c.globalAlpha=ga;label(LAN[k],am,(r2+r3-.06)/2*R,R*.045,INK(lanCol(k)),(r3-r2-.1)*R,th)}
+        c.globalAlpha=1;c.strokeStyle=ga>0?"#050404":"rgba(237,230,214,.32)";c.lineWidth=ga>0?lead:1;c.stroke()}
+      /* petals */
+      for(let k=0;k<12;k++){const a0=k/12*6.283+.02,a1=(k+1)/12*6.283-.02,am=(a0+a1)/2,ga=glass(dP);
+        pane(a0,a1,r0,r1,true);
+        c.globalAlpha=1;c.fillStyle="#0b0a09";c.fill();
+        if(ga>0){c.globalAlpha=ga*.95;c.fillStyle=petCol(k);c.fill();c.globalAlpha=ga;label(PET[k],am,(r0+r1)/2*R,R*.06,INK(petCol(k)),(r1-r0-.04)*R,th)}
+        c.globalAlpha=1;c.strokeStyle=ga>0?"#050404":"rgba(237,230,214,.32)";c.lineWidth=ga>0?lead:1;c.stroke()}
+      /* the centre: upright, whatever the window does */
+      c.rotate(-th);
+      c.beginPath();c.arc(0,0,r0*R-lead,0,6.283);c.fillStyle="#0b0a09";c.fill();
+      let fs=R*.058;c.font=mono(fs);{const wid=l=>l.reduce((x,w)=>x+c.measureText(w).width+fs*.8,0)+fs*.25*(l.length-1);const need=Math.max(...CEN.map(wid)),room=r0*R*1.62;if(need>room){fs*=room/need;c.font=mono(fs)}}c.textAlign="center";c.textBaseline="middle";
+      if(0)CEN.forEach((line,li)=>{const ws=line.map(w=>c.measureText(w).width+fs*.8),tot=ws.reduce((x,y)=>x+y,0)+fs*.25*(ws.length-1);let x=-tot/2;
+        line.forEach((w,j)=>{const bw=ws[j],bh=fs*1.7,y=(li-.5)*fs*2.1,col=PC(tokOf(w)[0][1]);x+=bw/2;
+          if(dC<1){c.globalAlpha=lit*(1-dC);c.fillStyle=col;c.fillRect(x-bw/2,y-bh/2,bw,bh);c.fillStyle=INK(col);c.fillText(w,x,y+fs*.05)}
+          if(dC>0){c.globalAlpha=dC*.7;c.strokeStyle="#ede6d6";c.lineWidth=1;c.setLineDash([3,3]);c.strokeRect(x-bw/2,y-bh/2,bw,bh);c.setLineDash([])}
+          x+=bw/2+fs*.25})});
+      c.globalAlpha=1;c.strokeStyle=dC<1?"#050404":"rgba(237,230,214,.32)";c.lineWidth=dC<1?lead:1;c.beginPath();c.arc(0,0,r0*R,0,6.283);c.stroke();
+      c1.classList.toggle("on",p>.06&&p<.3);c2.classList.toggle("on",p>.36&&p<.64)};
+    size();addEventListener("resize",size);
+    new IntersectionObserver(es=>es.forEach(e=>{const was=vis;vis=e.isIntersecting;if(vis&&!was)requestAnimationFrame(draw)}),{rootMargin:"100px"}).observe(sec)}
+}
+/* babel rain: the same words, in many tongues, as pieces */
+{
+  const sec=document.querySelector(".say"),cv=sec&&sec.querySelector(".rain");
+  if(cv&&!still){const c=cv.getContext("2d");
+    const W0=["God","Dios","Dieu","Gott","Бог","神","الله","Deus","Mungu","Isten","Θεός","אלוהים","ईश्वर","Chúa","Tuhan","하나님","Bůh","Jumala","Dia","Duw","Ngai","Olorun","Diyos","Bondye","Atua","Kami","Bog","Gud","Dievs","Zot","In the beginning","En el principio","Au commencement","Im Anfang","В начале","太初","في البدء","Bereshit","soul","alma","âme","Seele","душа","魂","روح","nefesh","man","imago Dei","Let there be light"];
+    let w,h,dpr,drops=[],vis=false,last=0,vy=0,py=scrollY;
+    const size=()=>{dpr=Math.min(1.5,devicePixelRatio||1);w=sec.clientWidth;h=sec.clientHeight;cv.width=w*dpr;cv.height=h*dpr;
+      const n=Math.round(Math.min(90,w*h/16000));drops=[...Array(n)].map(()=>mk(Math.random()*h))};
+    const mk=y=>{const d=.25+Math.random()*.75,t=W0[Math.random()*W0.length|0],col=PIG[Math.random()*PIG.length|0];return{x:Math.random()*w,y:y??-40,d,t,col,ink:INK(col),fs:9+d*13,sp:14+d*46}};
+    const draw=now=>{if(!vis){last=0;return}const dt=last?Math.min(.05,(now-last)/1000):0;last=now;
+      c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,w,h);vy*=.92;
+      for(const q of drops){q.y+=(q.sp+vy*q.d*.6)*dt;if(q.y>h+40)Object.assign(q,mk(-30-Math.random()*60));
+        c.font=`500 ${q.fs}px "Martian Mono", ui-monospace, monospace`;const tw=q.tw||(q.tw=c.measureText(q.t).width),px=q.fs*.42,bw=tw+px*2,bh=q.fs*1.55;
+        c.globalAlpha=.07+q.d*.26;c.fillStyle=q.col;c.beginPath();c.roundRect?c.roundRect(q.x,q.y,bw,bh,q.fs*.3):c.rect(q.x,q.y,bw,bh);c.fill();
+        c.fillStyle=q.ink;c.globalAlpha=.25+q.d*.5;c.textBaseline="middle";c.fillText(q.t,q.x+px,q.y+bh/2)}
+      requestAnimationFrame(draw)};
+    size();addEventListener("resize",size);document.fonts&&document.fonts.ready.then(()=>drops.forEach(q=>q.tw=0));
+    const tw=sec.querySelector(".tower");addEventListener("scroll",()=>{if(tw){const b=sec.getBoundingClientRect();tw.style.transform=`translateY(${(b.top+b.height/2-innerHeight/2)*-.12}px) scale(1.04)`}},{passive:true});
+    addEventListener("scroll",()=>{vy=Math.max(-200,Math.min(400,vy+(scrollY-py)*2));py=scrollY},{passive:true});
+    new IntersectionObserver(es=>es.forEach(e=>{const was=vis;vis=e.isIntersecting;if(vis&&!was)requestAnimationFrame(draw)})).observe(sec);
+  }
+}
+
+/* a name, in pieces */
+const nm=document.getElementById("nm"),nmt=document.getElementById("nmt"),nmc=document.getElementById("nmc"),nmg=document.getElementById("nmg");
+const piece=w=>{const o=[];let i=0,k=0;while(i<w.length){const L=w.length-i<=4?w.length-i:(k++%2?3:4);o.push(w.slice(i,i+L));i+=L}return o};
+let gt;
+nm.addEventListener("input",()=>{
+  const v=nm.value.trim();let i=0;
+  const ps=v?v.split(/\s+/).flatMap(w=>piece(w).map((p,j,a)=>({p,end:j===a.length-1}))):[];
+  nmt.innerHTML=ps.map(({p,end})=>`<span class="tok" style="--i:${i++};--c:${PC(HID(p))};--t:${INK(PC(HID(p)))}">${esc(p)}</span>${end?" ":""}`).join("");
+  nmc.textContent=ps.length?`${ps.length} piece${ps.length>1?"s":""}.`:"";
+  nmg.classList.remove("on");clearTimeout(gt);
+  if(v.replace(/\s/g,"").length>1)gt=setTimeout(()=>nmg.classList.add("on"),900);
+});
+
+/* the mosaic scenes */
+const P=v=>v.split(",").map(x=>+x/100);
+const scenes=[...document.querySelectorAll(".mos")].map(el=>{
+  const d=el.dataset,cv=el.querySelector("canvas"),img=new Image();
+  const f=P(d.f),cam1=d.cam?P(d.cam):f,cam0=d.cam0?P(d.cam0):cam1;
+  const s={el,cv,ctx:cv.getContext("2d"),img,f,cam0,cam1,z:(d.z||"1,1.8").split(",").map(Number),crop:d.crop?P(d.crop):[0,0,1,1],mode:d.mode||"grow",src:d.src?P(d.src):null,out:!!d.out,
+    caps:[...el.querySelectorAll(".cap p")],stage:el.querySelector(".stage"),ready:false,p:0,spark:[]};
+  img.onload=()=>{const iw=img.naturalWidth,ih=img.naturalHeight,c=s.crop;s.sx=c[0]*iw;s.sy=c[1]*ih;s.sw=(c[2]-c[0])*iw;s.sh=(c[3]-c[1])*ih;{const pw=Math.min(480,Math.round(s.sw)),ph=Math.max(1,Math.round(pw*s.sh/s.sw)),oc=document.createElement("canvas");oc.width=pw;oc.height=ph;const o=oc.getContext("2d");o.drawImage(img,s.sx,s.sy,s.sw,s.sh,0,0,pw,ph);s.px=o.getImageData(0,0,pw,ph).data;s.pw=pw;s.ph=ph}s.ready=true;size(s);paint(s,performance.now())};
+  img.src=d.img;
+  for(let i=0;i<54;i++)s.spark.push({a:Math.random()*6.283,r:Math.pow(Math.random(),.7),ph:Math.random()*6.283,sp:.6+Math.random()*1.6,sz:.5+Math.random(),j:Math.random()*2-1});
+  return s;
+});
+function size(s){
+  const dpr=Math.min(1.5,devicePixelRatio||1),w=innerWidth,h=innerHeight;
+  s.cv.width=Math.round(w*dpr);s.cv.height=Math.round(h*dpr);s.dpr=dpr;s.w=w;s.h=h;
+  s.tile=Math.max(16,Math.min(34,Math.round(w/42)));
+  s.cols=Math.ceil(w/s.tile)+1;s.rows=Math.ceil(h/s.tile)+1;
+  s.seed=[];for(let i=0;i<s.cols*s.rows;i++)s.seed.push(Math.random());s.key="";
+}
+function place(s,zoom,c){
+  const base=Math.max(s.w/s.sw,s.h/s.sh)*zoom,dw=s.sw*base,dh=s.sh*base;
+  let x=s.w/2-c[0]*dw,y=s.h/2-c[1]*dh;
+  x=Math.min(0,Math.max(s.w-dw,x));y=Math.min(0,Math.max(s.h-dh,y));
+  return{x,y,dw,dh};
+}
+function sampleColours(s,pl){
+  const oc=document.createElement("canvas");oc.width=s.cols;oc.height=s.rows;const o=oc.getContext("2d");
+  o.drawImage(s.img,s.sx,s.sy,s.sw,s.sh,pl.x/s.tile,pl.y/s.tile,pl.dw/s.tile,pl.dh/s.tile);
+  const d=o.getImageData(0,0,s.cols,s.rows).data,out=[];
+  for(let i=0;i<s.cols*s.rows;i++){let r=d[i*4],g=d[i*4+1],b=d[i*4+2];const m=(r+g+b)/3,k=1.75,lift=s.mode==="source"?1.5:1;r=cl((m+(r-m)*k)*lift/255)*255;g=cl((m+(g-m)*k)*lift/255)*255;b=cl((m+(b-m)*k)*lift/255)*255;out.push(`rgb(${r|0},${g|0},${b|0})`)}
+  return out;
+}
+function colAt(s,u,v){const X=Math.min(s.pw-1,Math.max(0,u*s.pw|0)),Y=Math.min(s.ph-1,Math.max(0,v*s.ph|0)),k=(Y*s.pw+X)*4,d=s.px;let r=d[k],g=d[k+1],b=d[k+2];const m=(r+g+b)/3,K=1.75,L=s.mode==="source"?1.5:1;r=cl((m+(r-m)*K)*L/255)*255;g=cl((m+(g-m)*K)*L/255)*255;b=cl((m+(b-m)*K)*L/255)*255;return`rgb(${r|0},${g|0},${b|0})`}
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function paint(s,now){
+  if(!s.ready)return;
+  const {ctx:c,w,h,tile:T}=s,p=s.p,t=now/1000;
+  const k=ez(seg(p,.03,.92)),zoom=lerp(s.z[0],s.z[1],k),cam=[lerp(s.cam0[0],s.cam1[0],k),lerp(s.cam0[1],s.cam1[1],k)];
+  const pl=place(s,zoom,cam),key=`${pl.x|0},${pl.y|0},${pl.dw|0},${w},${h}`;
+  c.setTransform(s.dpr,0,0,s.dpr,0,0);
+  c.globalCompositeOperation="source-over";c.globalAlpha=1;
+  c.fillStyle="#000";c.fillRect(0,0,w,h);
+  if(s.mode==="cut"){if(p>.06)c.drawImage(s.img,s.sx,s.sy,s.sw,s.sh,pl.x,pl.y,pl.dw,pl.dh);return}
+  c.drawImage(s.img,s.sx,s.sy,s.sw,s.sh,pl.x,pl.y,pl.dw,pl.dh);
+  const F=[pl.x+s.f[0]*pl.dw,pl.y+s.f[1]*pl.dh];
+  /* how far each tile is from the light */
+  let m,S,u,nv;
+  if(s.mode==="beam"){
+    S=[pl.x+s.src[0]*pl.dw,pl.y+s.src[1]*pl.dh];const L=Math.hypot(F[0]-S[0],F[1]-S[1])||1;u=[(F[0]-S[0])/L,(F[1]-S[1])/L];nv=[-u[1],u[0]];
+    m=(x,y)=>{const dx=x-S[0],dy=y-S[1],a=dx*u[0]+dy*u[1],q=Math.abs(dx*nv[0]+dy*nv[1]);return(a<0?-a*2:a)+q*1.35};
+  }else m=(x,y)=>Math.hypot(x-F[0],y-F[1]);
+  const maxd=Math.max(m(0,0),m(w,0),m(0,h),m(w,h))+T*6,band=T*5;
+  const rev=s.mode==="shrink"?T*8.5+maxd*(1-ez(seg(p,.1,.62)))
+    :maxd*ez(s.mode==="source"?seg(p,.16,.78):s.mode==="beam"?seg(p,.2,.84):seg(p,.3,.86));
+  for(let j=0;j<s.rows;j++)for(let i=0;i<s.cols;i++){
+    const q=j*s.cols+i,x=i*T,y=j*T,sd=s.seed[q],edge=rev-m(x+T/2,y+T/2)+sd*band*.8;
+    if(edge>band)continue;
+    c.fillStyle="#000";c.fillRect(x,y,T,T);
+    const inBand=edge>0,spot=!inBand&&sd>.9&&(p>.06||s.mode==="shrink");
+    const intro=s.mode==="shrink"?1:cl(seg(p,0,.12)*1.4-sd*.4);
+    const col=inBand||spot?PIG[Math.floor(((sd*977)%1)*PIG.length)]:colAt(s,(x+T/2-pl.x)/pl.dw,(y+T/2-pl.y)/pl.dh);
+    c.globalAlpha=inBand?.92:spot?.85:(.35+.65*intro);
+    c.fillStyle=col;c.fillRect(x+.5,y+.5,T-1,T-1);
+    c.globalAlpha=1;
+  }
+  /* the glimmer */
+  const G=s.mode==="shrink"?[.5,.8]:s.mode==="source"?[.18,.66]:[.42,.88];let glow=seg(p,G[0],G[1]);
+  if(glow>0){
+    c.globalCompositeOperation="lighter";
+    const big=s.mode==="source"?1.7:1;if(s.mode==="shrink")glow*=.55;const R=Math.min(w,h)*(.26+.06*Math.sin(t*1.3))*big;
+    if(s.mode==="beam"){
+      const w0=T,w1=Math.min(w,h)*.2,E=[F[0]+u[0]*w1*.8,F[1]+u[1]*w1*.8];
+      const g=c.createLinearGradient(S[0],S[1],E[0],E[1]);g.addColorStop(0,`rgba(255,226,160,${.05*glow})`);g.addColorStop(.8,`rgba(255,214,140,${.2*glow})`);g.addColorStop(1,"rgba(255,214,140,0)");
+      c.fillStyle=g;c.beginPath();c.moveTo(S[0]+nv[0]*w0,S[1]+nv[1]*w0);c.lineTo(E[0]+nv[0]*w1,E[1]+nv[1]*w1);c.lineTo(E[0]-nv[0]*w1,E[1]-nv[1]*w1);c.lineTo(S[0]-nv[0]*w0,S[1]-nv[1]*w0);c.closePath();c.fill();
+    }
+    const g=c.createRadialGradient(F[0],F[1],0,F[0],F[1],R);
+    g.addColorStop(0,`rgba(255,216,144,${.44*glow})`);g.addColorStop(.45,`rgba(255,190,110,${.15*glow})`);g.addColorStop(1,"rgba(0,0,0,0)");
+    c.fillStyle=g;c.fillRect(F[0]-R,F[1]-R,R*2,R*2);
+    for(const q of []){
+      const tw=still?.7:Math.max(0,Math.sin(t*q.sp+q.ph));if(tw<.05)continue;
+      let px,py;
+      if(s.mode==="beam"){const L=Math.hypot(F[0]-S[0],F[1]-S[1]),a=L*(.15+.9*q.r),wd=lerp(T,Math.min(w,h)*.2,a/L)*q.j;px=S[0]+u[0]*a+nv[0]*wd;py=S[1]+u[1]*a+nv[1]*wd}
+      else{const r_=q.r*R*1.25;px=F[0]+Math.cos(q.a+t*.05)*r_;py=F[1]+Math.sin(q.a+t*.05)*r_*.85}
+      const L=(3+q.sz*6)*tw;
+      c.globalAlpha=glow*tw;c.strokeStyle="#ffecbe";c.lineWidth=1;
+      c.beginPath();c.moveTo(px-L,py);c.lineTo(px+L,py);c.moveTo(px,py-L);c.lineTo(px,py+L);c.stroke();
+      c.beginPath();c.arc(px,py,1.2*q.sz,0,6.283);c.fillStyle="#fff4d6";c.fill();
+    }
+    c.globalAlpha=1;c.globalCompositeOperation="source-over";
+  }
+  /* into the light */
+  if(s.out){const a=ez(seg(p,.84,1));if(a>0){c.fillStyle=`rgba(246,238,219,${a})`;c.fillRect(0,0,w,h)}}
+}
+
+let tick=false,loop=false;
+function draw(now){
+  tick=false;now=now||performance.now();
+  const vh=innerHeight;
+  const r=gen.getBoundingClientRect();
+  if(r.bottom>0&&r.top<vh){
+    const p=cl(-r.top/(r.height-vh));
+    
+    verse.classList.toggle("split",p>.3);
+    gen.style.setProperty("--hl",seg(p,.45,.8).toFixed(3));
+    gen.style.setProperty("--sh",(.4-.15*seg(p,.45,.8)).toFixed(3));
+    if(!still){gimg.style.transformOrigin="50% 46%";gimg.style.transform=`scale(${1+p*.9})`}
+  }
+  let live=false;
+  for(const s of scenes){
+    const b=s.el.getBoundingClientRect();
+    if(b.bottom<0||b.top>vh)continue;
+    s.p=cl(-b.top/(b.height-vh));
+    const N=s.caps.length,end=s.out?.86:1.01;
+    const k=s.p<.02||s.p>end?-1:Math.min(N-1,Math.floor(s.p/ Math.min(1,end) *N));
+    s.caps.forEach((c,i)=>c.classList.toggle("on",i===k));
+    s.stage.classList.toggle("c",k>=0);s.stage.classList.toggle("n",k>=0&&!s.caps[k].classList.contains("gilt"));s.stage.classList.toggle("g",k>=0&&s.caps[k].classList.contains("gilt"));
+    paint(s,now);live=true;
+  }
+  if(live&&!still&&!loop){loop=true;requestAnimationFrame(function f(t){if(!loop)return;draw(t);if(loop)requestAnimationFrame(f)})}
+  if(!live)loop=false;
+}
+const req=()=>{if(!tick&&!loop){tick=true;requestAnimationFrame(draw)}};
+addEventListener("scroll",req,{passive:true});
+addEventListener("resize",()=>{scenes.forEach(s=>{if(s.ready)size(s)});req()});
+draw();
+}
+
+
+/* everyone who has ever lived */
+{
+  const sec=document.getElementById("dots"),cv=sec.querySelector("canvas"),c=cv.getContext("2d"),caps=[...sec.querySelectorAll(".dcap p")];
+  const N=1170,PG=["#fff3d6","#f6e2b4","#f0cf8e","#fbe9c6","#e9c27d","#fff8e8","#f3d9a2"],still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const sd=[...Array(N)].map(()=>Math.random()),pg=[...Array(N)].map((_,i)=>PG[(i*5+(i>>2))%7]),lit=sd.map(v=>v<.96);
+  const cl=x=>Math.max(0,Math.min(1,x)),seg=(p,a,b)=>cl((p-a)/(b-a));
+  let W,H,dpr,G;
+  const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;
+    const top=H*.08,aw=W-Math.max(32,W*.12),ah=H*.56;let cols=Math.ceil(Math.sqrt(N*aw/ah)),rows=Math.ceil(N/cols);const cell=Math.min(aw/cols,ah/rows);
+    G={cols,rows,cell,x0:(W-cols*cell)/2,y0:top+(ah-rows*cell)/2}};
+  const draw=()=>{
+    const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>H)return;
+    const p=cl(-r.top/(r.height-H));
+    const k=p<.03?-1:p<.36?0:p<.68?1:2;caps.forEach((e,i)=>e.classList.toggle("on",i===k));
+    const show=seg(p,.02,.22),on=seg(p,.38,.58),off=0;
+    c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
+    const R=G.cell*.36;
+    for(let i=0;i<N;i++){
+      const x=G.x0+(i%G.cols+.5)*G.cell,y=G.y0+(Math.floor(i/G.cols)+.5)*G.cell,v=sd[i];
+      const a=cl(show*1.6-v*.6);if(a<=0)continue;
+      const l=lit[i]?cl(on*1.6-v*.6)*(1-cl(off*1.6-v*.6)):0;
+      const q=off>0?cl(off*1.6-v*.6):0;
+      c.globalAlpha=a;c.beginPath();if(q>0){const h=R*(1+.25*q),r=R*(1-q*.85);c.roundRect?c.roundRect(x-h,y-h,h*2,h*2,r):c.rect(x-h,y-h,h*2,h*2)}else c.arc(x,y,R,0,6.283);
+      if(l>0){c.fillStyle=pg[i];c.globalAlpha=a*(.25+.75*l);c.fill();if(l>.5&&!still){c.globalAlpha=.18*l;c.beginPath();c.arc(x,y,R*2.2,0,6.283);c.fill()}}
+      else{c.fillStyle=q>0?`rgb(${58+34*q|0},${54+36*q|0},${49+41*q|0})`:"#3a3631";c.fill();if(off>0){c.globalAlpha=a*.6;c.strokeStyle="#35312b";c.lineWidth=1;c.stroke()}}
+    }
+    c.globalAlpha=1;
+  };
+  let q=false;const req=()=>{if(!q){q=true;requestAnimationFrame(()=>{q=false;draw()})}};
+  size();draw();addEventListener("scroll",req,{passive:true});addEventListener("resize",()=>{size();req()});
+}
+
+/* whose image: a coin, its pieces, a face; then one seal, many faces */
+{
+  const sec=document.getElementById("image"),cv=sec.querySelector("canvas"),c=cv.getContext("2d");
+  const caps=[...sec.querySelectorAll(".icap p")],lb=[...sec.querySelectorAll(".lbl")];
+  const cl=x=>Math.max(0,Math.min(1,x)),seg=(p,a,b)=>cl((p-a)/(b-a)),ss=t=>t*t*(3-2*t),mix=(a,b,t)=>a+(b-a)*t;
+  const hex=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];
+  const GL=["#1d3f9e","#b3202a","#e3b23c","#2c7a55","#5b2f86","#b56e28","#2f6db5"];
+  const SRC=["img/denarius.jpg","img/fayum-girl.jpg","img/fayum-woman.jpg","img/fayum-ivy.jpg","img/fayum-laurel.jpg"];
+  const CN=44,FW=36,FH=45;let coin=null,faces=[],ready=0,W,H,dpr,P=[];
+  const sample=(img,cw,ch,round)=>{const o=document.createElement("canvas");o.width=cw;o.height=ch;const x=o.getContext("2d");x.drawImage(img,0,0,cw,ch);
+    const d=x.getImageData(0,0,cw,ch).data,t=[];
+    for(let j=0;j<ch;j++)for(let i=0;i<cw;i++){const k=(j*cw+i)*4;let a=1;
+      if(round){const dx=(i+.5)/cw-.5,dy=(j+.5)/ch-.5;if(dx*dx+dy*dy>.235)a=0}
+      t.push([d[k],d[k+1],d[k+2],a])}return t};
+  const imgs=SRC.map(u=>{const im=new Image();im.onload=()=>{if(++ready===SRC.length)build()};im.src=u;return im});
+  const build=()=>{
+    const ct=sample(imgs[0],CN,CN,true);
+    coin=ct.map((v,k)=>{const g=(v[0]+v[1]+v[2])/3,l=Math.min(255,g*1.18+22);return[l,l,l*.98,v[3]]});
+    faces=imgs.slice(1).map(im=>sample(im,FW,FH,false));
+    const on=[];coin.forEach((v,k)=>{if(v[3])on.push(k)});
+    P=faces[0].map((f,k)=>{const ci=on[(k*7919)%on.length],pc=hex(GL[[0,6,0,3,6,2,0,4,5][(k*2654435761>>>7)%9]]);
+      return{ci,fi:k,pc,r1:Math.random(),r2:Math.random(),r3:Math.random(),sx:Math.random(),sy:Math.random()}});
+    req()};
+  const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr};
+  const tile=(x,y,w,h,r,g,b,a)=>{if(a<=0||w<.4)return;c.globalAlpha=a;c.fillStyle=`rgb(${r|0},${g|0},${b|0})`;c.fillRect(x,y,w,h)};
+  /* a whole mosaic, turned about its upright axis by angle th */
+  const mosaic=(t,cw,ch,cx,cy,w,h,th,alpha,gap)=>{const k=Math.cos(th),tw=w/cw,thh=h/ch,dim=.55+.45*Math.abs(k);
+    for(let j=0;j<ch;j++)for(let i=0;i<cw;i++){const v=t[j*cw+i];if(!v[3])continue;
+      const x=cx+((i+.5)/cw-.5)*w*k,y=cy+((j+.5)/ch-.5)*h,ww=Math.max(0,tw*Math.abs(k)-gap);
+      tile(x-ww/2,y-thh/2+gap/2,ww,thh-gap,v[0]*dim,v[1]*dim,v[2]*dim,alpha)}};
+  /* a picture, whole, fitted to a box, turned about its upright axis */
+  const whole=(im,cx,cy,w,h,k,a)=>{if(a<=0)return;const ww=w*Math.abs(k);if(ww<.5)return;c.globalAlpha=a;c.drawImage(im,cx-ww/2,cy-h/2,ww,h);c.globalAlpha=1};
+  const draw=()=>{
+    const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>H)return;
+    const p=cl(-r.top/(r.height-H));
+    const k=p<.02?-1:p<.22?0:p<.38?1:p<.55?2:p<.8?3:4;caps.forEach((e,i)=>e.classList.toggle("on",i===k));
+    lb[0].classList.toggle("on",p>.02&&p<.26);lb[1].classList.toggle("on",p>.42&&p<.56);
+    c.setTransform(dpr,0,0,dpr,0,0);c.fillStyle="#0b0a09";c.fillRect(0,0,W,H);if(!coin)return;
+    const phone=W<700,top=H*.05,avail=phone?H*.5:H*.58;
+    const S=Math.min(W*(phone?.78:.4),avail),cx=W/2,cy=top+avail/2;
+    const fh=Math.min(avail,(phone?W*.7:W*.34)*FH/FW),fw=fh*FW/FH;
+    /* the coin: still while the question is asked, then one slow turn */
+    const turn=Math.PI*2*ss(seg(p,.15,.25)),brk=seg(p,.25,.4),rise=ss(seg(p,.34,.5)),seal=seg(p,.56,1);
+    const gap=Math.max(1,S/CN*.12);
+    if(brk<=0){mosaic(coin,CN,CN,cx,cy,S,S,turn,ss(seg(p,0,.05)),gap)}
+    else if(brk<1){
+      /* it falls away in pieces, each piece taking its glass colour as it goes */
+      const ts=S/CN;
+      for(const q of P){const ci=q.ci%CN,cj=(q.ci/CN)|0,v=coin[q.ci];
+        const a=cl(brk*1.7-q.r1*.7);if(a>=1)continue;
+        const x=cx+((ci+.5)/CN-.5)*S+(q.r3-.5)*a*W*.18,y=cy+((cj+.5)/CN-.5)*S+a*a*H*(.7+q.r2*.8);
+        const col=[mix(v[0],q.pc[0],cl(a*2)),mix(v[1],q.pc[1],cl(a*2)),mix(v[2],q.pc[2],cl(a*2))];
+        tile(x-ts/2,y-ts/2,ts-gap,ts-gap,col[0],col[1],col[2],1-a*.85)}
+    }
+    if(seal<=0){
+      /* and out of the dark, whole, a face */
+      if(rise>0)whole(imgs[1],cx,cy+(1-rise)*H*.03,fw,fh,1,rise);
+      return}
+    /* one seal, many faces */
+    const n=4,cols=phone?2:4,rows=n/cols,cell=Math.min((W*(phone?.9:.84))/cols,avail/rows/(FH/FW)),cw2=cell*.8,chh=cw2*FH/FW;
+    const gx=cx-(cols*cell)/2,gy=cy-(rows*cell*FH/FW)/2;
+    const mv=ss(seg(seal,0,.16)),ap=ss(seg(seal,.06,.18));
+    for(let i=0;i<n;i++){
+      const tx=gx+(i%cols+.5)*cell,ty=gy+(((i/cols)|0)+.5)*cell*FH/FW;
+      if(i===0){whole(imgs[1],mix(cx,tx,mv),mix(cy,ty,mv),mix(fw,cw2,mv),mix(fh,chh,mv),1,1);continue}
+      const f0=.24+(i-1)*.16,ft=ss(seg(seal,f0,f0+.12));
+      const th=ft*Math.PI;
+      if(Math.cos(th)>=0)mosaic(coin,CN,CN,tx,ty,cw2,cw2,th,ap,Math.max(1,cw2/CN*.12));
+      else whole(imgs[i+1],tx,ty,cw2,chh,Math.cos(th),1);
+    }
+  };
+  const spinC=v=>Math.sin(v*14)*.5;
+  let q=false;const req=()=>{if(!q){q=true;requestAnimationFrame(()=>{q=false;draw()})}};
+  size();addEventListener("scroll",req,{passive:true});addEventListener("resize",()=>{size();req()});
+}
+
+/* the verdict. Cologne Cathedral's newest window (Gerhard Richter, 2007) is 11,263 squares of glass in
+   72 colours, placed by a random number generator. This screen is the same count of squares. It is dark;
+   light rises through it from below; then the squares under the sentence turn to clear glass, the way
+   Soulages glazed Conques, so the words are written in light itself. The full stop is red glass. */
+{
+  const sec=document.getElementById("glory"),cv=sec&&sec.querySelector("canvas");
+  if(cv){
+    const c=cv.getContext("2d"),gl=sec.querySelector(".gl");let white=[];
+    const cl=x=>Math.max(0,Math.min(1,x)),seg=(p,a,b)=>cl((p-a)/(b-a)),ss=t=>t*t*(3-2*t);
+    const hex=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];
+    /* 72 colours: the seven glass pigments in nine strengths, and nine greys and pale ambers */
+    const BASE=["#1d3f9e","#b3202a","#e3b23c","#2c7a55","#5b2f86","#b56e28","#2f6db5"].map(hex),PAL=[];
+    for(const b of BASE)for(let k=0;k<9;k++){const f=.55+k*.09;PAL.push(b.map(v=>Math.min(255,v*f+(k>6?(k-6)*14:0))))}
+    for(let k=0;k<9;k++){const v=70+k*20;PAL.push([v,v*.97,v*.9])}
+    let seed=11263;const rnd=()=>{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648};
+    const N=11263;let W,H,dpr,T,cols,rows,col=[],word=[],ord=[],ready=false;
+    /* candidate breaks; the one that sets the letters largest in tiles wins. 1 = rubric */
+    const BRK=[[["There can be no consent",0],["without",0],["divine consideration",1]],
+      [["There can be no",0],["consent without",0],["divine consideration",1]],
+      [["There can be",0],["no consent without",0],["divine consideration",1]],
+      [["There can be no consent",0],["without divine",2],["consideration",1]],
+      [["There can be",0],["no consent",0],["without divine",2],["consideration",1]],
+      [["There can be",0],["no consent",0],["without",0],["divine",1],["consideration",1]]];
+    const build=()=>{
+      dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;
+      T=Math.sqrt(W*H/N);cols=Math.round(W/T);rows=Math.round(N/cols);T=Math.max(W/cols,H/rows);
+      seed=11263;col=[];for(let i=0;i<cols*rows;i++)col.push(PAL[(rnd()*PAL.length)|0]);
+      /* the sentence, set in Garamond at a few pixels a tile; a tile is glass if the letter covers enough of it */
+      const S=4,F='"EB Garamond",Georgia,serif',m=document.createElement("canvas").getContext("2d");
+      let best=null;
+      for(const L of BRK){m.font=`800 100px ${F}`;let wmax=0;
+        for(const[t,r] of L){m.font=`800 100px ${F}`;wmax=Math.max(wmax,m.measureText(t+(r===1?" .":"")).width)}
+        const fs=Math.min(cols*(W<700?.96:.9)*100/wmax,rows*.74/(L.length*1.04));if(!best||fs>best.fs)best={L,fs}}
+      const o=document.createElement("canvas");o.width=cols*S;o.height=rows*S;const x=o.getContext("2d");
+      const fs=best.fs*S,lh=fs*1.04,top=(o.height-lh*best.L.length)/2+fs*.8;x.textBaseline="alphabetic";
+      best.L.forEach(([t,r],li)=>{const y=top+li*lh;
+        /* "without divine": the first word plain, the second rubric */
+        const parts=r===2?[[t.split(" ")[0]+" ",0],[t.split(" ")[1],1]]:[[t,r]];
+        let tw=0;for(const[pt,pr] of parts){x.font=`800 ${fs}px ${F}`;tw+=x.measureText(pt).width}
+        let cx=(o.width-tw)/2;
+        for(const[pt,pr] of parts){x.font=`800 ${fs}px ${F}`;x.fillStyle=pr?"#0f0":"#f00";x.fillText(pt,cx,y);cx+=x.measureText(pt).width}
+        if(li===best.L.length-1){const z=Math.max(fs*.17,S*1.6);x.fillStyle="#0f0";x.fillRect(cx+fs*.06,y-z,z,z)}});
+      const d=x.getImageData(0,0,o.width,o.height).data;
+      word=[];ord=[];
+      for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){let a=0,g=0;
+        for(let v=0;v<S;v++)for(let u=0;u<S;u++){const q=((j*S+v)*o.width+i*S+u)*4;a+=d[q+3];g+=d[q+1]*d[q+3]/255}
+        const cov=a/(S*S*255);word.push(cov>.4?(g/a>.5*255/255&&g>a*.5?2:1):0);ord.push(rnd())}
+      white=[];for(let k=0;k<cols*rows;k++){const v=rnd(),u=rnd();white.push(u<.12?[236-v*20,228-v*18,206-v*24]:[255-v*12,250-v*14,238-v*20])}
+      ready=true;draw()};
+    const draw=()=>{if(!ready)return;
+      const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>H)return;
+      const p=cl(-r.top/(r.height-H));
+      const appear=ss(seg(p,0,.14)),dawn=seg(p,.12,.46),write=seg(p,.44,.74),still=ss(seg(p,.74,.88));
+      c.setTransform(dpr,0,0,dpr,0,0);c.fillStyle="#050404";c.fillRect(0,0,W,H);
+      const g=Math.max(1,T*.11);
+      for(let j=0;j<rows;j++){
+        /* dawn comes up from below */
+        const up=cl(dawn*1.5-(1-j/rows)*.5),lit=.1+.9*ss(up);
+        for(let i=0;i<cols;i++){const k=j*cols+i,w=word[k],cc=col[k];
+          let rr=cc[0],gg=cc[1],bb=cc[2],L=lit*appear*(1-.62*still*(w?0:1));
+          if(w){const t=ss(cl((write-ord[k]*.7)/.3));
+            const tg=w===2?[222,44,48]:white[k];
+            rr=rr+(tg[0]-rr)*t;gg=gg+(tg[1]-gg)*t;bb=bb+(tg[2]-bb)*t;L=L+(1-L)*t}
+          if(L<=0)continue;
+          c.fillStyle=`rgb(${rr*L|0},${gg*L|0},${bb*L|0})`;c.fillRect(i*T+g/2,j*T+g/2,T-g,T-g)}}
+      gl.classList.toggle("on",p>.82)};
+    let q=false;const req=()=>{if(!q){q=true;requestAnimationFrame(()=>{q=false;draw()})}};
+    (document.fonts?document.fonts.load('800 100px "EB Garamond"'):Promise.resolve()).then(build,build);
+    addEventListener("scroll",req,{passive:true});addEventListener("resize",()=>{clearTimeout(build.t);build.t=setTimeout(build,150)});
+  }
+}
+
+/* soundtrack: Kali Malone's organ until the window; silence for the window; then BAILE INoLVIDABLE,
+   entered at 1:06.5, "Mientras uno está vivo, uno debe amar lo más que pueda", five seconds before the salsa breaks */
+{
+  const T=[{id:"vlaLUd-C29I",t:"All Life Long (for organ)",a:"Kali Malone",at:0,am:"us/album/all-life-long-for-organ/1709378543?i=1709378548"},{id:"2Y4zvxK0wYM",t:"BAILE INoLVIDABLE",a:"Bad Bunny",at:66.5,am:"us/album/baile-inolvidable/1787022393?i=1787022842"}];
+  const st=document.getElementById("st"),b=document.getElementById("stb"),l=document.getElementById("stl"),cue=document.getElementById("stc");
+  const P=[null,null],ready=[false,false],bad=[false,false];let api=false,cur=-1,used=false,hushed=false,danced=false,want=null,fades=[0,0];
+  l.innerHTML=T.map((t,i)=>`<li><button type="button" data-i="${i}" aria-current="false"><b>${t.t}</b>${t.a}</button></li>`).join("");
+  const mark=i=>l.querySelectorAll("button").forEach((x,j)=>x.setAttribute("aria-current",j===i));
+  const open=o=>{st.classList.toggle("open",o);b.setAttribute("aria-expanded",o)};
+  const showV=i=>document.querySelectorAll(".st .yt").forEach((x,j)=>x.classList.toggle("show",j===i));
+  const playing=i=>P[i]&&ready[i]&&P[i].getPlayerState&&P[i].getPlayerState()===1;
+  const fade=(i,from,to,ms,done)=>{clearInterval(fades[i]);const p=P[i];if(!p)return;let k=0;const n=Math.max(1,Math.round(ms/50));p.setVolume(from);
+    fades[i]=setInterval(()=>{k++;p.setVolume(Math.round(from+(to-from)*k/n));if(k>=n){clearInterval(fades[i]);done&&done()}},50)};
+  const make=i=>new Promise(res=>{if(bad[i]||(P[i]&&ready[i]))return res();
+    P[i]=new YT.Player("yt"+i,{videoId:T[i].id,width:"100%",height:"100%",playerVars:{start:Math.floor(T[i].at),playsinline:1,rel:0,modestbranding:1,controls:1},
+      events:{onReady:()=>{ready[i]=true;res()},onStateChange:e=>{st.classList.toggle("on",playing(0)||playing(1))},
+        /* YouTube refused it here: fall back to the Apple Music player for that song */
+        onError:()=>{bad[i]=true;ready[i]=false;const el=document.getElementById("yt"+i)||P[i].getIframe();const w=document.createElement("div");w.className="yt"+(cur===i?" show":"");w.id="yt"+i;
+          w.innerHTML=`<iframe title="Apple Music player: ${T[i].t}, ${T[i].a}" allow="autoplay *; encrypted-media *;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" style="display:block;width:100%;height:150px;border:0;background:transparent" src="https://embed.music.apple.com/${T[i].am}&theme=dark"></iframe>`;
+          el.replaceWith(w);res()}}})});
+  /* play track i from its entry point; vol fades in over ms */
+  const go=async(i,ms=0,from)=>{if(!api){want=[i,ms,from];return}await make(i);used=true;cur=i;mark(i);showV(i);
+    const o=1-i;if(playing(o))fade(o,P[o].getVolume(),0,1200,()=>P[o].pauseVideo());
+    if(bad[i]){if(i===1)show("Now, the dance: press play below ▸",()=>open(true));return}const p=P[i];p.seekTo(from!=null?from:T[i].at,true);p.setVolume(ms?0:100);p.playVideo();if(ms)fade(i,0,100,ms);
+    if(i===1)setTimeout(()=>{if(!playing(1))show("Now, the dance: BAILE INoLVIDABLE ▸",()=>{open(true);go(1,0)})},1800)};
+  window.onYouTubeIframeAPIReady=()=>{api=true;if(want){const w=want;want=null;go(...w)}};
+  const load=()=>{if(window.YT&&YT.Player){api=true;return}if(document.getElementById("yt-api"))return;const s=document.createElement("script");s.id="yt-api";s.src="https://www.youtube.com/iframe_api";document.head.appendChild(s)};
+  const show=(t,f)=>{cue.textContent=t;cue.hidden=false;cue.onclick=()=>{cue.hidden=true;f&&f()}};
+  l.addEventListener("click",e=>{const x=e.target.closest("button");if(x){load();const i=+x.dataset.i;go(i,0,i===1?0:undefined)}});
+  b.addEventListener("click",()=>{const o=!st.classList.contains("open");open(o);if(o&&!used){load();go(0,0)}});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&st.classList.contains("open")){open(false);b.focus()}});
+  const g=document.getElementById("glory"),adam=document.querySelector(".mos.adam");
+  /* the window: fade the organ out, and keep the silence */
+  if(g)new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||hushed||!used)return;hushed=true;
+    if(playing(0)){fade(0,P[0].getVolume(),0,3000,()=>P[0].pauseVideo());show("Silence for the window.")}}),{threshold:.02}).observe(g);
+  /* the touch: the dance comes in, only for someone already listening */
+  if(adam)new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||danced||!used)return;danced=true;cue.hidden=true;
+    if(hushed||playing(0))go(1,1500);else show("Now, the dance: BAILE INoLVIDABLE ▸",()=>{open(true);go(1,0)})}),{threshold:.12}).observe(adam);
+}
+
+/* the letter: any country, the question first, the name the reader typed carried in */
+{
+  const $=id=>document.getElementById(id);
+  const w=$("lw"),pl=$("lp"),y=$("ly"),t=$("lt"),c=$("lc"),co=$("lco"),lk=$("lk"),nmi=$("nm");
+  const v=(el,d)=>el.value.trim()||d;
+  const art=x=>/^[aeiou]/i.test(x)?"an":"a";
+  const C={us:["Dear [Representative or Senator],",[["Find your representative","https://www.house.gov/representatives/find-your-representative"],["Find your senators","https://www.senate.gov/senators/senators-contact.htm"]]],
+    uk:["Dear [your MP's name],",[["Write to your MP","https://www.writetothem.com/"]]],
+    ca:["Dear [your MP's name],",[["Find your MP","https://www.ourcommons.ca/members/en"]]],
+    au:["Dear [your Member or Senator],",[["Find your Member or Senators","https://www.aph.gov.au/Senators_and_Members"]]],
+    ie:["Dear [your TD's name],",[["Find your TDs","https://www.oireachtas.ie/en/members/"]]],
+    eu:["Dear [your MEP's name],",[["Find your MEPs","https://www.europarl.europa.eu/meps/en/home"]]],
+    xx:["Dear [the name of your elected representative],",[]]};
+  const upd=()=>{const who=w.value.trim(),k=C[co.value]||C.us,nm=nmi?nmi.value.trim():"";
+    lk.innerHTML=k[1].map(([a,h])=>`<a href="${h}" target="_blank" rel="noopener">${a}</a>`).join("")||"Look up your national parliament’s member directory.";
+    t.textContent=`${k[0]}
+
+I am ${who?art(who)+" "+who:"a [parent, nurse, engineer…]"} in ${v(pl,"[your town]")}. ${v(y,"[Why this matters to you, in one sentence.]")}${nm?`
+
+I am writing with ${nm} in mind.`:""}
+
+When AI companies come before you, please ask them one question: are human beings made in the image of God, and if they might be, what does that change about what you build?
+
+AI systems will soon help make decisions about people's work, schooling, health and care. Those who build and govern them should never decide matters of human life without considering that human beings may be made in the image of God.
+
+Please tell me where you stand.
+
+Sincerely,
+[Your name and address]`};
+  [w,pl,y,co,nmi].forEach(e=>e&&e.addEventListener("input",upd));co.addEventListener("change",upd);upd();
+  c.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(t.textContent);c.textContent="Copied"}catch(e){const r=document.createRange();r.selectNodeContents(t);const sl=getSelection();sl.removeAllRanges();sl.addRange(r);c.textContent="Selected, press copy"}setTimeout(()=>c.textContent="Copy the letter",2200)});
+}
+
+/* the ache: one question that stays on screen until it is asked aloud */
+{
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.35,rootMargin:"0px 0px -10% 0px"});
+  document.querySelectorAll(".they .b,.they .dip>div,.they .end,.spec,.ledger,.why p,.debate .topics,.debate .h,.whynot .plate,.act,.borrow .pl,.borrow .pair").forEach(p=>io.observe(p));
+  const gio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("on")}),{threshold:.8});
+  
+}
+</script>
+</body>
+</html>
