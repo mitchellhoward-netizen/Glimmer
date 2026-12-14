@@ -421,7 +421,7 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 .st .fine{margin:10px 2px 0;color:#8f9aa6;font-size:10.5px}
 .st .fine a{color:#cfc8b8}
 @media (prefers-reduced-motion:reduce){.st.on .eq i{animation:none;height:10px}}
-.st .sf{min-height:152px;border-radius:12px;overflow:hidden;background:#1a1815}
+.st .sf{min-height:150px;border-radius:12px;overflow:hidden;background:#1a1815}
 </style>
 </head>
 <body>
@@ -630,7 +630,7 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
   <div class="panel" id="stp" role="region" aria-label="Soundtrack">
     <ol id="stl"></ol>
     <div class="sf"><div id="stf"></div></div>
-    <p class="fine">Plays through Spotify. Signed in, you hear the full song; otherwise a preview.</p>
+    <p class="fine">Plays through Apple Music. Signed in to Apple Music, you hear the full song; otherwise a preview.</p>
   </div>
 </div>
 
@@ -1112,6 +1112,22 @@ draw();
     addEventListener("scroll",req,{passive:true});addEventListener("resize",()=>{clearTimeout(build.t);build.t=setTimeout(build,150)});
   }
 }
+
+/* soundtrack: Apple Music embeds; Deep In My Soul first */
+{
+  const T=[["us/album/deep-in-my-soul/907020081?i=907020133","Deep In My Soul","16BL"],["us/album/i-am-the-antichrist-to-you/640171484?i=640171540","I Am the Antichrist to You","Kishi Bashi"]];
+  const st=document.getElementById("st"),b=document.getElementById("stb"),l=document.getElementById("stl"),box=document.getElementById("stf");
+  let cur=-1;
+  l.innerHTML=T.map((t,i)=>`<li><button type="button" data-i="${i}" aria-current="false"><b>${t[1]}</b>${t[2]}</button></li>`).join("");
+  const mark=i=>l.querySelectorAll("button").forEach((x,j)=>x.setAttribute("aria-current",j===i));
+  const load=i=>{if(i===cur)return;cur=i;mark(i);
+    box.innerHTML=`<iframe title="Apple Music player: ${T[i][1]}, ${T[i][2]}" allow="autoplay *; encrypted-media *;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" style="display:block;width:100%;height:150px;border:0;background:transparent" src="https://embed.music.apple.com/${T[i][0]}&theme=dark"></iframe>`;
+    st.classList.add("on")};
+  l.addEventListener("click",e=>{const x=e.target.closest("button");if(x)load(+x.dataset.i)});
+  b.addEventListener("click",()=>{const o=st.classList.toggle("open");b.setAttribute("aria-expanded",o);if(o&&cur<0)load(0)});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&st.classList.contains("open")){st.classList.remove("open");b.setAttribute("aria-expanded","false");b.focus()}});
+}
+
 /* the letter: any country, the question first, the name the reader typed carried in */
 {
   const $=id=>document.getElementById(id);
