@@ -634,6 +634,7 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 <div class="st" id="st">
   <button type="button" id="stb" aria-expanded="false" aria-controls="stp"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Soundtrack</button>
   <div class="panel" id="stp" role="region" aria-label="Soundtrack">
+    <ol id="stl"></ol>
     <div class="sf"><div id="stf"></div></div>
     <p class="fine">Plays through Apple Music. Signed in, you hear the full song; otherwise a preview.</p>
   </div>
@@ -1118,12 +1119,16 @@ draw();
   }
 }
 
-/* soundtrack: Deep In My Soul by 16BL, through Apple Music */
+/* soundtrack: Deep In My Soul (16BL) by default, or What's Going On (Marvin Gaye), through Apple Music */
 {
-  const st=document.getElementById("st"),b=document.getElementById("stb"),box=document.getElementById("stf");let loaded=false;
+  const T=[["us/album/deep-in-my-soul/907020081?i=907020133","Deep In My Soul","16BL"],["us/album/whats-going-on/1538081586?i=1538081594","What’s Going On","Marvin Gaye"]];
+  const st=document.getElementById("st"),b=document.getElementById("stb"),l=document.getElementById("stl"),box=document.getElementById("stf");let cur=-1;
+  l.innerHTML=T.map((t,i)=>`<li><button type="button" data-i="${i}" aria-current="false"><b>${t[1]}</b>${t[2]}</button></li>`).join("");
   const open=o=>{st.classList.toggle("open",o);b.setAttribute("aria-expanded",o)};
-  b.addEventListener("click",()=>{const o=!st.classList.contains("open");open(o);
-    if(o&&!loaded){loaded=true;box.innerHTML='<iframe title="Apple Music player: Deep In My Soul, 16BL" allow="autoplay *; encrypted-media *;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" style="display:block;width:100%;height:150px;border:0;background:transparent" src="https://embed.music.apple.com/us/album/deep-in-my-soul/907020081?i=907020133&theme=dark"></iframe>'}});
+  const load=i=>{if(i===cur)return;cur=i;l.querySelectorAll("button").forEach((x,j)=>x.setAttribute("aria-current",j===i));
+    box.innerHTML=`<iframe title="Apple Music player: ${T[i][1]}, ${T[i][2]}" allow="autoplay *; encrypted-media *;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" style="display:block;width:100%;height:150px;border:0;background:transparent" src="https://embed.music.apple.com/${T[i][0]}&theme=dark"></iframe>`};
+  l.addEventListener("click",e=>{const x=e.target.closest("button");if(x)load(+x.dataset.i)});
+  b.addEventListener("click",()=>{const o=!st.classList.contains("open");open(o);if(o&&cur<0)load(0)});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&st.classList.contains("open")){open(false);b.focus()}});
 }
 
