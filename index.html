@@ -413,15 +413,21 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
 .st .panel{position:absolute;left:0;bottom:56px;width:min(340px,calc(100vw - 24px));padding:14px;border-radius:0;background:#0b0a09;border:1px solid rgba(237,230,214,.2);display:none}
 .st.open .panel{display:block}
 .st ol{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:4px}
-.st li button{width:100%;min-height:44px;display:grid;gap:2px;text-align:left;padding:8px 10px;border:0;border-radius:10px;background:transparent;color:#cfc8b8;font:inherit;cursor:pointer}
+.st li button{width:100%;min-height:44px;display:grid;gap:2px;text-align:left;padding:8px 10px;border:0;border-radius:0;background:transparent;color:#cfc8b8;font:inherit;cursor:pointer}
 .st li button b{font:500 14px/1.2 "Archivo",Arial,sans-serif;color:#ede6d6}
 .st li button[aria-current=true]{background:rgba(255,255,255,.07)}
 .st li button[aria-current=true] b{color:#fff}
-.st iframe{display:block;width:100%;height:152px;border:0;border-radius:12px;background:#1a1815}
+.st iframe{display:block;width:100%;height:152px;border:0;border-radius:0;background:#1a1815}
 .st .fine{margin:10px 2px 0;color:#8f9aa6;font-size:10.5px}
 .st .fine a{color:#cfc8b8}
 @media (prefers-reduced-motion:reduce){.st.on .eq i{animation:none;height:10px}}
-.st .sf{min-height:150px;border-radius:12px;overflow:hidden;background:#1a1815}
+.st .sf{min-height:150px;border-radius:0;overflow:hidden;background:#1a1815}
+
+.cue{position:fixed;left:clamp(12px,2vw,24px);bottom:calc(clamp(12px,2.4vh,24px) + 52px);z-index:30;min-height:40px;padding:0 12px;border:0;background:#0b0a09;color:#ede6d6;font:400 12px/1.3 "Martian Mono",ui-monospace,monospace;letter-spacing:.04em;cursor:pointer;text-decoration:underline;text-underline-offset:4px;animation:cuein 1.2s ease both}
+.cue[hidden]{display:none}
+.st.open~.cue{display:none}
+@keyframes cuein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.cue{animation:none}}
 </style>
 </head>
 <body>
@@ -630,9 +636,10 @@ footer{background:#f6eedb;color:#6b6558;padding:20px 0 64px;font:400 13px/1.6 "M
   <div class="panel" id="stp" role="region" aria-label="Soundtrack">
     <ol id="stl"></ol>
     <div class="sf"><div id="stf"></div></div>
-    <p class="fine">Plays through Apple Music. Signed in to Apple Music, you hear the full song; otherwise a preview.</p>
+    <p class="fine">An organ, then a dance. The window is silent. Plays through Apple Music: signed in, full songs; otherwise previews.</p>
   </div>
 </div>
+<button type="button" class="cue" id="stc" hidden></button>
 
 <script>
 {
@@ -1113,19 +1120,29 @@ draw();
   }
 }
 
-/* soundtrack: Apple Music embeds; Deep In My Soul first */
+/* soundtrack: Kali Malone's organ until the window; silence for the window; then BAILE INoLVIDABLE */
 {
-  const T=[["us/album/deep-in-my-soul/907020081?i=907020133","Deep In My Soul","16BL"],["us/album/warm-glow/1276768139?i=1276768578","warm glow","Hippo Campus"],["us/album/i-am-the-antichrist-to-you/640171484?i=640171540","I Am the Antichrist to You","Kishi Bashi"]];
-  const st=document.getElementById("st"),b=document.getElementById("stb"),l=document.getElementById("stl"),box=document.getElementById("stf");
-  let cur=-1;
+  const T=[["us/album/all-life-long-for-organ/1709378543?i=1709378548","All Life Long (for Organ)","Kali Malone"],["us/album/baile-inolvidable/1787022393?i=1787022842","BAILE INoLVIDABLE","Bad Bunny"],["us/album/deep-in-my-soul/907020081?i=907020133","Deep In My Soul","16BL"],["us/album/warm-glow/1276768139?i=1276768578","warm glow","Hippo Campus"],["us/album/i-am-the-antichrist-to-you/640171484?i=640171540","I Am the Antichrist to You","Kishi Bashi"]];
+  const st=document.getElementById("st"),b=document.getElementById("stb"),l=document.getElementById("stl"),box=document.getElementById("stf"),cue=document.getElementById("stc");
+  let cur=-1,used=false;
   l.innerHTML=T.map((t,i)=>`<li><button type="button" data-i="${i}" aria-current="false"><b>${t[1]}</b>${t[2]}</button></li>`).join("");
   const mark=i=>l.querySelectorAll("button").forEach((x,j)=>x.setAttribute("aria-current",j===i));
-  const load=i=>{if(i===cur)return;cur=i;mark(i);
+  const open=o=>{st.classList.toggle("open",o);b.setAttribute("aria-expanded",o)};
+  const load=i=>{if(i===cur)return;cur=i;mark(i);used=true;
     box.innerHTML=`<iframe title="Apple Music player: ${T[i][1]}, ${T[i][2]}" allow="autoplay *; encrypted-media *;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" style="display:block;width:100%;height:150px;border:0;background:transparent" src="https://embed.music.apple.com/${T[i][0]}&theme=dark"></iframe>`;
     st.classList.add("on")};
+  /* removing the player is the one way a page can stop a cross-origin player */
+  const hush=()=>{box.innerHTML="";cur=-1;mark(-1);st.classList.remove("on");open(false)};
   l.addEventListener("click",e=>{const x=e.target.closest("button");if(x)load(+x.dataset.i)});
-  b.addEventListener("click",()=>{const o=st.classList.toggle("open");b.setAttribute("aria-expanded",o);if(o&&cur<0)load(0)});
-  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&st.classList.contains("open")){st.classList.remove("open");b.setAttribute("aria-expanded","false");b.focus()}});
+  b.addEventListener("click",()=>{const o=!st.classList.contains("open");open(o);if(o&&cur<0)load(0)});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&st.classList.contains("open")){open(false);b.focus()}});
+  const g=document.getElementById("glory"),adam=document.querySelector(".mos.adam");let hushed=false,cued=false;
+  const show=(t,f)=>{cue.textContent=t;cue.hidden=false;cue.onclick=()=>{cue.hidden=true;f()}};
+  new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+    if(e.target===g&&!hushed&&used){hushed=true;if(cur>=0)hush();show("Silence for the window.",()=>{})}
+    if(e.target===adam&&!cued&&used){cued=true;show("Now, the dance: BAILE INoLVIDABLE, Bad Bunny ▸",()=>{open(true);load(1)})}
+  }),{threshold:.02}).observe(g);
+  if(adam)new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!cued&&used){cued=true;show("Now, the dance: BAILE INoLVIDABLE, Bad Bunny ▸",()=>{open(true);load(1)})}}),{threshold:.15}).observe(adam);
 }
 
 /* the letter: any country, the question first, the name the reader typed carried in */
