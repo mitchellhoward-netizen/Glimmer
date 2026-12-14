@@ -41,7 +41,7 @@ into the pieces a language model reads. Everything follows from that.
 12. **A chip means "as the machine reads it".** Only the labs' words, the
     model's outputs, the names typed in and the statement being assembled are
     cut into tokens. Scripture is set whole. The tile reveal is used for
-    Adam and Bosch only; Rembrandt cuts in from black.
+    Adam, the Adoration (whose centre then goes dark) and Bosch only; Rembrandt cuts in from black.
 13. **Red is the rubric.** Ruby is not in the token colour hash. It marks
     "God" and "image", the verdict's full stop, the numbered asks and the
     one button, as red did in a manuscript. The sticky "Write the letter"
