@@ -38,6 +38,15 @@ into the pieces a language model reads. Everything follows from that.
 11. **Every quotation is checked against a source before it ships**, and the
     footer names the source.
 
+12. **A chip means "as the machine reads it".** Only the labs' words, the
+    model's outputs, the names typed in and the statement being assembled are
+    cut into tokens. Scripture is set whole. The tile reveal is used for
+    Adam and Bosch only; Rembrandt cuts in from black.
+13. **Red is the rubric.** Ruby is not in the token colour hash. It marks
+    "God" and "image", the verdict's full stop, the numbered asks and the
+    one button, as red did in a manuscript.
+14. **Gold is flat leaf with seams**, never a gradient or a glow.
+
 ## Regenerating the token map
 
 `tools/tokmap.py` (in the working folder, needs `pip install tiktoken`)
