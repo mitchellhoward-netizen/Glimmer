@@ -44,7 +44,10 @@ into the pieces a language model reads. Everything follows from that.
     Adam and Bosch only; Rembrandt cuts in from black.
 13. **Red is the rubric.** Ruby is not in the token colour hash. It marks
     "God" and "image", the verdict's full stop, the numbered asks and the
-    one button, as red did in a manuscript.
+    one button, as red did in a manuscript. The sticky "Write the letter"
+    link and "Share this page" are ink, not red: one red button only.
+15. **Thesis by the third screen, the argument in headline type, the ask
+    always one tap away.** No author name on the page.
 14. **Gold is flat leaf with seams**, never a gradient or a glow.
 
 ## Regenerating the token map
