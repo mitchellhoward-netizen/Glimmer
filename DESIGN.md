@@ -41,7 +41,7 @@ into the pieces a language model reads. Everything follows from that.
 12. **A chip means "as the machine reads it".** Only the labs' words, the
     model's outputs, the names typed in and the statement being assembled are
     cut into tokens. Scripture is set whole. The tile reveal is used for
-    Adam, the Adoration (whose centre then goes dark) and Bosch only; Rembrandt cuts in from black.
+    Adam, the Adoration (whose centre then goes dark), its coda (where the centre fills again) and Bosch only; Rembrandt cuts in from black.
 13. **Red is the rubric.** Ruby is not in the token colour hash. It marks
     "God" and "image", the verdict's full stop, the numbered asks and the
     one button, as red did in a manuscript. The sticky "Write the letter"
@@ -49,6 +49,16 @@ into the pieces a language model reads. Everything follows from that.
 15. **Thesis by the third screen, the argument in headline type, the ask
     always one tap away.** No author name on the page.
 14. **Gold is flat leaf with seams**, never a gradient or a glow.
+
+16. **Three speakers, three faces.** The type follows the inner logic of the text
+    (Bringhurst: typography exists to honour content). The tradition, meaning
+    Scripture, the paintings' captions and gilt lines, speaks in IM Fell
+    English, the Fell types of the King James era. The labs and their machine,
+    meaning tokens, data and their own quoted words, speak in IBM Plex Mono.
+    We, meaning the argument, the verdict and the letter, speak in Libre
+    Franklin, after Benton's Franklin Gothic (1902). No fourth family. No
+    synthesized bold or italic (Fell has neither bold). All caps only for less
+    than a line, letterspaced.
 
 ## Regenerating the token map
 
