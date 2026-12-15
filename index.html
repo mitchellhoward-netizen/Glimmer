@@ -1238,7 +1238,8 @@ Sincerely,
 /* the ache: one question that stays on screen until it is asked aloud */
 {
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.35,rootMargin:"0px 0px -10% 0px"});
-  document.querySelectorAll(".they .b,.they .dip>div,.they .end,.spec,.ledger,.why p,.debate .topics,.debate .h,.whynot .plate,.act,.borrow .pl,.borrow .pair").forEach(p=>io.observe(p));
+  document.querySelectorAll(".spec .tbl").forEach(t=>new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){t.closest(".spec").classList.add("in");o.disconnect()}}),{threshold:.2}).observe(t));
+  document.querySelectorAll(".they .b,.they .dip>div,.they .end,.ledger,.why p,.debate .topics,.debate .h,.whynot .plate,.act,.borrow .pl,.borrow .pair").forEach(p=>io.observe(p));
   const gio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("on")}),{threshold:.8});
   
 }
