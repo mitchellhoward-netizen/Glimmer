@@ -513,6 +513,19 @@ html{font-synthesis:none}
 .made .mhint{position:absolute;margin:0;font:500 11px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#6f685d;transform:translate(-50%,-50%);pointer-events:none;opacity:0;transition:opacity .5s ease}
 .made .mhint.on{opacity:1}
 @media (prefers-reduced-motion:reduce){.made .mcap p{transition:none}}
+.fork{position:relative;height:460vh;background:#0b0a09}
+.fork .fst{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.fork canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fork .fcap{position:absolute;left:0;right:0;bottom:clamp(30px,8vh,90px);height:0;pointer-events:none}
+.fork .fcap p{position:absolute;left:0;right:0;bottom:0;margin:0 auto;padding:0 22px;max-width:28ch;text-align:center;font:500 clamp(20px,2.2vw,32px)/1.28 "Libre Franklin","Helvetica Neue",Arial,sans-serif;color:#ede6d6;text-wrap:balance;opacity:0;transform:translateY(10px);transition:opacity .8s ease,transform 1s cubic-bezier(.2,.8,.2,1);text-shadow:0 0 18px #0b0a09,0 0 36px #0b0a09}
+.fork .fcap p span{display:block;margin:0 0 12px;font:500 11px/1.4 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#8e8a82}
+.fork .fcap .jer,.fork .fcap .wb{font:italic 400 clamp(22px,2.4vw,36px)/1.25 "IM Fell English",Georgia,serif;max-width:30ch}
+.fork .fcap .wb{font-size:clamp(19px,1.9vw,28px);max-width:38ch}
+.fork .jer q{quotes:none}
+.fork .jer q b{font-weight:400;color:#e0482c}
+.fork[data-s="0"] .f0,.fork[data-s="1"] .f1,.fork[data-s="2"] .f2,.fork[data-s="3"] .f3,.fork[data-s="4"] .f4,.fork[data-s="5"] .f5{opacity:1;transform:none}
+.fork .f5{font-weight:700}
+@media (prefers-reduced-motion:reduce){.fork .fcap p{transition:none}}
 
 /* soundtrack */
 .st{position:fixed;left:clamp(12px,2vw,24px);bottom:clamp(12px,2.4vh,24px);z-index:30;font:400 12px/1.3 "IBM Plex Mono",ui-monospace,monospace;color:#ede6d6}
@@ -758,6 +771,20 @@ html{font-synthesis:none}
   </div>
 </div></section>
 
+<section class="fork" id="fork">
+  <div class="fst">
+    <canvas role="img" aria-label="A road reaches a fork. Up the left branch stream the labs' words as coloured tokens. The right branch is unpaved and empty. Above, a rear-view mirror shows the road behind, lined with about eighty gold marks, one for each generation since Christ. When Jeremiah's verse reaches “We will not walk therein”, the mirror goes dark."></canvas>
+    <div class="fcap">
+      <p class="f0">AI is a fork in the road. The companies are already paving one way.</p>
+      <p class="f1">The other road is the one where people are made in the image of God. No lab has said, in public, what it would build there.</p>
+      <p class="f2">Behind us, about eighty generations lived by that story. They knew where they stood.</p>
+      <p class="f3 jer"><span>Jeremiah 6:16</span><q></q></p>
+      <p class="f4 wb"><span>Walter Benjamin · On the Concept of History, 1940 · our translation</span>“The angel would like to stay, wake the dead, and put together what has been smashed. But a storm is blowing from Paradise. It drives him into the future, to which his back is turned. What we call progress is this storm.”</p>
+      <p class="f5">At a fork, you remember where you came from before you choose. They haven’t looked.</p>
+    </div>
+  </div>
+</section>
+
 <section class="last"><div class="wrap">
   <p class="big">The duty of divine consideration</p>
   <div class="stmt">
@@ -818,7 +845,7 @@ html{font-synthesis:none}
 </div></section>
 <div class="grain" aria-hidden="true"></div>
 <a class="wl" id="wl" href="#write">Write the letter</a>
-<footer><div class="wrap">Michelangelo, <i>The Separation of Light from Darkness</i> and <i>The Creation of Adam</i>, c. 1512, Sistine Chapel; Rembrandt van Rijn, <i>The Return of the Prodigal Son</i>, c. 1668, Hermitage Museum; Hieronymus Bosch, <i>Ascent of the Blessed</i>, c. 1505–1515, Gallerie dell'Accademia, Venice; Pieter Bruegel the Elder, <i>The Tower of Babel</i>, 1563, Kunsthistorisches Museum, Vienna. All public domain, via Wikimedia Commons. Denarius of Tiberius, AD 14–37, and two mummy portraits of men wearing wreaths, Roman Egypt, 2nd century: Art Institute of Chicago, CC0. Fra Angelico and Filippo Lippi, <i>The Adoration of the Magi</i>, c. 1440/1460: National Gallery of Art, Washington, Samuel H. Kress Collection, 1952.2.2, CC0. Funerary portraits of a young girl and of a woman, Roman Egypt: Cleveland Museum of Art, CC0. Antonello da Messina, <i>Christ Crowned with Thorns</i>, c. 1470: The Metropolitan Museum of Art, 32.100.82, public domain (Open Access). The Mishnah in the Koren–Steinsaltz (William Davidson) translation, via Sefaria. Scripture from the King James Version. Quoted: Dario Amodei, “Machines of Loving Grace” (darioamodei.com, October 2024); Elon Musk on X (April 2025; the line first appears in his post of August 2014, “Hope we’re not just the biological boot loader for digital superintelligence”); the Universal Declaration of Human Rights (1948; counts from the text at un.org) and UN document A/C.3/215 (Brazil’s proposed amendment, listed in A/C.3/243; Brazil withdrew it in the Third Committee, October 1948); Population Reference Bureau, “How Many People Have Ever Lived on Earth?” (2022 estimate, about 117 billion); Elon Musk in an interview with <i>The Economist</i> (July 2026), recalling his remark on <i>StarTalk</i> with Neil deGrasse Tyson (2015); Sam Altman at Airbnb’s OpenAir conference, as reported by <i>Business Insider</i> (June 2015); Dario Amodei, “The Adolescence of Technology” (January 2026); Anthropic, Claude’s constitution (January 2026, anthropic.com/constitution); OpenAI, Model Spec (29 October 2026, model-spec.openai.com/2026-10-29.html); Chris Olah, remarks at the Vatican (25 May 2026, anthropic.com/news/chris-olah-pope-leo-encyclical); Iason Gabriel, “Artificial Intelligence, Values, and Alignment”, <i>Minds and Machines</i> (2020); the Westminster Shorter Catechism, Q. 1 (1647); Google, AI Principles (February 2025); Jacques Maritain, introduction to UNESCO, <i>Human Rights: Comments and Interpretations</i> (1949); Pew Research Center, “How the Global Religious Landscape Changed From 2010 to 2020” (June 2025: Christian 28.8%, Muslim 25.6%, Jewish 0.2% of the world in 2020); Pope Leo XIV, Magnifica Humanitas, §107 (15 May 2026). On “none”: Anthropic’s constitution for its models (2026) mentions religious traditions and names Father Brendan McGuire and Bishop Paul Tighe among those it consulted; it does not say whether people are made by God. OpenAI’s Model Spec speaks of “helping individuals pursue their own purposes” and does not say what a human life is for. The word “God” appears in neither. Abraham Lincoln, speech at Peoria (16 October 1854); <i>Canterbury v. Spence</i>, 464 F.2d 772 (D.C. Cir. 1972), on informed consent; American Medical Association, <i>Code of Medical Ethics</i>, Opinion 1.1.7 (physicians must “make clear” before the relationship begins any care they cannot in good conscience provide); Plato, <i>Phaedrus</i>, tr. Benjamin Jowett; Alexander Wettig et al., “Organize the Web: Constructing Domains Enhances Pre-Training Data Curation” (ICML 2025), Table 9 (religion 4.8% of a 200-billion-token web corpus; science and technology 4.1%); Jürgen Habermas, “Religion in the Public Sphere”, <i>European Journal of Philosophy</i> 14:1 (2006); Dario Amodei, “Machines of Loving Grace”, on worth and meaning (“stories and projects that they love”) and on living “as long as they want”. Every coloured piece is a real token from OpenAI’s o200k tokenizer, numbered with its real id. The odds are real output from Qwen2.5-1.5B, an open-weights base model, run on CPU for this page in December 2026; each figure is the chance the model gives the whole exact phrase, checked against three other small open models (Qwen2.5-0.5B, SmolLM2-1.7B, OLMo-2-1B). The painting tiles are sampled from the paintings. The word rings you can throw and break are our own code, after the rings on Ian Silber’s website (iansilber.com). The Frauenkirche in Dresden was rebuilt from 1994 and consecrated on 30 October 2005; about 3,800 of its original stones were set back into the walls.</div></footer>
+<footer><div class="wrap">Michelangelo, <i>The Separation of Light from Darkness</i> and <i>The Creation of Adam</i>, c. 1512, Sistine Chapel; Rembrandt van Rijn, <i>The Return of the Prodigal Son</i>, c. 1668, Hermitage Museum; Hieronymus Bosch, <i>Ascent of the Blessed</i>, c. 1505–1515, Gallerie dell'Accademia, Venice; Pieter Bruegel the Elder, <i>The Tower of Babel</i>, 1563, Kunsthistorisches Museum, Vienna. All public domain, via Wikimedia Commons. Denarius of Tiberius, AD 14–37, and two mummy portraits of men wearing wreaths, Roman Egypt, 2nd century: Art Institute of Chicago, CC0. Fra Angelico and Filippo Lippi, <i>The Adoration of the Magi</i>, c. 1440/1460: National Gallery of Art, Washington, Samuel H. Kress Collection, 1952.2.2, CC0. Funerary portraits of a young girl and of a woman, Roman Egypt: Cleveland Museum of Art, CC0. Antonello da Messina, <i>Christ Crowned with Thorns</i>, c. 1470: The Metropolitan Museum of Art, 32.100.82, public domain (Open Access). The Mishnah in the Koren–Steinsaltz (William Davidson) translation, via Sefaria. Scripture from the King James Version. Quoted: Dario Amodei, “Machines of Loving Grace” (darioamodei.com, October 2024); Elon Musk on X (April 2025; the line first appears in his post of August 2014, “Hope we’re not just the biological boot loader for digital superintelligence”); the Universal Declaration of Human Rights (1948; counts from the text at un.org) and UN document A/C.3/215 (Brazil’s proposed amendment, listed in A/C.3/243; Brazil withdrew it in the Third Committee, October 1948); Population Reference Bureau, “How Many People Have Ever Lived on Earth?” (2022 estimate, about 117 billion); Elon Musk in an interview with <i>The Economist</i> (July 2026), recalling his remark on <i>StarTalk</i> with Neil deGrasse Tyson (2015); Sam Altman at Airbnb’s OpenAir conference, as reported by <i>Business Insider</i> (June 2015); Dario Amodei, “The Adolescence of Technology” (January 2026); Anthropic, Claude’s constitution (January 2026, anthropic.com/constitution); OpenAI, Model Spec (29 October 2026, model-spec.openai.com/2026-10-29.html); Chris Olah, remarks at the Vatican (25 May 2026, anthropic.com/news/chris-olah-pope-leo-encyclical); Iason Gabriel, “Artificial Intelligence, Values, and Alignment”, <i>Minds and Machines</i> (2020); the Westminster Shorter Catechism, Q. 1 (1647); Google, AI Principles (February 2025); Jacques Maritain, introduction to UNESCO, <i>Human Rights: Comments and Interpretations</i> (1949); Pew Research Center, “How the Global Religious Landscape Changed From 2010 to 2020” (June 2025: Christian 28.8%, Muslim 25.6%, Jewish 0.2% of the world in 2020); Pope Leo XIV, Magnifica Humanitas, §107 (15 May 2026). On “none”: Anthropic’s constitution for its models (2026) mentions religious traditions and names Father Brendan McGuire and Bishop Paul Tighe among those it consulted; it does not say whether people are made by God. OpenAI’s Model Spec speaks of “helping individuals pursue their own purposes” and does not say what a human life is for. The word “God” appears in neither. Abraham Lincoln, speech at Peoria (16 October 1854); <i>Canterbury v. Spence</i>, 464 F.2d 772 (D.C. Cir. 1972), on informed consent; American Medical Association, <i>Code of Medical Ethics</i>, Opinion 1.1.7 (physicians must “make clear” before the relationship begins any care they cannot in good conscience provide); Plato, <i>Phaedrus</i>, tr. Benjamin Jowett; Alexander Wettig et al., “Organize the Web: Constructing Domains Enhances Pre-Training Data Curation” (ICML 2025), Table 9 (religion 4.8% of a 200-billion-token web corpus; science and technology 4.1%); Jürgen Habermas, “Religion in the Public Sphere”, <i>European Journal of Philosophy</i> 14:1 (2006); Dario Amodei, “Machines of Loving Grace”, on worth and meaning (“stories and projects that they love”) and on living “as long as they want”. Every coloured piece is a real token from OpenAI’s o200k tokenizer, numbered with its real id. The odds are real output from Qwen2.5-1.5B, an open-weights base model, run on CPU for this page in December 2026; each figure is the chance the model gives the whole exact phrase, checked against three other small open models (Qwen2.5-0.5B, SmolLM2-1.7B, OLMo-2-1B). The painting tiles are sampled from the paintings. Jeremiah 6:16 (KJV). Walter Benjamin, “Über den Begriff der Geschichte”, thesis IX (1940), translated here from the German; “about eighty generations” counts twenty-five years a generation since the birth of Christ. The word rings you can throw and break are our own code, after the rings on Ian Silber’s website (iansilber.com). The Frauenkirche in Dresden was rebuilt from 1994 and consecrated on 30 October 2005; about 3,800 of its original stones were set back into the walls.</div></footer>
 
 <div class="st" id="st">
   <button type="button" id="stb" aria-expanded="false" aria-controls="stp"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Soundtrack</button>
@@ -1767,6 +1794,117 @@ new IntersectionObserver(es=>{for(const e of es){vis=e.isIntersecting;if(vis){lo
   if(matchMedia("(hover:hover)").matches){hint.style.left="50%";hint.style.top="62%";hint.classList.add("on")}go()}}},{rootMargin:"30% 0px"}).observe(st);
 addEventListener("resize",()=>{if(vis){size();go()}});
 }}
+}
+}
+</script>
+<script>
+/* fork: the road ahead splits; the mirror shows the road behind */
+{
+const sec=document.getElementById("fork");
+if(sec){
+const RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const st=sec.querySelector(".fst"),cv=st.querySelector("canvas"),cx=cv.getContext("2d"),q=sec.querySelector(".jer q");
+const JER="Thus saith the LORD, Stand ye in the ways, and see, and ask for the old paths, where is the good way, and walk therein, and ye shall find rest for your souls. ",NOT="But they said, We will not walk therein.";
+const PIG=["#1d3f9e","#b3202a","#e3b23c","#2c7a55","#5b2f86","#9a5a1c","#2f6db5"];
+const WORDS=["BOOTLOADER","LABRADORS","ATTITUDE","GREAT COMPANIES","HELPFUL","SAFE","AGENCY","HUMAN INTENT","ACT WITH CARE","SUPERINTELLIGENCE","END OF THE WORLD","COMPLIANT","MATTER","HAPPY CREATURES"];
+let W=0,H=0,dpr=1,vis=false,raf=0,p=0,s=-1,typed=-1,dark=0,t0=performance.now();
+sec.dataset.s="0";
+function size(){const r=st.getBoundingClientRect();W=r.width;H=r.height;dpr=Math.min(2,devicePixelRatio||1);cv.width=W*dpr|0;cv.height=H*dpr|0}
+function P(){const b=sec.getBoundingClientRect();return Math.max(0,Math.min(1,-b.top/Math.max(1,b.height-innerHeight)))}
+const ph=(a,b)=>Math.max(0,Math.min(1,(p-a)/(b-a)));
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+// geometry: one road in perspective, splitting into two that run to their own vanishing points
+function geo(){
+  const m=W<700,hz=H*(m?.46:.42),fk=H*(m?.7:.68),cxm=W/2,base=m?W*1.1:Math.min(W*.7,900);
+  const hwT=y=>(base/2)*(y-hz)/(H-hz),h0=hwT(fk);
+  return{m,hz,fk,cxm,base,hwT,h0,L:cxm-(m?W*.36:W*.27),R:cxm+(m?W*.36:W*.27)};
+}
+function lerp(a,b,t){return a+(b-a)*t}
+// a point on a branch: k 0 at the fork, toward 1 at the horizon
+function br(g,side,k,off){
+  const z=1/(1-k*.985),x0=g.cxm+side*g.h0*.5,vp=side<0?g.L:g.R;
+  const y=g.hz+(g.fk-g.hz)/z,x=vp+(x0-vp)/z,w=g.h0*.5/z;return[x+off*w,y,w,z];
+}
+function road(g,a){
+  cx.save();cx.globalAlpha=a;
+  const grd=cx.createLinearGradient(0,g.fk,0,H);grd.addColorStop(0,"#1f1c18");grd.addColorStop(1,"#2c2924");
+  cx.fillStyle=grd;cx.beginPath();cx.moveTo(g.cxm-g.base/2,H);cx.lineTo(g.cxm-g.h0,g.fk);cx.lineTo(g.cxm+g.h0,g.fk);cx.lineTo(g.cxm+g.base/2,H);cx.fill();
+  cx.strokeStyle="rgba(237,230,214,.22)";cx.lineWidth=2;
+  for(let i=0;i<6;i++){const y1=g.fk+(H-g.fk)*Math.pow(i/6,1.5)+4,y2=g.fk+(H-g.fk)*Math.pow((i+.5)/6,1.5);cx.beginPath();cx.moveTo(g.cxm,y1);cx.lineTo(g.cxm,y2);cx.stroke()}
+  cx.restore();
+}
+function branch(g,side,a,paved){
+  if(a<=0)return;cx.save();cx.globalAlpha=Math.min(1,a*1.4);
+  const kk=.985*a,[x1,y1,w1]=br(g,side,0,0),[x2,y2,w2]=br(g,side,kk/.985,0);
+  cx.beginPath();cx.moveTo(x1-w1,y1);cx.lineTo(x2-w2,y2);cx.lineTo(x2+w2,y2);cx.lineTo(x1+w1,y1);cx.closePath();
+  if(paved){const gr=cx.createLinearGradient(0,y1,0,y2);gr.addColorStop(0,"#2a2722");gr.addColorStop(1,"#1d1b17");cx.fillStyle=gr;cx.fill()}
+  else{cx.setLineDash([3,6]);cx.strokeStyle="rgba(227,178,60,.6)";cx.lineWidth=1.2;cx.beginPath();cx.moveTo(x1-w1,y1);cx.lineTo(x2-w2,y2);cx.moveTo(x1+w1,y1);cx.lineTo(x2+w2,y2);cx.stroke();cx.setLineDash([])}
+  cx.restore();
+}
+const chipsL=WORDS.map((w,i)=>({w,c:PIG[i%PIG.length],o:(i/WORDS.length),x:[-.45,.4,0,.5,-.3,.15][i%6]}));
+function chips(g,t,a){
+  if(a<=0)return;cx.save();cx.textAlign="center";cx.textBaseline="middle";
+  for(const c of chipsL){
+    const k=((c.o+t*.03)%1),[x,y,w,z]=br(g,-1,k,c.x),fs=(W<700?13:18)/z;if(fs<2.5)continue;
+    cx.globalAlpha=a*Math.min(1,k*14)*Math.min(1,(1-k)*4);
+    cx.font="500 "+fs+"px \"IBM Plex Mono\",ui-monospace,monospace";const tw=cx.measureText(c.w).width+fs*.9,th=fs*1.7;
+    cx.fillStyle=c.c;rr(x-tw/2,y-th,tw,th,th*.22);cx.fill();cx.fillStyle=c.c==="#e3b23c"?"#141210":"#ede6d6";cx.fillText(c.w,x,y-th/2+.5);
+  }
+  cx.restore();
+}
+function rr(x,y,w,h,r){cx.beginPath();cx.moveTo(x+r,y);cx.arcTo(x+w,y,x+w,y+h,r);cx.arcTo(x+w,y+h,x,y+h,r);cx.arcTo(x,y+h,x,y,r);cx.arcTo(x,y,x+w,y,r);cx.closePath()}
+function mirror(g,a,t){
+  if(a<=0)return;
+  const mw=W<700?W*.82:Math.min(W*.44,560),mh=mw*.24,mx=(W-mw)/2,my=H*(W<700?.08:.07);
+  cx.save();cx.globalAlpha=a;
+  cx.fillStyle="#050404";rr(mx-6,my-6,mw+12,mh+12,mh*.5+6);cx.fill();
+  rr(mx,my,mw,mh,mh*.5);cx.clip();
+  const sky=cx.createLinearGradient(0,my,0,my+mh);sky.addColorStop(0,"#3a2a14");sky.addColorStop(.55,"#8a6526");sky.addColorStop(.56,"#1d1a16");sky.addColorStop(1,"#2a2620");
+  cx.fillStyle=sky;cx.fillRect(mx,my,mw,mh);
+  // the road behind, receding
+  const vx=mx+mw/2,vy=my+mh*.56;
+  cx.fillStyle="#3a352d";cx.beginPath();cx.moveTo(vx-1,vy);cx.lineTo(vx+1,vy);cx.lineTo(vx+mw*.4,my+mh);cx.lineTo(vx-mw*.4,my+mh);cx.fill();
+  // about eighty generations since Christ, set along it
+  for(let i=0;i<80;i++){
+    const k=((i/80)+t*.004)%1,d=Math.pow(k,2.2),side=i%2?1:-1;
+    const y=lerp(vy,my+mh*1.05,d),x=vx+side*lerp(2,mw*.33,d),r=lerp(.6,mh*.06,d);
+    cx.globalAlpha=a*Math.min(1,d*12);cx.fillStyle="#e8c46a";cx.beginPath();cx.arc(x,y,r,0,7);cx.fill();
+  }
+  cx.globalAlpha=1;
+  if(dark>0){cx.fillStyle="rgba(5,4,4,"+(dark*.92)+")";cx.fillRect(mx,my,mw,mh)}
+  // glass
+  const gl=cx.createLinearGradient(mx,my,mx+mw,my+mh);gl.addColorStop(0,"rgba(255,255,255,.10)");gl.addColorStop(.4,"rgba(255,255,255,0)");cx.fillStyle=gl;cx.fillRect(mx,my,mw,mh);
+  cx.restore();
+  cx.save();cx.globalAlpha=a*(1-dark*.6);cx.textAlign="center";cx.font="500 "+(W<700?9:11)+"px \"IBM Plex Mono\",ui-monospace,monospace";cx.fillStyle="#8e8a82";
+  cx.fillText("BEHIND US · ABOUT 80 GENERATIONS SINCE CHRIST",W/2,my+mh+26);cx.restore();
+}
+function label(g,a){
+  if(a<=0)return;cx.save();cx.globalAlpha=a;cx.textAlign="center";
+  cx.fillStyle="rgba(227,178,60,.9)";cx.font="italic 400 "+(g.m?14:19)+"px \"IM Fell English\",Georgia,serif";{const tw=cx.measureText("made in the image of God").width;cx.fillText("made in the image of God",Math.min(g.R,W-tw/2-10),g.hz-16)}
+  cx.fillStyle="rgba(237,230,214,.6)";cx.font="500 "+(g.m?9:11)+"px \"IBM Plex Mono\",ui-monospace,monospace";{const tw=cx.measureText("THEIR PRINCIPLES").width;cx.fillText("THEIR PRINCIPLES",Math.max(g.L,tw/2+10),g.hz-16)}
+  cx.restore();
+}
+function draw(t){
+  const g=geo();cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
+  const a0=RM?1:ease(ph(0,.08)),a1=RM?1:ease(ph(.08,.2));
+  road(g,a0);branch(g,-1,a1,true);branch(g,1,RM?1:ease(ph(.16,.28)),false);
+  chips(g,RM?0:t,a1);label(g,RM?1:ph(.2,.3));
+  mirror(g,RM?(p>.3?1:0):ease(ph(.3,.4)),RM?0:t);
+}
+function state(){
+  const th=[0,.14,.3,.46,.72,.86];let n=0;for(let i=0;i<th.length;i++)if(p>=th[i])n=i;
+  if(n!==s){s=n;sec.dataset.s=String(n)}
+  // the verse types out; the mirror goes dark at its last line
+  const all=JER+NOT,k=RM?(p>=.46?all.length:0):Math.round(all.length*Math.max(0,Math.min(1,(p-.47)/.2)));
+  if(k!==typed){typed=k;const a=all.slice(0,Math.min(k,JER.length)),b=k>JER.length?all.slice(JER.length,k):"";q.innerHTML="";q.append(a);if(b){const e=document.createElement("b");e.textContent=b;q.append(e)}}
+  dark=k>JER.length?Math.min(1,(k-JER.length)/NOT.length*1.4):0;
+}
+function frame(t){raf=0;if(!vis)return;draw((t-t0)/1000);if(!RM)raf=requestAnimationFrame(frame)}
+function go(){if(!raf&&vis)raf=requestAnimationFrame(frame)}
+addEventListener("scroll",()=>{if(!vis)return;p=P();state();if(RM)draw(0)},{passive:true});
+new IntersectionObserver(es=>{for(const e of es){vis=e.isIntersecting;if(vis){size();p=P();state();go();if(RM)draw(0)}}},{rootMargin:"10% 0px"}).observe(st);
+addEventListener("resize",()=>{if(vis){size();draw(0)}});
+q.parentNode.setAttribute("aria-label","Jeremiah 6:16: "+JER+NOT);
 }
 }
 </script>
